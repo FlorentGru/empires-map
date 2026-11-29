@@ -94,14 +94,15 @@ Le sage est un deuxième conteneur dans `/srv/atlas`, à côté de Caddy, sans t
 Installation (une fois), sur le VPS :
 ```bash
 free -h && sudo docker stats --no-stream    # l'agent prend jusqu'à 768 Mo (mem_limit)
-sudo git clone https://github.com/FlorentGru/empires-map.git /srv/atlas/repo
+sudo git clone --depth 1 --filter=blob:none --sparse https://github.com/FlorentGru/empires-map.git /srv/atlas/repo
+cd /srv/atlas/repo && sudo git sparse-checkout set agent data public/data/religions deploy   # ~5 Mo : seulement ce que lit l'agent
 sudo nano /srv/atlas/agent.env              # la clé, voir ci-dessous
 sudo chmod 600 /srv/atlas/agent.env
 ```
 Contenu de `agent.env`, écrit par vous (même format que `agent/.env`, voir `agent/README.md`) :
 ```
 ATLAS_MODEL=...
-GOOGLE_API_KEY=...            # ou ANTHROPIC_API_KEY selon le modèle
+GOOGLE_API_KEY=...            # ou ANTHROPIC_API_KEY, ou OPENROUTER_API_KEY avec ATLAS_MODEL=openrouter/<modèle> (crédit prépayé : plafond de dépense naturel)
 ATLAS_LIMITE_HEURE=30
 ATLAS_LIMITE_JOUR=500
 ```
@@ -109,7 +110,8 @@ Puis, depuis le PC, envoyez les deux fichiers de `deploy/` (`scp deploy/docker-c
 ```bash
 sudo cp /tmp/docker-compose.atlas.yml /srv/atlas/docker-compose.yml && sudo cp /tmp/Caddyfile.atlas /srv/atlas/Caddyfile
 cd /srv/atlas && sudo docker compose up -d --build
-curl -s http://localhost:8080/api/health     # {"ok":true,"modele":"..."}
+sudo docker compose restart caddy            # le Caddyfile est monté : up ne relance pas Caddy s'il est seul à changer
+curl -s http://localhost:8080/api/health     # {"ok":true,"modele":"..."} (la page HTML du site = Caddy pas relancé)
 ```
 Enfin, dans GitHub, **Settings → Secrets and variables → Actions → Variables**, créez `VPS_SAGE` = `1` et relancez **Actions → VPS → Run workflow** : le site du VPS est alors construit avec le sage. Sans cette variable, il reste statique (GitHub Pages l'est toujours).
 
