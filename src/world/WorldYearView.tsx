@@ -16,9 +16,11 @@ interface Props {
   /** Nom du dernier empire consulté (bouton de retour). */
   backName: string;
   onBack: () => void;
+  /** Ouvre la carte d'un empire à une étape (nom cliqué dans la frise). */
+  onOpenEmpire: (empireId: string, stepId: string) => void;
 }
 
-export function WorldYearView({ initialYear, backName, onBack }: Props) {
+export function WorldYearView({ initialYear, backName, onBack, onOpenEmpire }: Props) {
   const [year, setYear] = useState(() => clampYear(initialYear));
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState<number>(SPEEDS[0]);
@@ -120,7 +122,16 @@ export function WorldYearView({ initialYear, backName, onBack }: Props) {
         </button>
       </div>
       <WorldPanel year={year} present={present} religions={religions} open={panelOpen} onToggle={() => setPanelOpen((o) => !o)} onGoto={goto} />
-      <WorldTimeline year={year} onYear={setYearManual} onStep={step} playing={playing} onTogglePlay={togglePlay} speed={speed} onSpeed={setSpeed} />
+      <WorldTimeline
+        year={year}
+        onYear={setYearManual}
+        onStep={step}
+        playing={playing}
+        onTogglePlay={togglePlay}
+        speed={speed}
+        onSpeed={setSpeed}
+        onOpenEmpire={onOpenEmpire}
+      />
     </div>
   );
 }

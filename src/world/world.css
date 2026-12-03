@@ -134,6 +134,40 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.world-tl__name {
+  /* Bouton remis à plat : même ligne de 12 px que la bande en face. */
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.world-tl__name:hover,
+.world-tl__name.is-hl {
+  font-weight: 700;
+  text-decoration: underline;
+}
+.world-tl__name:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 0;
+}
+/* Survol d'un empire : sa ligne ressort, les autres s'estompent. */
+.world-tl__body[data-hl] .world-tl__name:not(.is-hl),
+.world-tl__body[data-hl] .world-tl__row:not(.is-hl) {
+  opacity: 0.35;
+}
+.world-tl__name.is-hl,
+.world-tl__row.is-hl {
+  background: rgba(201, 180, 138, 0.35);
+}
+.world-tl__row.is-hl .world-tl__band {
+  opacity: 1;
+  top: 2px;
+  height: 8px;
+}
 .world-tl__name i {
   width: 9px;
   height: 9px;

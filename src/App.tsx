@@ -227,7 +227,7 @@ export function App() {
     return (
       <div className="world-shell" style={{ ['--world-rows' as string]: EMPIRE_INDEX.length }}>
         <Suspense fallback={<p className="loading-view">Chargement…</p>}>
-          <WorldYearView initialYear={world.year} backName={empire.name} onBack={leaveWorld} />
+          <WorldYearView initialYear={world.year} backName={empire.name} onBack={leaveWorld} onOpenEmpire={goToStep} />
         </Suspense>
         <ChatPanel context={chatContext} goToStep={goToStep} onOpenQuiz={openQuiz} />
         {quizOpen && (

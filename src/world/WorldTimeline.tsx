@@ -1,5 +1,6 @@
-import { useMemo, useRef } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { EMPIRES } from '../data/loadEmpire';
+import { lastStepAtOrBefore } from '../lib/contemporaries';
 import { formatYear } from '../lib/years';
 import { clampYear, MAX_YEAR, MIN_YEAR, posToYear, yearToPos } from '../lib/worldYear';
 import './world.css';
@@ -18,12 +19,16 @@ interface Props {
   onTogglePlay: () => void;
   speed: number;
   onSpeed: (s: number) => void;
+  /** Clic sur le nom d'un empire : ouvre sa carte à l'étape de l'année affichée (ou à sa première étape). */
+  onOpenEmpire: (empireId: string, stepId: string) => void;
 }
 
 /** Frise mondiale : une bande par empire, étapes en repères, curseur d'année (échelle non linéaire). */
-export function WorldTimeline({ year, onYear, onStep, playing, onTogglePlay, speed, onSpeed }: Props) {
+export function WorldTimeline({ year, onYear, onStep, playing, onTogglePlay, speed, onSpeed, onOpenEmpire }: Props) {
   const trackRef = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
+  // Empire survolé (nom ou ligne) ou focalisé : sa ligne ressort, les autres s'estompent.
+  const [hl, setHl] = useState<string | null>(null);
 
   const fromPointer = (clientX: number) => {
     const r = trackRef.current?.getBoundingClientRect();
@@ -65,14 +70,24 @@ export function WorldTimeline({ year, onYear, onStep, playing, onTogglePlay, spe
         </output>
       </div>
 
-      <div className="world-tl__body">
-        <div className="world-tl__names" aria-hidden="true">
+      <div className="world-tl__body" data-hl={hl ?? undefined}>
+        <div className="world-tl__names">
           <span className="world-tl__ruler-pad" />
           {rows.map((e) => (
-            <span key={e.id} className="world-tl__name" title={e.name}>
+            <button
+              key={e.id}
+              type="button"
+              className={`world-tl__name${hl === e.id ? ' is-hl' : ''}`}
+              title={`Ouvrir ${e.name}`}
+              onClick={() => onOpenEmpire(e.id, (lastStepAtOrBefore(e.steps, year) ?? e.steps[0]).id)}
+              onPointerEnter={() => setHl(e.id)}
+              onPointerLeave={() => setHl(null)}
+              onFocus={() => setHl(e.id)}
+              onBlur={() => setHl(null)}
+            >
               <i style={{ background: e.color }} />
               {e.name}
-            </span>
+            </button>
           ))}
         </div>
         <div
@@ -96,7 +111,13 @@ export function WorldTimeline({ year, onYear, onStep, playing, onTogglePlay, spe
             ))}
           </div>
           {rows.map((e) => (
-            <div key={e.id} className="world-tl__row" aria-hidden="true">
+            <div
+              key={e.id}
+              className={`world-tl__row${hl === e.id ? ' is-hl' : ''}`}
+              aria-hidden="true"
+              onPointerEnter={() => setHl(e.id)}
+              onPointerLeave={() => setHl(null)}
+            >
               <div
                 className="world-tl__band"
                 style={{ left: pct(e.start), width: `${((yearToPos(e.end) - yearToPos(e.start)) * 100).toFixed(3)}%`, background: e.color }}
