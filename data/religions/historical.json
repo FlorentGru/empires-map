@@ -6073,5 +6073,47 @@
       "from": 1492,
       "religion": "traditionnelles"
     }
+  ],
+  "Judea": [
+    {
+      "from": -1000,
+      "religion": "judaisme"
+    }
+  ],
+  "Carthage": [
+    {
+      "from": -1000,
+      "religion": "polytheisme"
+    }
+  ],
+  "Crete": [
+    {
+      "from": -1000,
+      "religion": "polytheisme"
+    }
+  ],
+  "Pergamon": [
+    {
+      "from": -1000,
+      "religion": "polytheisme"
+    }
+  ],
+  "Bithynia": [
+    {
+      "from": -1000,
+      "religion": "polytheisme"
+    }
+  ],
+  "Bosporan Kingdom": [
+    {
+      "from": -1000,
+      "religion": "polytheisme"
+    }
+  ],
+  "Colchis": [
+    {
+      "from": -1000,
+      "religion": "polytheisme"
+    }
   ]
 }

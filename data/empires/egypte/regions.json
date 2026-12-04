@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Empire égyptien",
+    "summary": "L’État pharaonique naît quand le roi Narmer réunit la Haute et la Basse-Égypte, vers 3100 av. J.-C. Il traverse trois millénaires, de la pyramide à degrés de Djéser jusqu’à la défaite d’Antoine et de Cléopâtre à Actium, en 31 av. J.-C. Son apogée, sous Thoutmôsis III vers 1450 av. J.-C., s’étend de l’Euphrate à la quatrième cataracte.",
+    "years": [-3100, -31]
+  },
+  {
+    "name": "Nubie",
+    "summary": "La Basse-Nubie, au sud de la première cataracte, est d’abord exploitée par des expéditions égyptiennes vers 2560 av. J.-C., pour ses carrières de diorite. Sous Montouhotep II, vers 2055 av. J.-C., la frontière remonte jusqu’à la deuxième cataracte. Vers 1860 av. J.-C., Sésostris III la fixe à Semna, gardée par une chaîne de forteresses face au royaume rival de Kerma.",
+    "years": [-2560, -1860]
+  },
+  {
+    "name": "Héracléopolis",
+    "summary": "Dans la crise qui suit la chute de l’Ancien Empire, vers 2181 av. J.-C., Héracléopolis domine le nord de la vallée du Nil. Ses dynasties affrontent Thèbes, qui émerge au sud. Vers 2055 av. J.-C., Montouhotep II vainc ses rois et réunifie l’Égypte.",
+    "years": [-2181, -2181]
+  },
+  {
+    "name": "Thèbes",
+    "summary": "Thèbes émerge au sud de la vallée dans la crise de l’Ancien Empire, vers 2181 av. J.-C. Vers 2055 av. J.-C., Montouhotep II y installe sa capitale et réunifie le pays. Vers 1069 av. J.-C., la ville passe aux grands prêtres d’Amon, qui la gouvernent face aux rois de Tanis.",
+    "years": [-2181, -1069]
+  },
+  {
+    "name": "Royaume hyksos",
+    "summary": "Vers 1650 av. J.-C., des chefs venus du Levant, les Hyksos, prennent le Delta et la vallée jusque vers Cusae, avec Avaris pour capitale. Ils entretiennent des liens avec Canaan. Leur domination scinde l’Égypte en deux.",
+    "years": [-1650, -1650]
+  },
+  {
+    "name": "Royaume thébain",
+    "summary": "Vers 1650 av. J.-C., les Thébains de la XVIIᵉ dynastie gardent la vallée du Nil jusqu’à Éléphantine, face aux Hyksos installés dans le Delta. Kerma, allié des Hyksos, tient la Nubie plus au sud. Vers 1550 av. J.-C., le prince Ahmôsis Ier chasse les Hyksos et fonde le Nouvel Empire.",
+    "years": [-1650, -1650]
+  },
+  {
+    "name": "Levant",
+    "summary": "Le Levant, de Canaan à la Syrie jusqu’à l’Euphrate, regroupe des cités-États que l’Égypte tient par tribut et garnisons. Vers 1450 av. J.-C., après Megiddo, il paie tribut de la côte phénicienne jusqu’à l’Euphrate. En 605 av. J.-C., Nékao II le perd à Karkemish face à Babylone.",
+    "years": [-1550, -605]
+  },
+  {
+    "name": "Tanis",
+    "summary": "Ville du Delta, capitale des rois de la XXIᵉ dynastie après la fin du Nouvel Empire, vers 1069 av. J.-C. Ces pharaons gouvernent le Delta depuis Tanis, pendant que les grands prêtres d’Amon tiennent Thèbes. Le pays se trouve alors partagé entre deux pouvoirs.",
+    "years": [-1069, -1069]
+  },
+  {
+    "name": "Royaume de Kouch",
+    "summary": "Le royaume de Kouch, centré sur Napata en Nubie, donne à l’Égypte la XXVᵉ dynastie, celle des pharaons kouchites. Vers 728 av. J.-C., Piânkhy descend le Nil, bat les princes du Delta et réunit l’Égypte. En 671 av. J.-C., Assarhaddon bat Taharqa et prend Memphis, et les Kouchites se replient vers la Nubie après 663 av. J.-C.",
+    "years": [-728, -671]
+  },
+  {
+    "name": "Princes du Delta",
+    "summary": "Dans le Delta, des princes locaux comme Tefnakht de Saïs ou Osorkon de Tanis gouvernent leurs villes. Vers 728 av. J.-C., Piânkhy les soumet, mais ils restent vassaux. Saïs reviendra au premier plan : vers 664 av. J.-C., son prince Psammétique Ier devient roi.",
+    "years": [-728, -728]
+  },
+  {
+    "name": "Égypte assyrienne",
+    "summary": "Vers 671 av. J.-C., le roi assyrien Assarhaddon bat Taharqa et prend Memphis. L’Assyrie tient le Delta par des princes vassaux, dont Néchao Ier de Saïs. En 663 av. J.-C., Assurbanipal pille Thèbes.",
+    "years": [-671, -671]
+  },
+  {
+    "name": "Égypte perse",
+    "summary": "L’Égypte devient une satrapie de l’Empire perse achéménide. Vers 525 av. J.-C., Cambyse II bat Psammétique III à Péluse, porte du Delta, puis prend Memphis. Les Perses la reperdent vers 404 av. J.-C. avant de la reconquérir en 343 av. J.-C.",
+    "years": [-525, -343]
+  },
+  {
+    "name": "Oasis perses",
+    "summary": "Les oasis du désert libyque, à l’ouest de la vallée, suivent l’Égypte dans l’orbite perse à partir de 525 av. J.-C. Elles restent sous domination perse jusqu’à la reconquête d’Artaxerxès III, en 343 av. J.-C.",
+    "years": [-525, -343]
+  },
+  {
+    "name": "Égypte d’Alexandre",
+    "summary": "En 332 av. J.-C., Alexandre le Grand entre en Égypte sans combat : les Perses se rendent et les Égyptiens l’accueillent en libérateur. Il fonde Alexandrie en 331 av. J.-C. Le pays passe ainsi de la satrapie perse à l’empire d’Alexandre.",
+    "years": [-332, -332]
+  },
+  {
+    "name": "Oasis d’Alexandre",
+    "summary": "L’oasis de Siwa, dans le désert libyque, passe avec l’Égypte sous le pouvoir d’Alexandre vers 332 av. J.-C. C’est là qu’Alexandre consulte l’oracle d’Ammon. Elle reste ainsi rattachée au pays qu’il vient de conquérir.",
+    "years": [-332, -332]
+  },
+  {
+    "name": "Cyrénaïque",
+    "summary": "La Cyrénaïque, côte orientale de l’actuelle Libye, est une terre grecque autour de Cyrène. Elle est alliée de l’Égypte dès 570 av. J.-C., puis entre dans le royaume lagide vers 305 av. J.-C. Elle passe à Rome avec l’Égypte en 30 av. J.-C.",
+    "years": [-305, -30]
+  },
+  {
+    "name": "Chypre",
+    "summary": "L’île de Chypre, en Méditerranée orientale, appartient au royaume lagide dès 305 av. J.-C. César la rend aux Lagides vers 48 av. J.-C., et Antoine la confirme ensuite à Cléopâtre. Vers 30 av. J.-C., elle passe à Rome avec l’Égypte.",
+    "years": [-305, -30]
+  },
+  {
+    "name": "Cœlé-Syrie",
+    "summary": "La Cœlé-Syrie, Palestine et sud de la Phénicie, appartient au royaume lagide dès 305 av. J.-C., et le reste après la victoire de Raphia, en 217 av. J.-C. Elle passe aux Séleucides vers 196 av. J.-C. Antoine la donne ensuite à Cléopâtre, qui la garde jusqu’à Actium, en 31 av. J.-C.",
+    "years": [-305, -31]
+  },
+  {
+    "name": "Cilicie",
+    "summary": "La Cilicie, sur la côte méridionale de l’Anatolie, est une région que Cléopâtre tient grâce à la protection d’Antoine. Elle lui échappe avec la défaite d’Actium, en 31 av. J.-C.",
+    "years": [-31, -31]
+  },
+  {
+    "name": "Province d’Égypte",
+    "summary": "Vers 30 av. J.-C., Octave entre dans Alexandrie. Antoine, puis Cléopâtre, se donnent la mort. L’Égypte devient une province romaine, de la Méditerranée à Philae, et le domaine personnel de l’empereur.",
+    "years": [-30, -30]
+  },
+  {
+    "name": "Oasis et Sinaï romains",
+    "summary": "Les oasis du désert occidental et le Sinaï, que les pharaons exploitaient déjà pour leurs mines de cuivre et de turquoise, passent à Rome avec l’Égypte vers 30 av. J.-C. Ils restent des marges désertiques, rattachées à la nouvelle province.",
+    "years": [-30, -30]
+  }
+]

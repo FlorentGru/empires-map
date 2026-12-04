@@ -215,6 +215,15 @@
   "uncertain": true,
   "biome": "mer"
  },
+ "egypte/actium-31": {
+  "troops": [
+   45000,
+   40000,
+   12000
+  ],
+  "uncertain": true,
+  "biome": "mer"
+ },
  "espagne/armada-1588": {
   "troops": [
    27000,

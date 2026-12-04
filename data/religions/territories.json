@@ -3351,5 +3351,142 @@
         "religion": "islam-sunnite"
       }
     ]
+  },
+  "egypte": {
+    "Empire égyptien": [
+      {
+        "from": -3100,
+        "religion": "polytheisme",
+        "note": "Culte des dieux égyptiens (Rê, Amon, Osiris, Isis). Vers 1350 av. J.-C., Akhénaton impose à la cour le seul culte d’Aton, abandonné après sa mort ; à l’époque lagide, communauté juive à Alexandrie."
+      }
+    ],
+    "Nubie": [
+      {
+        "from": -2560,
+        "religion": "polytheisme"
+      }
+    ],
+    "Héracléopolis": [
+      {
+        "from": -2181,
+        "religion": "polytheisme"
+      }
+    ],
+    "Thèbes": [
+      {
+        "from": -2181,
+        "religion": "polytheisme"
+      }
+    ],
+    "Royaume hyksos": [
+      {
+        "from": -1650,
+        "religion": "polytheisme",
+        "note": "Les rois hyksos honorent Seth, assimilé à leur dieu de l’orage Baal."
+      }
+    ],
+    "Royaume thébain": [
+      {
+        "from": -1650,
+        "religion": "polytheisme"
+      }
+    ],
+    "Levant": [
+      {
+        "from": -1550,
+        "religion": "polytheisme",
+        "note": "Dieux cananéens (Baal, El, Ashera) ; Israël et Juda vénèrent Yahvé, d’abord parmi d’autres dieux."
+      }
+    ],
+    "Tanis": [
+      {
+        "from": -1069,
+        "religion": "polytheisme"
+      }
+    ],
+    "Royaume de Kouch": [
+      {
+        "from": -728,
+        "religion": "polytheisme",
+        "note": "Les pharaons kouchites vénèrent Amon, dont le grand temple est au Gebel Barkal, près de Napata."
+      }
+    ],
+    "Princes du Delta": [
+      {
+        "from": -728,
+        "religion": "polytheisme"
+      }
+    ],
+    "Égypte assyrienne": [
+      {
+        "from": -671,
+        "religion": "polytheisme"
+      }
+    ],
+    "Égypte perse": [
+      {
+        "from": -525,
+        "religion": "polytheisme",
+        "note": "Population fidèle aux dieux égyptiens ; les rois perses, zoroastriens, se font représenter en pharaons."
+      }
+    ],
+    "Oasis perses": [
+      {
+        "from": -525,
+        "religion": "polytheisme"
+      }
+    ],
+    "Égypte d’Alexandre": [
+      {
+        "from": -332,
+        "religion": "polytheisme"
+      }
+    ],
+    "Oasis d’Alexandre": [
+      {
+        "from": -332,
+        "religion": "polytheisme"
+      }
+    ],
+    "Cyrénaïque": [
+      {
+        "from": -305,
+        "religion": "polytheisme"
+      }
+    ],
+    "Chypre": [
+      {
+        "from": -305,
+        "religion": "polytheisme"
+      }
+    ],
+    "Cœlé-Syrie": [
+      {
+        "from": -305,
+        "religion": "polytheisme",
+        "minorities": [
+          "judaisme"
+        ],
+        "note": "Cités grecques et phéniciennes polythéistes ; la Judée, autour de Jérusalem, est juive."
+      }
+    ],
+    "Cilicie": [
+      {
+        "from": -31,
+        "religion": "polytheisme"
+      }
+    ],
+    "Province d’Égypte": [
+      {
+        "from": -30,
+        "religion": "polytheisme"
+      }
+    ],
+    "Oasis et Sinaï romains": [
+      {
+        "from": -30,
+        "religion": "polytheisme"
+      }
+    ]
   }
 }

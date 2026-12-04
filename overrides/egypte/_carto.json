@@ -1,0 +1,2526 @@
+{
+ "empire": "egypte",
+ "basemapNote": "Empire composé (fromCarto) : pays Natural Earth 1:50m (Égypte, Soudan, Libye, Levant, Chypre, Turquie) découpés par des régions nommées (_regions.geojson) qui suivent la vallée du Nil, le Delta, les cataractes et les oasis ; le désert n’est inclus que par régions séparées (désert oriental, oasis, Siwa, Sinaï). Les instantanés historical-basemaps ne sont pas utilisés. Frontières approximatives.",
+ "steps": [
+  {
+   "id": "narmer-3100",
+   "year": -3100,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "djoser-2650",
+   "year": -2650,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "kheops-2560",
+   "year": -2560,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Nubie",
+     "status": "vassal",
+     "source": {
+      "country": "^(Egypt|Sudan)$",
+      "region": "Basse-Nubie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ancien-empire-chute-2181",
+   "year": -2181,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Héracléopolis",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Thèbes",
+     "status": "core",
+     "source": {
+      "country": "^Egypt$",
+      "region": "Haute-Égypte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "montouhotep-2055",
+   "year": -2055,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Nubie",
+     "status": "vassal",
+     "source": {
+      "country": "^(Egypt|Sudan)$",
+      "region": "Basse-Nubie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "amenemhat-1991",
+   "year": -1991,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "senousret-1860",
+   "year": -1860,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Nubie",
+     "status": "vassal",
+     "source": {
+      "country": "^(Egypt|Sudan)$",
+      "region": "Basse-Nubie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hyksos-1650",
+   "year": -1650,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Royaume hyksos",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume thébain",
+     "status": "core",
+     "source": {
+      "country": "^Egypt$",
+      "region": "Haute-Égypte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ahmosis-1550",
+   "year": -1550,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "thoutmosis1-1504",
+   "year": -1504,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       },
+       {
+        "country": "^Syria$",
+        "region": "Syrie centrale"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Haut Euphrate (Karkemish)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hatchepsout-1470",
+   "year": -1470,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Désert oriental"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "megiddo-1457",
+   "year": -1457,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "thoutmosis3-1450",
+   "year": -1450,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Désert oriental"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       },
+       {
+        "country": "^Syria$",
+        "region": "Syrie centrale"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Haut Euphrate (Karkemish)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "amenhotep3-1380",
+   "year": -1380,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Désert oriental"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       },
+       {
+        "country": "^Syria$",
+        "region": "Syrie centrale"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "akhenaton-1350",
+   "year": -1350,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "toutankhamon-1323",
+   "year": -1323,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "seti-1290",
+   "year": -1290,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "kadesh-1274",
+   "year": -1274,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^Lebanon$",
+        "region": "Côte phénicienne (jusqu’à Beyrouth)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "traite-1259",
+   "year": -1259,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^Lebanon$",
+        "region": "Côte phénicienne (jusqu’à Beyrouth)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "merenptah-1208",
+   "year": -1208,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^Lebanon$",
+        "region": "Côte phénicienne (jusqu’à Beyrouth)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ramses3-1177",
+   "year": -1177,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin-nouvel-1069",
+   "year": -1069,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Tanis",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Thèbes",
+     "status": "core",
+     "source": {
+      "country": "^Egypt$",
+      "region": "Haute-Égypte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chechonq-925",
+   "year": -925,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "piankhy-728",
+   "year": -728,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Royaume de Kouch",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Princes du Delta",
+     "status": "vassal",
+     "source": {
+      "country": "^Egypt$",
+      "region": "Delta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assarhaddon-671",
+   "year": -671,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Royaume de Kouch",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^(Egypt|Sudan)$",
+        "region": "Basse-Nubie"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Nubie moyenne"
+       },
+       {
+        "country": "^Sudan$",
+        "region": "Haute-Nubie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Égypte assyrienne",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "psammetique-664",
+   "year": -664,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "nekao-605",
+   "year": -605,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Levant",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       },
+       {
+        "country": "^Syria$",
+        "region": "Syrie centrale"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "amasis-570",
+   "year": -570,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "peluse-525",
+   "year": -525,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Égypte perse",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Oasis perses",
+     "status": "vassal",
+     "source": {
+      "country": "^Egypt$",
+      "region": "Oasis du désert occidental"
+     }
+    }
+   ]
+  },
+  {
+   "id": "amyrtee-404",
+   "year": -404,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "nectanebo-343",
+   "year": -343,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Égypte perse",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Oasis perses",
+     "status": "vassal",
+     "source": {
+      "country": "^Egypt$",
+      "region": "Oasis du désert occidental"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alexandre-332",
+   "year": -332,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Égypte d’Alexandre",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Oasis d’Alexandre",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ptolemee-305",
+   "year": -305,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "core",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "core",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Cœlé-Syrie",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "alexandrie-280",
+   "year": -280,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Désert oriental"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "core",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "core",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Cœlé-Syrie",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "raphia-217",
+   "year": -217,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "core",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "core",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Cœlé-Syrie",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosette-196",
+   "year": -196,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "core",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "core",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cleopatre-48",
+   "year": -48,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "core",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    }
+   ]
+  },
+  {
+   "id": "actium-31",
+   "year": -31,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire égyptien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "core",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "core",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Cœlé-Syrie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Canaan du Sud"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan|Lebanon)$",
+        "region": "Canaan du Nord"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Côte phénicienne"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cilicie",
+     "status": "vassal",
+     "source": {
+      "country": "^Turkey$",
+      "region": "Cilicie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cleopatre-30",
+   "year": -30,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Province d’Égypte",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Delta"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Basse vallée et Fayoum"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Moyenne-Égypte"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Haute-Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Oasis et Sinaï romains",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^Egypt$",
+        "region": "Oasis du désert occidental"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Siwa"
+       },
+       {
+        "country": "^Egypt$",
+        "region": "Sinaï"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cyrénaïque",
+     "status": "vassal",
+     "source": {
+      "country": "^Libya$",
+      "region": "Cyrénaïque"
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "name": "Memphis",
+   "pt": [
+    31.25,
+    29.85
+   ],
+   "where": "any"
+  },
+  {
+   "name": "Thèbes (Louxor)",
+   "pt": [
+    32.64,
+    25.7
+   ],
+   "where": "any"
+  },
+  {
+   "name": "Assouan",
+   "pt": [
+    32.9,
+    24.09
+   ],
+   "where": "any"
+  },
+  {
+   "name": "Avaris",
+   "pt": [
+    31.82,
+    30.79
+   ],
+   "where": "any",
+   "from": "hyksos-1650",
+   "to": "ahmosis-1550"
+  },
+  {
+   "name": "Bouhen (Ouadi Halfa)",
+   "pt": [
+    31.33,
+    21.8
+   ],
+   "where": "any",
+   "from": "senousret-1860",
+   "to": "senousret-1860"
+  },
+  {
+   "name": "Bouhen (Ouadi Halfa)",
+   "pt": [
+    31.33,
+    21.8
+   ],
+   "where": "not-core",
+   "from": "hyksos-1650",
+   "to": "hyksos-1650"
+  },
+  {
+   "name": "Bouhen (Ouadi Halfa)",
+   "pt": [
+    31.33,
+    21.8
+   ],
+   "where": "any",
+   "from": "ahmosis-1550",
+   "to": "ramses3-1177"
+  },
+  {
+   "name": "Kerma",
+   "pt": [
+    30.4,
+    19.6
+   ],
+   "where": "not-core",
+   "to": "ahmosis-1550"
+  },
+  {
+   "name": "Kerma",
+   "pt": [
+    30.4,
+    19.6
+   ],
+   "where": "any",
+   "from": "thoutmosis1-1504",
+   "to": "ramses3-1177"
+  },
+  {
+   "name": "Napata",
+   "pt": [
+    31.83,
+    18.53
+   ],
+   "where": "any",
+   "from": "thoutmosis1-1504",
+   "to": "merenptah-1208"
+  },
+  {
+   "name": "Napata",
+   "pt": [
+    31.83,
+    18.53
+   ],
+   "where": "not-core",
+   "from": "fin-nouvel-1069",
+   "to": "fin-nouvel-1069"
+  },
+  {
+   "name": "Napata",
+   "pt": [
+    31.83,
+    18.53
+   ],
+   "where": "any",
+   "from": "piankhy-728",
+   "to": "piankhy-728"
+  },
+  {
+   "name": "Napata",
+   "pt": [
+    31.83,
+    18.53
+   ],
+   "where": "not-core",
+   "from": "psammetique-664",
+   "to": "psammetique-664"
+  },
+  {
+   "name": "Napata",
+   "pt": [
+    31.83,
+    18.53
+   ],
+   "where": "not-core",
+   "from": "ptolemee-305",
+   "to": "ptolemee-305"
+  },
+  {
+   "name": "Gaza",
+   "pt": [
+    34.47,
+    31.5
+   ],
+   "where": "not-core",
+   "from": "kheops-2560",
+   "to": "kheops-2560"
+  },
+  {
+   "name": "Gaza",
+   "pt": [
+    34.47,
+    31.5
+   ],
+   "where": "any",
+   "from": "ahmosis-1550",
+   "to": "ramses3-1177"
+  },
+  {
+   "name": "Gaza",
+   "pt": [
+    34.47,
+    31.5
+   ],
+   "where": "any",
+   "from": "ptolemee-305",
+   "to": "raphia-217"
+  },
+  {
+   "name": "Megiddo",
+   "pt": [
+    35.18,
+    32.58
+   ],
+   "where": "any",
+   "from": "megiddo-1457",
+   "to": "merenptah-1208"
+  },
+  {
+   "name": "Megiddo",
+   "pt": [
+    35.18,
+    32.58
+   ],
+   "where": "not-core",
+   "from": "fin-nouvel-1069",
+   "to": "fin-nouvel-1069"
+  },
+  {
+   "name": "Qadesh",
+   "pt": [
+    36.51,
+    34.56
+   ],
+   "where": "any",
+   "from": "thoutmosis3-1450",
+   "to": "amenhotep3-1380"
+  },
+  {
+   "name": "Qadesh",
+   "pt": [
+    36.51,
+    34.56
+   ],
+   "where": "not-core",
+   "from": "kadesh-1274",
+   "to": "traite-1259"
+  },
+  {
+   "name": "Karkemish",
+   "pt": [
+    38.01,
+    36.83
+   ],
+   "where": "not-core",
+   "to": "hatchepsout-1470"
+  },
+  {
+   "name": "Karkemish",
+   "pt": [
+    38.01,
+    36.83
+   ],
+   "where": "any",
+   "from": "thoutmosis3-1450",
+   "to": "thoutmosis3-1450"
+  },
+  {
+   "name": "Karkemish",
+   "pt": [
+    38.01,
+    36.83
+   ],
+   "where": "not-core",
+   "from": "amenhotep3-1380"
+  },
+  {
+   "name": "Jérusalem",
+   "pt": [
+    35.21,
+    31.77
+   ],
+   "where": "any",
+   "from": "ptolemee-305",
+   "to": "raphia-217"
+  },
+  {
+   "name": "Jérusalem",
+   "pt": [
+    35.21,
+    31.77
+   ],
+   "where": "not-core",
+   "from": "rosette-196",
+   "to": "rosette-196"
+  },
+  {
+   "name": "Cyrène",
+   "pt": [
+    21.86,
+    32.82
+   ],
+   "where": "not-core",
+   "to": "alexandre-332"
+  },
+  {
+   "name": "Cyrène",
+   "pt": [
+    21.86,
+    32.82
+   ],
+   "where": "any",
+   "from": "ptolemee-305",
+   "to": "actium-31"
+  },
+  {
+   "name": "Nicosie",
+   "pt": [
+    33.36,
+    35.17
+   ],
+   "where": "any",
+   "from": "ptolemee-305",
+   "to": "rosette-196"
+  },
+  {
+   "name": "Siwa",
+   "pt": [
+    25.52,
+    29.2
+   ],
+   "where": "any",
+   "from": "alexandre-332"
+  },
+  {
+   "name": "Babylone",
+   "pt": [
+    44.42,
+    32.54
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Hattusa",
+   "pt": [
+    34.61,
+    40.02
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Kharga",
+   "pt": [
+    30.55,
+    25.45
+   ],
+   "where": "any",
+   "from": "thoutmosis3-1450",
+   "to": "thoutmosis3-1450"
+  }
+ ]
+}
