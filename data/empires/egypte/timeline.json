@@ -1,0 +1,3078 @@
+{
+  "id": "egypte",
+  "name": "Égypte pharaonique",
+  "color": "#2b6cb0",
+  "start": -3100,
+  "end": -30,
+  "description": "L’Égypte pharaonique naît vers 3100 av. J.-C., quand le roi Narmer unit la vallée du Nil et le Delta. Pendant trois millénaires, des dynasties de pharaons y bâtissent pyramides et temples, inventent l’une des premières écritures et, au Nouvel Empire, conquièrent la Nubie et le Levant jusqu’à l’Euphrate. Puis Libyens, Kouchites, Assyriens, Perses et Grecs s’y succèdent. L’Égypte passe aux Romains avec la mort de Cléopâtre VII en 30. Les dates anciennes sont des conventions : les chronologues divergent parfois de plusieurs décennies.",
+  "view": {
+    "center": [
+      31.2,
+      27.5
+    ],
+    "zoom": 4
+  },
+  "bounds": [
+    [
+      18,
+      10
+    ],
+    [
+      45,
+      40
+    ]
+  ],
+  "periods": [
+    {
+      "id": "ancien",
+      "name": "L’Ancien Empire",
+      "start": -3100,
+      "end": -2055,
+      "color": "#d9b26a",
+      "summary": "L’Égypte est unifiée vers 3100 par Narmer. Sous les rois de Memphis, elle bâtit les pyramides de Saqqarah et de Gizeh. Vers 2181, le pouvoir central s’effondre et le pays se divise en provinces rivales."
+    },
+    {
+      "id": "moyen",
+      "name": "Le Moyen Empire",
+      "start": -2055,
+      "end": -1550,
+      "color": "#6fb3a8",
+      "summary": "Montouhotep II réunifie l’Égypte depuis Thèbes en 2055. L’âge classique de la littérature et des forteresses de Nubie s’achève vers 1650, quand les Hyksos, venus de Canaan, prennent le Delta."
+    },
+    {
+      "id": "nouvel",
+      "name": "Le Nouvel Empire",
+      "start": -1550,
+      "end": -1069,
+      "color": "#5b8fd1",
+      "summary": "Les pharaons chassent les Hyksos, puis conquièrent la Nubie et le Levant jusqu’à l’Euphrate. Hatchepsout, Akhénaton, Toutânkhamon et Ramsès II en sont les figures. Les Peuples de la Mer épuisent le royaume vers 1177."
+    },
+    {
+      "id": "basse",
+      "name": "La Basse Époque",
+      "start": -1069,
+      "end": -332,
+      "color": "#b08b72",
+      "summary": "Divisée entre Tanis et Thèbes, l’Égypte est tour à tour dirigée par des Libyens, des rois de Kouch, des princes de Saïs. Assyriens, Babyloniens et Perses la dominent. Quelques décennies d’indépendance précèdent l’arrivée d’Alexandre."
+    },
+    {
+      "id": "ptolemaique",
+      "name": "L’Égypte des Ptolémées",
+      "start": -332,
+      "end": -30,
+      "color": "#9d83bb",
+      "summary": "Alexandre, puis Ptolémée Ier, font d’Alexandrie la capitale d’un royaume grec sur le Nil. Les Lagides bâtissent le Phare et le Musée. Après Cléopâtre VII, Octave annexe le pays en 30."
+    }
+  ],
+  "apogee": {
+    "stepId": "thoutmosis3-1450",
+    "note": "Vers 1450, sous Thoutmôsis III, l’Égypte s’étend de la quatrième cataracte du Nil, en Nubie, jusqu’à l’Euphrate, au Levant : sa plus grande extension."
+  },
+  "steps": [
+    {
+      "id": "narmer-3100",
+      "year": -3100,
+      "title": "Narmer unifie la Haute et la Basse-Égypte",
+      "type": "fondation",
+      "location": [
+        32.78,
+        25.1
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 3100 av. J.-C., le roi Narmer, venu du sud, réunit la vallée du Nil et le Delta sous une seule couronne. C’est la naissance de l’État égyptien.",
+      "details": "Avant 3100, la vallée du Nil est partagée entre de petits royaumes. Au sud, la **Haute-Égypte** (la vallée, de la première cataracte jusqu’au sud du Delta) a pour centres **Nékhen**, que les Grecs appelleront Hiérakonpolis, et **Abydos**. Au nord, la **Basse-Égypte** (le **Delta**, où le fleuve se divise en bras avant la Méditerranée) obéit à d’autres chefs.\n\nLa tradition, rapportée plus tard par le prêtre **Manéthon** (IIIᵉ siècle av. J.-C.), attribue l’unification à un roi nommé **Ménès**. Les archéologues l’identifient le plus souvent à **Narmer**, connu par une plaque de schiste sculptée, la **palette de Narmer**, trouvée à Hiérakonpolis. Sur une face, le roi porte la couronne blanche du Sud ; sur l’autre, la couronne rouge du Nord. Il y assomme un ennemi et inspecte des prisonniers décapités.\n\nIl ne faut pas imaginer une conquête fulgurante : l’unification est sans doute progressive, sur plusieurs générations, et la palette est autant une image de propagande qu’un compte rendu. Mais le résultat est unique au monde : un État territorial gouverné par un roi, dont le titre de **pharaon** (de « per-aâ », la « grande maison ») n’apparaîtra que bien plus tard. Le pays se dote d’une écriture, d’une administration et d’une capitale, **Memphis**, fondée à la jonction du Delta et de la vallée. Cette date de 3100 est conventionnelle : selon les auteurs, elle varie de quelques décennies.",
+      "consequences": [
+        "La vallée du Nil et le Delta forment un seul royaume, de la première cataracte à la Méditerranée.",
+        "Memphis, à la jonction des deux régions, devient le centre politique du pays.",
+        "Le roi réunit deux couronnes : le double pays (« les Deux Terres ») reste le cœur de l’idéologie royale.",
+        "L’écriture hiéroglyphique, déjà en gestation, se met au service de l’administration royale."
+      ],
+      "territory": "narmer-3100",
+      "territoryNote": "Vers -3100, l’Égypte unifiée couvre la vallée du Nil de la première cataracte (Éléphantine) à la Méditerranée, Delta compris. Voisins : les Libyens à l’ouest du Delta et dans les oasis, les Bédouins et les peuples du Sinaï et du Canaan au nord-est, la Basse-Nubie (Groupe A, en voie de disparition) au sud. Aucun contrôle sur le Levant ni sur la haute Nubie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Narmer",
+          "url": "https://fr.wikipedia.org/wiki/Narmer"
+        },
+        {
+          "label": "Wikipédia — Palette de Narmer",
+          "url": "https://fr.wikipedia.org/wiki/Palette_de_Narmer"
+        },
+        {
+          "label": "Wikipédia — Époque thinite",
+          "url": "https://fr.wikipedia.org/wiki/P%C3%A9riode_thinite"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Narmer",
+          "role": "Roi de la Haute et de la Basse-Égypte",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.78,
+            25.1
+          ],
+          "person": "narmer"
+        }
+      ]
+    },
+    {
+      "id": "djoser-2650",
+      "year": -2650,
+      "title": "Djéser, Imhotep et la pyramide à degrés",
+      "type": "fondation",
+      "location": [
+        31.22,
+        29.87
+      ],
+      "zoom": 5,
+      "summary": "Vers 2650, le pharaon Djéser fait bâtir à Saqqarah, par son vizir Imhotep, la première grande construction en pierre taillée : la pyramide à degrés.",
+      "details": "Jusqu’au règne de **Djéser** (IIIᵉ dynastie, vers 2670-2650), les rois sont enterrés dans des tombes de brique crue, les **mastabas** (de l’arabe « banc », leur forme basse et rectangulaire). Djéser confie à son vizir **Imhotep**, à la fois architecte, prêtre et médecin, le soin de construire son tombeau à **Saqqarah**, la nécropole (« cité des morts ») de Memphis.\n\nImhotep superpose six mastabas de dimensions décroissantes pour former une **pyramide à degrés** d’environ 60 mètres de haut. Il emploie la **pierre calcaire taillée**, jusque-là réservée à des détails. Autour de la pyramide, il aménage un vaste enclos de 15 hectares, avec chapelles, cour pour la fête-sed (le jubilé du roi) et faux bâtiments de pierre, qui imitent la brique et les roseaux.\n\nL’Égypte est alors un État solide : l’administration lève les impôts en grains et en travail, nourrit des milliers d’ouvriers et organise des expéditions vers le Sinaï pour le cuivre et la turquoise. Imhotep sera divinisé plus tard : les Grecs l’assimileront à leur dieu de la médecine, Asclépios. Cette pyramide est le premier jalon d’une architecture qui culminera moins d’un siècle plus tard à Gizeh. Les dates de l’Ancien Empire sont connues à environ vingt ans près, et certains auteurs placent Djéser vers 2700.",
+      "consequences": [
+        "Memphis et sa nécropole de Saqqarah deviennent le centre monumental du royaume.",
+        "La pierre taillée remplace la brique pour les grands édifices : naissance de l’architecture monumentale.",
+        "L’État sait lever et nourrir des milliers de travailleurs, première démonstration de l’administration royale.",
+        "Le Sinaï (mines de cuivre et de turquoise de l’ouest) reste sous contrôle égyptien."
+      ],
+      "territory": "djoser-2650",
+      "territoryNote": "Vers -2650, l’Égypte tient toute la vallée du Nil de la première cataracte à la Méditerranée, le Delta, le Fayoum, les oasis proches du désert libyque et les mines de cuivre et de turquoise de l’ouest du Sinaï, atteintes par expéditions. Voisins : la Basse-Nubie (peuples du Groupe A, puis du Groupe C plus tard), les Libyens à l’ouest du Delta, les Bédouins du Sinaï et de Canaan à l’est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Pyramide à degrés de Djéser",
+          "url": "https://fr.wikipedia.org/wiki/Complexe_fun%C3%A9raire_de_Dj%C3%A9ser"
+        },
+        {
+          "label": "Wikipédia — Imhotep",
+          "url": "https://fr.wikipedia.org/wiki/Imhotep"
+        },
+        {
+          "label": "Wikipédia — Djéser",
+          "url": "https://fr.wikipedia.org/wiki/Dj%C3%A9ser"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Djéser",
+          "role": "Pharaon de la IIIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.22,
+            29.87
+          ]
+        },
+        {
+          "name": "Imhotep",
+          "role": "Vizir et architecte de Djéser",
+          "faction": "egyptiens",
+          "archetype": "sage",
+          "position": [
+            31.2,
+            29.84
+          ],
+          "person": "imhotep"
+        }
+      ]
+    },
+    {
+      "id": "kheops-2560",
+      "year": -2560,
+      "title": "Khéops et la Grande Pyramide de Gizeh",
+      "type": "fondation",
+      "location": [
+        31.13,
+        29.98
+      ],
+      "zoom": 5.5,
+      "summary": "Vers 2560, Khéops bâtit la Grande Pyramide : 146 mètres de pierre, plus haut monument du monde pendant près de quatre mille ans.",
+      "details": "**Khéops** (en égyptien Khoufou), deuxième roi de la IVᵉ dynastie, règne vers 2580-2560. Son père **Snéfrou** avait déjà élevé trois pyramides ; lui choisit le plateau de **Gizeh**, face à Memphis, pour une construction hors norme : la **Grande Pyramide**, de 146 mètres de haut à l’origine, faite d’environ 2,3 millions de blocs de calcaire. Il sera suivi de son fils **Khéphren** et de son petit-fils **Mykérinos**, qui auront chacun leur pyramide à côté.\n\nContrairement à la légende, les bâtisseurs n’étaient pas des esclaves : des fouilles ont révélé le village des ouvriers, avec boulangeries, brasseries et tombes soignées. Des milliers de paysans, mobilisés par l’État pendant la crue du Nil, travaillaient en équipes. Un papyrus découvert à Ouadi el-Garf, le **journal de Merer**, un chef d’équipe, décrit le transport par bateau des blocs de calcaire de Toura jusqu’à Gizeh.\n\nCette entreprise suppose une administration puissante : un roi qui contrôle les récoltes, les carrières, les convois. Les Grecs, dont Hérodote, en feront la plus grande des Sept Merveilles. Elle est la seule encore debout. Les dates restent discutées à quelques décennies près.",
+      "consequences": [
+        "La monarchie atteint son sommet de puissance : elle mobilise des dizaines de milliers de travailleurs chaque année.",
+        "Les carrières de calcaire de Toura et de granit d’Assouan, et les mines du Sinaï, sont exploitées à grande échelle.",
+        "Gizeh devient la nécropole royale : Khéphren et Mykérinos y bâtiront leurs pyramides.",
+        "Le culte royal et solaire (Rê) s’impose comme religion d’État."
+      ],
+      "territory": "kheops-2560",
+      "territoryNote": "Vers -2560, l’Égypte occupe la vallée du Nil de la Méditerranée à Éléphantine (première cataracte), avec la Basse-Nubie sous influence ou exploitée par expéditions (carrières de diorite du désert nubien), les oasis de l’ouest et les mines du Sinaï. Voisins : les Libyens à l’ouest, les Cananéens à l’est (Byblos, port partenaire pour le bois de cèdre), les peuples du Groupe A, puis de Kerma plus tard, en Nubie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Khéops",
+          "url": "https://fr.wikipedia.org/wiki/Kh%C3%A9ops"
+        },
+        {
+          "label": "Wikipédia — Pyramide de Khéops",
+          "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kh%C3%A9ops"
+        },
+        {
+          "label": "Wikipédia — Nécropole de Gizeh",
+          "url": "https://fr.wikipedia.org/wiki/N%C3%A9cropole_de_Gizeh"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Khéops",
+          "role": "Pharaon de la IVᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.13,
+            29.98
+          ],
+          "person": "kheops"
+        }
+      ]
+    },
+    {
+      "id": "ancien-empire-chute-2181",
+      "year": -2181,
+      "title": "La chute de l’Ancien Empire",
+      "type": "chute",
+      "location": [
+        31.25,
+        29.85
+      ],
+      "zoom": 4,
+      "summary": "Vers 2181, la mort de Pépi II, après un règne de plus de 60 ans, ouvre une longue crise. Le pouvoir royal se disloque en provinces rivales.",
+      "details": "**Pépi II**, monté sur le trône enfant, aurait régné plus de soixante ans (vers 2278-2184, d’après les listes royales, avec une large incertitude). Pendant ces décennies, le pouvoir du roi s’érode. Pour récompenser leurs fidèles, les pharaons ont distribué des terres et des exemptions d’impôts. Les **nomarques**, gouverneurs des provinces (« nomes »), deviennent des seigneurs héréditaires qui se font enterrer chez eux plutôt qu’à Memphis.\n\nUn climat plus sec, qui réduit les crues du Nil, aggrave la situation : des textes, comme celui d’**Ankhtifi**, nomarque de Moalla, évoquent des famines. Après Pépi II, la VIᵉ dynastie s’éteint dans la confusion ; la tradition de Manéthon parle de « 70 rois en 70 jours ». C’est la **Première Période intermédiaire** : Memphis n’est plus qu’un pouvoir parmi d’autres. Deux dynasties rivales finissent par dominer, l’une à **Héracléopolis** (dans le nord de la vallée), l’autre à **Thèbes** (dans le sud), qui se feront la guerre pendant un siècle.\n\nLes écrits de l’époque, comme les *Lamentations d’Ipou-our*, décrivent un monde « à l’envers », sans doute exagéré. Mais la dispersion est réelle, et elle fait naître une culture provinciale riche.",
+      "consequences": [
+        "L’unité du pays se brise : chaque nomarque gouverne sa province en quasi-indépendance.",
+        "Memphis perd son rôle de capitale effective ; Héracléopolis (nord) et Thèbes (sud) deviennent des centres rivaux.",
+        "La Basse-Nubie échappe au contrôle égyptien et se reconstitue autour de ses propres chefs.",
+        "Une culture provinciale riche (tombes de nomarques, statuaire locale) se développe."
+      ],
+      "territory": "ancien-empire-chute-2181",
+      "territoryNote": "Vers -2181, l’Égypte est disloquée : Memphis et le Delta sont aux mains de dynasties faibles (VIIᵉ-VIIIᵉ), les nomarques tiennent leurs provinces, Héracléopolis domine le nord de la vallée (futures IXᵉ-Xᵉ dynasties) et Thèbes émerge au sud (XIᵉ dynastie). Voisins : la Basse-Nubie indépendante (Groupe C), les Libyens et les Asiatiques (Cananéens) qui s’infiltrent dans le Delta.",
+      "sources": [
+        {
+          "label": "Wikipédia — Première Période intermédiaire",
+          "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_P%C3%A9riode_interm%C3%A9diaire"
+        },
+        {
+          "label": "Wikipédia — Pépi II",
+          "url": "https://fr.wikipedia.org/wiki/P%C3%A9pi_II"
+        },
+        {
+          "label": "Wikipédia — Ancien Empire égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Ancien_Empire_%C3%A9gyptien"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Pépi II",
+          "role": "Dernier grand pharaon de l’Ancien Empire",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.25,
+            29.85
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montouhotep-2055",
+      "year": -2055,
+      "title": "Montouhotep II réunifie l’Égypte",
+      "type": "fondation",
+      "location": [
+        32.6,
+        25.72
+      ],
+      "zoom": 4,
+      "summary": "Vers 2055, le roi thébain Montouhotep II vainc les rois d’Héracléopolis et réunifie le pays. Le Moyen Empire commence.",
+      "details": "Vers 2130, des rois de la XIᵉ dynastie s’imposent à **Thèbes** (aujourd’hui Louxor), dans le sud. Ils combattent leurs voisins du nord, les rois d’**Héracléopolis**, qui contrôlent la vallée moyenne et le Delta. Après trois premiers souverains nommés Antef, **Montouhotep II** (\"Nebhepetrê\") règne plus de cinquante ans (vers 2061-2010). Vers 2055, la victoire est acquise : le prince thébain s’empare du nord, rouvre les mines et les routes du désert, et est célébré comme le « Réunificateur des Deux Terres ».\n\nPour sa propre gloire, il fait construire à Deir el-Bahari, face à Thèbes, un temple funéraire à terrasses qui servira, cinq siècles plus tard, de modèle à celui d’Hatchepsout. Il lance aussi une expédition vers la Basse-Nubie et vers le Sinaï, et fait venir du bois de cèdre du Liban par la mer.\n\nLe Moyen Empire (vers 2055-1650) est considéré comme l’âge classique de la littérature égyptienne : *Le Conte de Sinouhé* et le *Naufragé* appartiennent à cette époque. La date de 2055 est, comme toutes celles-ci, indicative : d’autres chronologies descendent à 2040.",
+      "consequences": [
+        "La vallée et le Delta sont de nouveau unis, avec Thèbes comme capitale.",
+        "La Basse-Nubie est reprise jusqu’à la deuxième cataracte par des expéditions.",
+        "Les mines du Sinaï et les routes du désert oriental (Ouadi Hammamat) sont rouvertes.",
+        "Le temple de Deir el-Bahari inaugure le grand style funéraire thébain."
+      ],
+      "territory": "montouhotep-2055",
+      "territoryNote": "Vers -2055, l’Égypte est réunifiée de la Méditerranée à Éléphantine, avec le Delta, la vallée jusqu’à Thèbes, l’oasis de Kharga, et la Basse-Nubie jusqu’à la deuxième cataracte reprise par expéditions. Capitale : Thèbes. Voisins : les Libyens à l’ouest, les Asiatiques de Canaan au nord-est (échanges avec Byblos), le royaume de Kerma en haute Nubie, au sud de la deuxième cataracte, puissant et indépendant.",
+      "sources": [
+        {
+          "label": "Wikipédia — Montouhotep II",
+          "url": "https://fr.wikipedia.org/wiki/Montouhotep_II"
+        },
+        {
+          "label": "Wikipédia — Moyen Empire égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Moyen_Empire_%C3%A9gyptien"
+        },
+        {
+          "label": "Wikipédia — Deir el-Bahari",
+          "url": "https://fr.wikipedia.org/wiki/Deir_el-Bahari"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Montouhotep II",
+          "role": "Roi réunificateur de l’Égypte",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.6,
+            25.72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amenemhat-1991",
+      "year": -1991,
+      "title": "Amenemhat Ier et la XIIᵉ dynastie",
+      "type": "politique",
+      "location": [
+        30.95,
+        29.5
+      ],
+      "zoom": 4,
+      "summary": "Vers 1991, le vizir Amenemhat Ier prend le trône, fonde Itjtaouy près du Fayoum et fortifie les frontières. La XIIᵉ dynastie ouvre l’âge d’or du Moyen Empire.",
+      "details": "Après la mort du dernier Montouhotep, un vizir nommé **Amenemhat** (vers 1991-1962) s’empare du trône. Pour marquer le renouveau, il fonde une nouvelle capitale, **Itjtaouy** (« celle qui saisit les Deux Terres »), au sud de Memphis, près de l’entrée du **Fayoum**, une oasis fertile. Il fait construire sa pyramide à Licht, tout près.\n\nAmenemhat réorganise l’administration, remet les nomarques à leur place et fait fortifier la frontière du Delta par les « Murs du Prince », une ligne de forts qui doit arrêter les nomades du désert. Il est assassiné lors d’un complot de palais, ce que raconte le texte des *Enseignements d’Amenemhat*, où le roi défunt dit son amertume. Son fils **Sésostris Ier**, alors en campagne en Libye, rentre en hâte et prend le pouvoir.\n\nCette dynastie est l’une des plus brillantes : travaux d’irrigation dans le Fayoum, exploitation des mines, premiers contacts réguliers avec Byblos, le Levant et le Pount, grands monuments à Karnak. L’Égypte entre dans un siècle et demi de prospérité.",
+      "consequences": [
+        "La capitale passe à Itjtaouy, près du Fayoum, entre Memphis et le sud.",
+        "Les nomarques perdent leurs privilèges héréditaires : le pouvoir royal est restauré.",
+        "La frontière est-delta est fortifiée contre les nomades.",
+        "Le Fayoum est aménagé, ce qui augmente les terres cultivées."
+      ],
+      "territory": "amenemhat-1991",
+      "territoryNote": "Vers -1991, l’Égypte tient la vallée et le Delta, le Fayoum aménagé et les oasis du désert occidental, avec des forts à la frontière orientale du Delta. La Basse-Nubie est reprise par les successeurs. Capitale : Itjtaouy, près de Licht. Voisins : Kerma au sud, les cités du Levant (Byblos) comme partenaires commerciaux, les Libyens à l’ouest, les nomades asiatiques à l’est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Amenemhat Ier",
+          "url": "https://fr.wikipedia.org/wiki/Amenemhat_Ier"
+        },
+        {
+          "label": "Wikipédia — XIIe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XIIe_dynastie_%C3%A9gyptienne"
+        },
+        {
+          "label": "Wikipédia — Moyen Empire égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Moyen_Empire_%C3%A9gyptien"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Amenemhat Ier",
+          "role": "Fondateur de la XIIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            30.95,
+            29.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "senousret-1860",
+      "year": -1860,
+      "title": "Sésostris III et la frontière nubienne",
+      "type": "politique",
+      "location": [
+        32.2,
+        21.8
+      ],
+      "zoom": 4,
+      "summary": "Vers 1860, Sésostris III mène plusieurs campagnes en Nubie, fixe la frontière à Semna et la fait garder par des forteresses. Les Égyptiens l’ont gardé en mémoire comme un roi guerrier.",
+      "details": "**Sésostris III** (vers 1872-1853, selon la chronologie moyenne) règne sur un pays riche, mais inquiet : au sud, le royaume de **Kerma**, en haute Nubie, a grandi et menace les routes de l’or. Au cours des années 8 à 19 de son règne, le roi mène au moins quatre campagnes vers le sud. Il fait creuser un canal pour permettre aux bateaux de passer la première cataracte, en amont d’Éléphantine, et bâtit un chapelet de **forteresses** dans la région de la deuxième cataracte, à Bouhen, Semna et Kumma, aux murailles massives.\n\nÀ Semna, il fait graver une stèle qui interdit aux Nubiens de franchir la frontière avec leurs bêtes, sauf pour commercer. Ces forts surveillent le fleuve, protègent l’accès à l’or du désert oriental et servent de comptoirs d’échange. Le roi mène aussi une expédition au Levant, jusqu’à un lieu nommé Sekmem (peut-être Sichem), la seule connue.\n\nSes statues, au visage creusé et grave, comptent parmi les chefs-d’œuvre de l’art égyptien. Les Grecs, qui confondent plusieurs rois, en feront « Sésostris », le conquérant du monde. L’administration est refondue : les nomarques sont remplacés par des fonctionnaires royaux, à la tête de trois grands départements.",
+      "consequences": [
+        "La frontière sud est fixée à Semna, au-delà de la deuxième cataracte, et gardée par une chaîne de forteresses.",
+        "Le commerce avec la Nubie est placé sous contrôle royal.",
+        "Les nomarques disparaissent au profit d’une administration de fonctionnaires.",
+        "Une campagne au Levant (Sekmem) reste sans lendemain."
+      ],
+      "territory": "senousret-1860",
+      "territoryNote": "Vers -1860, l’Égypte tient le Delta, la vallée du Nil et la Nubie jusqu’à Semna et Kumma, au sud de la deuxième cataracte, avec une chaîne de forteresses (Bouhen, Mirgissa, Semna). Les oasis occidentales sont contrôlées. Voisins : Kerma, royaume nubien indépendant et rival juste au sud ; les cités de Canaan et de Byblos, partenaires ; les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Sésostris III",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9sostris_III"
+        },
+        {
+          "label": "Wikipédia — Forteresses nubiennes",
+          "url": "https://fr.wikipedia.org/wiki/Forteresses_nubiennes"
+        },
+        {
+          "label": "Wikipédia — Royaume de Kerma",
+          "url": "https://fr.wikipedia.org/wiki/Royaume_de_Kerma"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte de Sésostris III",
+          "Nubiens de Kerma"
+        ],
+        "commanders": [
+          "Sésostris III"
+        ],
+        "outcome": "Frontière égyptienne fixée à Semna ; Kerma contenu",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée de Sésostris III",
+          "from": "Éléphantine",
+          "faction": "egyptiens",
+          "path": [
+            [
+              32.89,
+              24.09
+            ],
+            [
+              32.9,
+              22.7
+            ],
+            [
+              32.8,
+              21.6
+            ],
+            [
+              31.5,
+              21.5
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Nubiens de Kerma",
+          "from": "Kerma",
+          "faction": "nubiens",
+          "path": [
+            [
+              30.41,
+              19.6
+            ],
+            [
+              30.8,
+              20.7
+            ],
+            [
+              31.5,
+              21.5
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sésostris III",
+          "role": "Roi guerrier de la XIIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.2,
+            21.8
+          ],
+          "person": "senousret-iii",
+          "quote": "Tout fils qui maintiendra cette frontière est mon fils (stèle de Semna, d’après)"
+        }
+      ]
+    },
+    {
+      "id": "hyksos-1650",
+      "year": -1650,
+      "title": "Les Hyksos s’installent à Avaris",
+      "type": "chute",
+      "location": [
+        31.82,
+        30.79
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 1650, des chefs venus du Levant, les Hyksos, prennent le contrôle du Delta et fondent leur capitale à Avaris. L’Égypte se scinde à nouveau.",
+      "details": "Les **Hyksos** (en égyptien « hekaou khasout », « princes des pays étrangers ») sont des Cananéens, des Asiatiques installés dans le Delta depuis plusieurs générations, comme ouvriers, marins ou soldats. À la fin de la XIIIᵉ dynastie, affaiblie, l’un d’eux prend le pouvoir à **Avaris** (aujourd’hui Tell el-Dab’a), dans l’est du Delta. Vers 1650 commence la XVᵉ dynastie, celle des « grands Hyksos ».\n\nL’archéologie montre des palais, des temples et des tombes mêlant cultures égyptienne et levantine. Les Hyksos introduisent en Égypte le **cheval**, le **char** de guerre, l’arc composite, la hache à douille et de nouvelles techniques de bronze. Plus tard, les pharaons les présenteront comme des envahisseurs sauvages ; la réalité semble moins brutale.\n\nPendant ce temps, à Thèbes, des princes égyptiens (XVIIᵉ dynastie) gardent le sud de la vallée. Plus au sud encore, le royaume de **Kerma**, au sommet de sa puissance, allié aux Hyksos, a pris la Basse-Nubie. L’Égypte est écartelée entre trois pouvoirs. Cette Deuxième Période intermédiaire s’étend de 1650 à 1550 environ, avec une datation précise très débattue.",
+      "consequences": [
+        "Le Delta et Memphis passent sous le contrôle des rois hyksos, à la tête d’un royaume tourné vers le Levant.",
+        "Le cheval, le char et le bronze arrivent en Égypte.",
+        "Les princes de Thèbes, isolés au sud, préparent la reconquête.",
+        "La Basse-Nubie passe à Kerma, allié des Hyksos."
+      ],
+      "territory": "hyksos-1650",
+      "territoryNote": "Vers -1650, les Hyksos tiennent le Delta et la vallée jusque vers Cusae (Moyenne-Égypte), avec Avaris pour capitale et des liens avec Canaan. Les Thébains (XVIIᵉ dynastie) gardent la vallée jusqu’à Éléphantine ; Kerma, indépendant et allié des Hyksos, tient toute la Nubie jusqu’à la première cataracte. Rivaux : Hyksos au nord, Thébains au sud, Kerma plus au sud.",
+      "sources": [
+        {
+          "label": "Wikipédia — Hyksôs",
+          "url": "https://fr.wikipedia.org/wiki/Hyks%C3%B4s"
+        },
+        {
+          "label": "Wikipédia — Avaris",
+          "url": "https://fr.wikipedia.org/wiki/Avaris"
+        },
+        {
+          "label": "Wikipédia — Deuxième Période intermédiaire",
+          "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_P%C3%A9riode_interm%C3%A9diaire"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Khyan",
+          "role": "Roi hyksôs d’Avaris",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "position": [
+            31.82,
+            30.79
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahmosis-1550",
+      "year": -1550,
+      "title": "Ahmôsis chasse les Hyksos",
+      "type": "bataille",
+      "location": [
+        31.82,
+        30.79
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 1550, le prince thébain Ahmôsis Ier prend Avaris et expulse les Hyksos, puis poursuit jusqu’en Canaan. Il réunifie l’Égypte et fonde le Nouvel Empire.",
+      "details": "La guerre de libération a été lancée par les derniers princes de la XVIIᵉ dynastie. **Seqenenrê Taâ** meurt au combat (sa momie porte des blessures à la tête) ; son fils **Kamosé** pousse jusqu’aux portes d’Avaris, intercepte un message des Hyksos au roi de Kerma et le fait graver sur une stèle. C’est son frère cadet, **Ahmôsis Ier**, encore jeune, qui achève l’œuvre.\n\nVers 1550, après un long siège, **Avaris** tombe. Le récit nous vient du marin **Ahmès, fils d’Abana**, officier qui a fait graver sa biographie dans sa tombe à El-Kab : il raconte ses prises de captifs, de mains coupées et de chars. Ahmôsis poursuit les Hyksos jusqu’à Sharouhen, une place forte du sud de Canaan, qu’il prend après trois ans de siège. Il revient ensuite vers le sud, soumet la Basse-Nubie et détruit le royaume de Kerma.\n\nL’Égypte est réunifiée. C’est le début de la XVIIIᵉ dynastie et du **Nouvel Empire** (vers 1550-1069), où l’armée, équipée de chars et d’arcs composites empruntés aux Hyksos, devient un instrument de conquête. Les Égyptiens, qui ont subi l’invasion, vont désormais construire une zone tampon au Levant. Les dates de ce règne varient d’une vingtaine d’années selon les chronologues.",
+      "consequences": [
+        "Le Delta et la vallée du Nil sont réunifiés sous un seul roi, avec Thèbes pour capitale.",
+        "Le sud de Canaan, jusqu’à Sharouhen, passe sous contrôle égyptien.",
+        "Le royaume de Kerma est détruit et la Basse-Nubie rattachée à l’Égypte.",
+        "L’armée de chars, héritée des Hyksos, devient permanente : l’Égypte se tourne vers la conquête."
+      ],
+      "territory": "ahmosis-1550",
+      "territoryNote": "Vers -1550, l’Égypte tient le Delta (Avaris reprise), la vallée du Nil jusqu’à Éléphantine, la Basse-Nubie jusqu’à la deuxième cataracte et le sud de Canaan jusqu’à Sharouhen (près de Gaza). Les Hyksos sont expulsés vers le Levant ; Kerma, vaincu, est rattaché. Voisins : les cités-États cananéennes indépendantes au nord, le Mitanni et les Hittites lointains, les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Ahmôsis Ier",
+          "url": "https://fr.wikipedia.org/wiki/Ahm%C3%B4sis_Ier"
+        },
+        {
+          "label": "Wikipédia — Hyksôs",
+          "url": "https://fr.wikipedia.org/wiki/Hyks%C3%B4s"
+        },
+        {
+          "label": "Wikipédia — Nouvel Empire égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Nouvel_Empire_%C3%A9gyptien"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte thébaine d’Ahmôsis Ier",
+          "Hyksos d’Avaris"
+        ],
+        "commanders": [
+          "Ahmôsis Ier",
+          "Khamoudi"
+        ],
+        "outcome": "Victoire égyptienne ; prise d’Avaris et fin de la domination hyksôs",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Ahmôsis",
+          "from": "Thèbes",
+          "faction": "egyptiens",
+          "path": [
+            [
+              32.64,
+              25.72
+            ],
+            [
+              31.92,
+              26.18
+            ],
+            [
+              31.25,
+              29.85
+            ],
+            [
+              31.82,
+              30.79
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Hyksos",
+          "from": "Avaris",
+          "faction": "cananeens",
+          "path": [
+            [
+              32.5,
+              30.9
+            ],
+            [
+              32.2,
+              30.85
+            ],
+            [
+              31.82,
+              30.79
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ahmôsis Ier",
+          "role": "Libérateur de l’Égypte",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.82,
+            30.79
+          ],
+          "person": "ahmosis"
+        },
+        {
+          "name": "Ahmès, fils d’Abana",
+          "role": "Officier d’Ahmôsis",
+          "faction": "egyptiens",
+          "archetype": "general",
+          "position": [
+            31.5,
+            30.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thoutmosis1-1504",
+      "year": -1504,
+      "title": "Thoutmôsis Ier atteint l’Euphrate",
+      "type": "politique",
+      "location": [
+        38,
+        36.2
+      ],
+      "zoom": 3.8,
+      "summary": "Vers 1504, Thoutmôsis Ier pousse ses troupes jusqu’à l’Euphrate et la 4e cataracte du Nil. Il pose la première stèle égyptienne à l’est du Levant.",
+      "details": "**Thoutmôsis Ier** (vers 1506-1493) est un officier devenu pharaon, sans lien clair avec la famille royale. Il conduit, vers 1504, la première grande expédition égyptienne au Proche-Orient : l’armée remonte la côte vers le nord et atteint l’**Euphrate**, dans le pays de **Naharina**, mot qui désigne l’État du **Mitanni** (un puissant royaume de Haute-Mésopotamie dirigé par une élite d’origine indo-aryenne). L’Égypte y dresse une stèle et revient avec un butin considérable, selon les inscriptions.\n\nAu sud, il mène une campagne en Nubie, atteignant la **troisième** puis la **quatrième cataracte** du Nil, où il fait graver une inscription sur un rocher à Tombos. L’Égypte, qui contrôle déjà la Basse-Nubie, fait désormais de Kouch, au sud de la deuxième cataracte, une province gouvernée par un vice-roi.\n\nCes expéditions sont des **raids** plus que des conquêtes : l’Égypte ne cherche pas encore à administrer le Levant, mais à imposer le tribut à ses cités. Thoutmôsis Ier est aussi le premier roi enterré dans la **Vallée des Rois**, à Thèbes, loin des pyramides trop visibles par les pilleurs, et le bâtisseur du plus ancien temple de Karnak encore visible. Le temple dédié à Amon devient le centre religieux du pays.",
+      "consequences": [
+        "La frontière nord de l’influence égyptienne atteint l’Euphrate ; un contact direct s’établit avec le Mitanni.",
+        "La Nubie est annexée jusqu’à la 4ᵉ cataracte (Tombos) et placée sous un vice-roi, le « fils royal de Kouch ».",
+        "Les rois s’enterrent dans la Vallée des Rois, à l’ouest de Thèbes.",
+        "Le temple d’Amon à Karnak devient le sanctuaire national."
+      ],
+      "territory": "thoutmosis1-1504",
+      "territoryNote": "Vers -1504, l’Égypte tient le Delta, la vallée du Nil et toute la Nubie jusqu’à la 4ᵉ cataracte (Tombos). Au Levant, les cités de Canaan et de Syrie, jusqu’à l’Euphrate, sont raidées et tributaires, sans administration directe. Rivaux : le royaume du Mitanni (Naharina), au nord-est, puissant ; les Hittites encore lointains en Anatolie ; les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Thoutmôsis Ier",
+          "url": "https://fr.wikipedia.org/wiki/Thoutm%C3%B4sis_Ier"
+        },
+        {
+          "label": "Wikipédia — Mitanni",
+          "url": "https://fr.wikipedia.org/wiki/Mitanni"
+        },
+        {
+          "label": "Wikipédia — Tombos",
+          "url": "https://fr.wikipedia.org/wiki/Tombos"
+        }
+      ],
+      "armies": [
+        {
+          "side": "Armée de Thoutmôsis Ier",
+          "from": "Gaza",
+          "faction": "egyptiens",
+          "path": [
+            [
+              34.47,
+              31.5
+            ],
+            [
+              35.18,
+              32.58
+            ],
+            [
+              36.3,
+              33.5
+            ],
+            [
+              38,
+              36.2
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Mitanni",
+          "from": "Washukanni",
+          "faction": "cananeens",
+          "path": [
+            [
+              40,
+              36.8
+            ],
+            [
+              38.9,
+              36.5
+            ],
+            [
+              38,
+              36.2
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Thoutmôsis Ier",
+          "role": "Roi guerrier de la XVIIIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            38,
+            36.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hatchepsout-1470",
+      "year": -1470,
+      "title": "Hatchepsout et l’expédition au pays de Pount",
+      "type": "politique",
+      "location": [
+        34.28,
+        26.1
+      ],
+      "zoom": 4,
+      "summary": "Vers 1470, la reine devenue pharaon Hatchepsout envoie cinq navires chercher myrrhe, encens et ébène au pays de Pount, sur la mer Rouge. Elle en fait le grand récit de son règne.",
+      "details": "À la mort de son époux Thoutmôsis II, **Hatchepsout** gouverne d’abord comme régente de son neveu **Thoutmôsis III**, encore enfant. Vers 1473, elle se fait couronner roi : elle porte la barbe postiche et les attributs royaux, tout en se faisant appeler « la fille de Rê ». Son règne (vers 1479-1458) est surtout pacifique et marqué par de grands chantiers.\n\nL’événement le plus célèbre est l’expédition vers le **pays de Pount**, région riche en encens, située sur la côte de la mer Rouge, sans doute dans la Corne de l’Afrique ou l’ouest de l’Arabie. Cinq navires partent du port de Ouadi Gaouasis, sur la mer Rouge. Ils reviennent avec de la myrrhe, de l’encens, de l’ébène, de l’or, de l’ivoire et même des arbres vivants en pots, plantés à Deir el-Bahari. Les bas-reliefs de son **temple funéraire**, aux terrasses blanches, raconte le voyage : la reine y montre sa légitimité.\n\nÀ sa mort, Thoutmôsis III, devenu adulte, régnera seul. Son nom sera plus tard martelé sur certains monuments, geste que l’on a longtemps pris pour de la haine, alors qu’il intervient bien après, peut-être pour rétablir un ordre dynastique. L’expédition est une preuve de la richesse de l’État, mais pas de conquêtes.",
+      "consequences": [
+        "Les routes commerciales vers Pount, par la mer Rouge, sont rouvertes pour l’encens et la myrrhe.",
+        "Le temple de Deir el-Bahari fait de la rive ouest de Thèbes un grand lieu de pèlerinage.",
+        "La Nubie reste soumise sous le vice-roi de Kouch, sans nouvelle conquête.",
+        "Le pouvoir d’une femme roi montre la souplesse de l’idéologie royale égyptienne."
+      ],
+      "territory": "hatchepsout-1470",
+      "territoryNote": "Vers -1470, l’Égypte tient le Delta, la vallée du Nil et la Nubie jusqu’à la 4ᵉ cataracte, le sud de Canaan (tributaire) et les ports de la mer Rouge (Ouadi Gaouasis) d’où part l’expédition. Voisins : le royaume du Mitanni au nord-est, les cités cananéennes tributaires, le pays de Pount (sans doute côte africaine de la mer Rouge), commercial et indépendant.",
+      "sources": [
+        {
+          "label": "Wikipédia — Hatchepsout",
+          "url": "https://fr.wikipedia.org/wiki/Hatchepsout"
+        },
+        {
+          "label": "Wikipédia — Pount",
+          "url": "https://fr.wikipedia.org/wiki/Pays_de_Pount"
+        },
+        {
+          "label": "Wikipédia — Temple funéraire d’Hatchepsout",
+          "url": "https://fr.wikipedia.org/wiki/Temple_fun%C3%A9raire_d'Hatchepsout"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Hatchepsout",
+          "role": "Femme pharaon de la XVIIIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.6,
+            25.74
+          ],
+          "person": "hatchepsout",
+          "quote": "J’ai relevé ce qui était en ruine (inscription du Spéos Artémidos)"
+        }
+      ]
+    },
+    {
+      "id": "megiddo-1457",
+      "year": -1457,
+      "title": "Megiddo : Thoutmôsis III écrase la coalition cananéenne",
+      "type": "bataille",
+      "location": [
+        35.18,
+        32.58
+      ],
+      "zoom": 5,
+      "summary": "Vers 1457, Thoutmôsis III franchit audacieusement le défilé d’Aruna et bat la coalition de Qadesh devant Megiddo. C’est la première bataille bien documentée de l’histoire.",
+      "details": "Après la mort d’Hatchepsout, **Thoutmôsis III** règne seul (vers 1458-1425). Les princes de Canaan, soutenus par le Mitanni et dirigés par le roi de **Qadesh** (sur l’Oronte, en Syrie), se sont ligués contre lui. Ils se rassemblent à **Megiddo**, forteresse qui commande la route de la plaine d’Esdrelon.\n\nL’armée égyptienne, partie de la forteresse de Tjarou (Sile) en avril, passe par Gaza. À Yehem, le roi réunit un conseil de guerre : trois routes mènent à Megiddo, dont une, par le défilé d’**Aruna**, très étroit, où l’on ne passe qu’en file. Contre l’avis de ses généraux, Thoutmôsis la choisit et marche en tête. Les Cananéens, qui attendaient aux deux autres routes, sont pris de court. Le lendemain, à l’aube, il lance sa charge : l’aile gauche, l’aile droite et le centre brisent l’ennemi, qui s’enfuit vers la ville et s’y réfugie.\n\nSelon les annales gravées sur les murs de Karnak par le scribe **Tjaneni**, les Égyptiens perdent du temps à piller le camp ennemi. Megiddo résiste sept mois, puis se rend. Les princes jurent fidélité ; leurs fils sont emmenés en Égypte pour y être éduqués. Cette bataille est la première dont on connaisse précisément le déroulement.",
+      "consequences": [
+        "La coalition cananéenne est brisée : les cités de Palestine et de Syrie du sud reconnaissent l’Égypte.",
+        "Megiddo devient une place égyptienne ; les fils des princes sont élevés à Thèbes comme otages.",
+        "Le Levant est tenu par un système de tributs et de garnisons dans quelques villes clés.",
+        "Une série de campagnes (une quinzaine) suivra jusqu’à l’Euphrate."
+      ],
+      "territory": "megiddo-1457",
+      "territoryNote": "Vers -1457, l’Égypte tient le Delta, la vallée du Nil et la Nubie jusqu’à la 4ᵉ cataracte ; après Megiddo, la Palestine et le sud de la Syrie (Megiddo, Gaza, Joppé) deviennent égyptiens ou tributaires. Rivaux : la coalition cananéenne menée par Qadesh, soutenue par le Mitanni (Haute-Mésopotamie), battue ici ; les Hittites, encore faibles, en Anatolie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Bataille de Megiddo (XVe siècle av. J.-C.)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Megiddo_(XVe_si%C3%A8cle_av._J.-C.)"
+        },
+        {
+          "label": "Wikipédia — Thoutmôsis III",
+          "url": "https://fr.wikipedia.org/wiki/Thoutm%C3%B4sis_III"
+        },
+        {
+          "label": "Wikipédia — Megiddo",
+          "url": "https://fr.wikipedia.org/wiki/Megiddo"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte de Thoutmôsis III",
+          "Coalition cananéenne menée par le roi de Qadesh"
+        ],
+        "commanders": [
+          "Thoutmôsis III",
+          "Roi de Qadesh"
+        ],
+        "outcome": "Victoire égyptienne ; siège et reddition de Megiddo après sept mois",
+        "forces": "Inconnues ; les annales de Karnak ne chiffrent que le butin",
+        "losses": "Selon les annales, 83 morts et 340 prisonniers ennemis, ce qui paraît faible"
+      },
+      "armies": [
+        {
+          "id": "thoutmosis-iii",
+          "side": "Armée de Thoutmôsis III",
+          "from": "Gaza",
+          "faction": "egyptiens",
+          "path": [
+            [
+              34.47,
+              31.5
+            ],
+            [
+              34.95,
+              32.1
+            ],
+            [
+              35.05,
+              32.45
+            ],
+            [
+              35.18,
+              32.58
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Coalition de Qadesh",
+          "from": "Qadesh",
+          "faction": "cananeens",
+          "path": [
+            [
+              36.53,
+              34.57
+            ],
+            [
+              36,
+              33.6
+            ],
+            [
+              35.4,
+              32.8
+            ],
+            [
+              35.18,
+              32.58
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Thoutmôsis III",
+          "role": "Pharaon conquérant",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            35,
+            32.4
+          ],
+          "person": "thoutmosis-iii"
+        },
+        {
+          "name": "Roi de Qadesh",
+          "role": "Chef de la coalition cananéenne",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "position": [
+            35.3,
+            32.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thoutmosis3-1450",
+      "year": -1450,
+      "title": "L’apogée de Thoutmôsis III : de l’Euphrate à la 4ᵉ cataracte",
+      "type": "politique",
+      "location": [
+        36.5,
+        31.5
+      ],
+      "zoom": 3.6,
+      "summary": "Vers 1450, après dix-sept campagnes, Thoutmôsis III règne sur la Nubie jusqu’à la 4ᵉ cataracte et sur le Levant jusqu’à l’Euphrate. C’est la plus grande extension de l’Égypte.",
+      "details": "Pendant plus de vingt ans, **Thoutmôsis III** mène une **dizaine de campagnes** vers le nord. Il prend les ports phéniciens, s’assure du ravitaillement de ses troupes par la mer, puis frappe **Qadesh** et défait le **Mitanni** près de l’Euphrate. Vers 1450 (huitième campagne, an 33), il passe le fleuve et dresse une stèle à côté de celle de son grand-père. Le roi du Mitanni, **Shaushtatar**, évite la bataille décisive, mais l’Égypte domine désormais le Levant.\n\nLe système de gouvernement est souple : les princes locaux restent en place, versent un **tribut** annuel et laissent leurs fils à la cour de Thèbes. Des garnisons égyptiennes tiennent quelques places stratégiques, et des gouverneurs sont installés à Gaza et à Kumidi. Les expéditions rapportent or, cèdre, chevaux, esclaves et animaux exotiques ; Karnak se couvre de monuments et d’**annales**, le récit gravé des campagnes.\n\nL’Égypte atteint alors sa plus grande extension : de la **quatrième cataracte** du Nil jusqu’à l’**Euphrate**, soit plus de 3 000 km de long. C’est un empire au sens plein du terme, premier État du monde connu, avec des rois étrangers qui envoient présents et princesses. Les datations de ce règne varient d’une quinzaine d’années selon les auteurs.",
+      "consequences": [
+        "L’Égypte atteint son extension maximale : de la 4ᵉ cataracte à l’Euphrate.",
+        "Les cités du Levant versent un tribut ; leurs princes envoient leurs fils à Thèbes.",
+        "Le Mitanni, vaincu sur l’Euphrate, accepte à terme la paix avec l’Égypte.",
+        "Un flux d’or nubien, de cèdre et de chevaux enrichit l’État et les temples."
+      ],
+      "territory": "thoutmosis3-1450",
+      "territoryNote": "Vers -1450, l’Égypte tient le Delta, la vallée du Nil et toute la Nubie jusqu’à la 4ᵉ cataracte (Napata), avec les oasis ; le Levant est tributaire de la côte phénicienne (Byblos, Sidon) à l’Oronte et à l’Euphrate, avec des garnisons à Gaza, Joppé, Megiddo et Kumidi. Rivaux : le Mitanni (Haute-Mésopotamie), battu mais indépendant ; les Hittites en Anatolie, lointains ; Babylone (Kassites) en correspondance diplomatique.",
+      "sources": [
+        {
+          "label": "Wikipédia — Thoutmôsis III",
+          "url": "https://fr.wikipedia.org/wiki/Thoutm%C3%B4sis_III"
+        },
+        {
+          "label": "Wikipédia — Annales de Thoutmôsis III",
+          "url": "https://fr.wikipedia.org/wiki/Annales_de_Thoutm%C3%B4sis_III"
+        },
+        {
+          "label": "Wikipédia — Nouvel Empire égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Nouvel_Empire_%C3%A9gyptien"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Thoutmôsis III",
+          "role": "Pharaon conquérant, maître du Levant",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            34.5,
+            31.5
+          ],
+          "person": "thoutmosis-iii",
+          "quote": "Je lui ai fait dominer tous les pays étrangers (annales, d’après)"
+        },
+        {
+          "name": "Shaushtatar",
+          "role": "Roi du Mitanni",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "position": [
+            39,
+            36.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amenhotep3-1380",
+      "year": -1380,
+      "title": "Amenhotep III, le Roi-Soleil de la diplomatie",
+      "type": "politique",
+      "location": [
+        32.64,
+        25.72
+      ],
+      "zoom": 4,
+      "summary": "Vers 1380, Amenhotep III règne sur un empire en paix et à l’apogée de sa richesse. Il échange or, princesses et lettres avec les grands rois du Proche-Orient.",
+      "details": "**Amenhotep III** (vers 1391-1353) hérite d’un empire sans rival. Il fait peu la guerre : une seule campagne en Nubie est connue. Il préfère la diplomatie et la construction. Il épouse des princesses de Babylone et du Mitanni, et sa correspondance avec les « grands rois » du temps, exprimée en akkadien, la langue diplomatique, nous est connue par les **lettres d’Amarna** (retrouvées dans la capitale de son fils). Ses interlocuteurs lui réclament sans cesse de l’**or**, « qui est comme la poussière en Égypte », disent-ils.\n\nLes grands chantiers du règne se concentrent à **Thèbes** : le temple de Louxor, des allées de sphinx, deux géants de pierre, les **colosses de Memnon**, qui gardent l’entrée de son temple funéraire, le plus grand de l’Égypte. Il fait aussi fabriquer des centaines de scarabées commémoratifs, notamment pour célébrer ses chasses au lion et son mariage avec **Tiyi**, sa grande épouse, qui jouera un rôle politique considérable.\n\nLes Hittites, au nord, commencent à renaître sous **Souppilouliouma Ier**, mais l’Égypte ne voit pas le danger. Les dernières années du règne sont marquées par la maladie. L’Égypte est alors au sommet de sa richesse. Les années de règne sont données à une dizaine d’années près.",
+      "consequences": [
+        "L’empire, de la 4ᵉ cataracte à l’Oronte, vit en paix : les revenus de la Nubie financent les grands temples.",
+        "La diplomatie matrimoniale lie l’Égypte aux cours de Babylone et du Mitanni.",
+        "Thèbes est la plus riche ville du monde connu ; Louxor et les colosses de Memnon sont bâtis.",
+        "Les Hittites, encore discrets, préparent un retournement au nord."
+      ],
+      "territory": "amenhotep3-1380",
+      "territoryNote": "Vers -1380, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte (Napata) et le Levant jusqu’à Qadesh et Ougarit (vassaux, tributaires ou alliés). Rivaux et partenaires : le Mitanni (allié par mariage), Babylone des Kassites (correspondant), les Hittites (en plein essor en Anatolie, menaçants), Assur (naissant).",
+      "sources": [
+        {
+          "label": "Wikipédia — Amenhotep III",
+          "url": "https://fr.wikipedia.org/wiki/Amenhotep_III"
+        },
+        {
+          "label": "Wikipédia — Lettres d’Amarna",
+          "url": "https://fr.wikipedia.org/wiki/Lettres_d'Amarna"
+        },
+        {
+          "label": "Wikipédia — Colosses de Memnon",
+          "url": "https://fr.wikipedia.org/wiki/Colosses_de_Memnon"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Amenhotep III",
+          "role": "Pharaon de la XVIIIᵉ dynastie, au sommet de la richesse",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.64,
+            25.72
+          ]
+        },
+        {
+          "name": "Tiyi",
+          "role": "Grande épouse royale d’Amenhotep III",
+          "faction": "egyptiens",
+          "archetype": "reine-egyptienne",
+          "position": [
+            32.62,
+            25.73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "akhenaton-1350",
+      "year": -1350,
+      "title": "Akhénaton et la révolution d’Amarna",
+      "type": "réforme",
+      "location": [
+        30.9,
+        27.65
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 1350, Akhénaton impose le culte d’un dieu unique, Aton, le disque solaire, et fonde Akhetaton (Amarna). Cette parenthèse religieuse affaiblit l’empire.",
+      "details": "Le fils d’Amenhotep III, d’abord nommé **Amenhotep IV**, monte sur le trône vers 1353. Dès la cinquième année, il rompt avec le clergé d’**Amon** de Karnak, devenu trop puissant. Il adopte le nom d’**Akhénaton** (« celui qui est utile à Aton »), proclame **Aton**, le disque solaire, seul dieu qu’on doit adorer, et fonde une nouvelle capitale en plein désert, **Akhetaton** (« l’horizon d’Aton », aujourd’hui Tell el-Amarna), à mi-chemin entre Memphis et Thèbes.\n\nC’est une révolution religieuse et artistique : les images royales, au corps étiré, au ventre rond et aux traits allongés, rompent avec la tradition. La reine **Néfertiti** (« la belle est venue ») y paraît à égalité avec le roi. Les temples d’Amon sont fermés, ses noms effacés. Beaucoup d’historiens parlent d’un premier **monothéisme**, d’autres d’une simple exaltation du soleil qui laisse d’autres dieux, que la plupart des Égyptiens continuent de prier à la maison.\n\nPendant ce temps, la politique étrangère est négligée : les lettres d’Amarna montrent des princes levantins qui réclament en vain des troupes, tandis que les Hittites de **Souppilouliouma Ier** reprennent la Syrie du nord. Après la mort d’Akhénaton, vers 1336, le pays revient à l’ancienne religion. Les dates varient d’une dizaine d’années.",
+      "consequences": [
+        "La capitale passe à Akhetaton (Amarna), ville nouvelle abandonnée vingt ans plus tard.",
+        "Le Levant du nord (Amourrou, Ougarit) se détache de l’Égypte, au profit des Hittites.",
+        "Le clergé d’Amon est dépouillé de ses biens, ce qui laisse des rancœurs durables.",
+        "L’art d’Amarna, naturaliste et expressif, laisse des chefs-d’œuvre comme le buste de Néfertiti."
+      ],
+      "territory": "akhenaton-1350",
+      "territoryNote": "Vers -1350, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte et, de plus en plus mal, le sud du Levant (Canaan) ; la Syrie du nord (Amourrou, Qadesh) bascule vers les Hittites. Capitale : Akhetaton. Rivaux : les Hittites de Souppilouliouma Ier, qui détruisent le Mitanni ; Assur en essor ; Babylone des Kassites, correspondante.",
+      "sources": [
+        {
+          "label": "Wikipédia — Akhénaton",
+          "url": "https://fr.wikipedia.org/wiki/Akh%C3%A9naton"
+        },
+        {
+          "label": "Wikipédia — Amarna",
+          "url": "https://fr.wikipedia.org/wiki/Amarna"
+        },
+        {
+          "label": "Wikipédia — Néfertiti",
+          "url": "https://fr.wikipedia.org/wiki/N%C3%A9fertiti"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Akhénaton",
+          "role": "Pharaon réformateur, adorateur d’Aton",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            30.9,
+            27.65
+          ],
+          "person": "akhenaton"
+        },
+        {
+          "name": "Néfertiti",
+          "role": "Grande épouse royale d’Akhénaton",
+          "faction": "egyptiens",
+          "archetype": "reine-egyptienne",
+          "position": [
+            30.88,
+            27.63
+          ],
+          "person": "nefertiti"
+        }
+      ]
+    },
+    {
+      "id": "toutankhamon-1323",
+      "year": -1323,
+      "title": "Toutânkhamon et le retour à l’ordre ancien",
+      "type": "politique",
+      "location": [
+        32.6,
+        25.74
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 1332, le jeune Toutânkhamon rétablit le culte d’Amon et quitte Amarna. Mort vers 1323, il est célèbre par sa tombe intacte, découverte en 1922.",
+      "details": "À la mort d’Akhénaton, quelques souverains éphémères se succèdent, dont **Smenkhkarê**, puis un enfant d’environ neuf ans : **Toutânkhaton** (« image vivante d’Aton »), qui devient **Toutânkhamon** (« image vivante d’Amon ») en changeant de nom. Dirigé par son vizir **Aÿ** et son général **Horemheb**, le roi rétablit les cultes traditionnels par une stèle dite « de la Restauration », qui accuse les temples d’avoir été abandonnés. La capitale retourne à Memphis et à Thèbes ; Amarna est désertée.\n\nLe roi meurt vers 1323, à dix-huit ou dix-neuf ans, peut-être d’une jambe cassée infectée et de paludisme, d’après les analyses de sa momie. Son règne a peu pesé sur l’histoire : c’est sa **tombe**, dans la Vallée des Rois, retrouvée presque intacte par **Howard Carter** en **1922**, qui l’a rendu célèbre : masque d’or, trônes, chars, plus de cinq mille objets.\n\nCe silence a une raison : la tombe, petite et mal placée, était recouverte par des déblais de la tombe voisine, ce qui l’a protégée. La suite appartient à Aÿ, puis à Horemheb, qui efface les noms de la parenthèse amarnienne. La XVIIIᵉ dynastie s’achève sans héritier. Les dates, comme toujours, flottent de quelques années.",
+      "consequences": [
+        "Le culte d’Amon est rétabli ; Aton est abandonné et Amarna désertée.",
+        "Thèbes et Memphis redeviennent les centres du pouvoir.",
+        "Les généraux (Horemheb) prennent de l’importance : l’armée redevient le soutien du trône.",
+        "La tombe, découverte en 1922, devient la plus célèbre de l’archéologie."
+      ],
+      "territory": "toutankhamon-1323",
+      "territoryNote": "Vers -1323, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte et, fragilement, Canaan jusqu’à Gaza et Megiddo ; la Syrie du nord est aux Hittites de Souppilouliouma Ier. Capitales : Memphis et Thèbes. Rivaux : les Hittites, maîtres du nord de la Syrie ; Assur, qui monte ; les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Toutânkhamon",
+          "url": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon"
+        },
+        {
+          "label": "Wikipédia — Howard Carter",
+          "url": "https://fr.wikipedia.org/wiki/Howard_Carter"
+        },
+        {
+          "label": "Wikipédia — Horemheb",
+          "url": "https://fr.wikipedia.org/wiki/Horemheb"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Toutânkhamon",
+          "role": "Jeune pharaon de la restauration",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.6,
+            25.74
+          ],
+          "person": "toutankhamon"
+        },
+        {
+          "name": "Horemheb",
+          "role": "Général, futur pharaon",
+          "faction": "egyptiens",
+          "archetype": "general",
+          "position": [
+            31.25,
+            29.85
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seti-1290",
+      "year": -1290,
+      "title": "Séthi Ier reprend le Levant",
+      "type": "politique",
+      "location": [
+        35.5,
+        33
+      ],
+      "zoom": 4,
+      "summary": "Vers 1290, Séthi Ier, père de Ramsès II, relance la conquête du Levant : il reprend Canaan, pousse jusqu’à Qadesh, que les Hittites lui reprennent aussitôt.",
+      "details": "Après **Horemheb**, un ancien général nommé **Ramsès Ier** fonde la XIXᵉ dynastie, mais il ne règne que deux ans. Son fils **Séthi Ier** (vers 1290-1279) reprend la politique de conquête de Thoutmôsis III. Les murs de Karnak racontent ses campagnes : il écrase des Bédouins, les Shasou, en Canaan, reprend Béthsan, Tyr et la côte, et s’avance jusqu’à **Qadesh**, sur l’Oronte, qu’il prend un temps. Les Hittites du roi **Mouwatalli II** réagissent ; une brève bataille, puis un traité de paix tacite, laissent la Syrie du nord aux Hittites.\n\nSéthi est aussi un grand bâtisseur : il élève la grande salle à colonnes de Karnak, son temple d’**Abydos** (aux reliefs d’une finesse exceptionnelle, avec la **Liste royale** des ancêtres) et fait creuser une des tombes les plus décorées de la Vallée des Rois. Il lance également une exploitation de mines d’or dans le désert oriental.\n\nIl place la capitale à Memphis et fonde, dans l’est du Delta, une résidence qui deviendra, sous son fils, **Pi-Ramsès**. Cette ville est stratégiquement proche du Levant. L’Égypte est ainsi prête pour l’affrontement avec les Hittites, que son fils mènera à Qadesh. Les dates de ce règne varient d’une quinzaine d’années selon les chronologies.",
+      "consequences": [
+        "La Palestine et la côte phénicienne reviennent sous contrôle égyptien.",
+        "Qadesh change brièvement de mains : la frontière avec les Hittites reste instable.",
+        "Un nouveau palais est bâti dans l’est du Delta, qui annonce Pi-Ramsès.",
+        "Les mines d’or du désert oriental sont relancées."
+      ],
+      "territory": "seti-1290",
+      "territoryNote": "Vers -1290, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte, et le Levant jusqu’à la côte phénicienne et la Palestine ; Qadesh, brièvement prise, est retenue par les Hittites. Rivaux : l’Empire hittite de Mouwatalli II, qui tient la Syrie du nord (Amourrou, Ougarit) ; Assur, en essor ; les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Séthi Ier",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9thi_Ier"
+        },
+        {
+          "label": "Wikipédia — Temple de Séthi Ier à Abydos",
+          "url": "https://fr.wikipedia.org/wiki/Temple_fun%C3%A9raire_de_S%C3%A9thi_Ier_(Abydos)"
+        },
+        {
+          "label": "Wikipédia — XIXe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XIXe_dynastie_%C3%A9gyptienne"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Séthi Ier",
+          "role": "Pharaon de la XIXᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            35.5,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kadesh-1274",
+      "year": -1274,
+      "title": "Qadesh : Ramsès II contre les Hittites",
+      "type": "bataille",
+      "location": [
+        36.53,
+        34.57
+      ],
+      "zoom": 5,
+      "summary": "Vers 1274, Ramsès II est pris en embuscade par l’armée hittite de Mouwatalli II devant Qadesh. Les deux camps se proclament vainqueurs.",
+      "details": "Au printemps de la cinquième année de son règne, **Ramsès II** (vers 1279-1213) part de Pi-Ramsès avec quatre divisions : celles d’**Amon**, de **Rê**, de **Ptah** et de **Seth**, environ 20 000 hommes et des milliers de chars. Il vise **Qadesh**, sur l’Oronte (Syrie actuelle), place clé que contrôlent les **Hittites** de **Mouwatalli II**, dont l’empire s’étend de l’Anatolie à la Syrie du nord.\n\nDeux espions bédouins, envoyés par les Hittites, assurent à Ramsès que l’ennemi est loin. Il avance avec la seule division d’Amon, installe son camp au nord-ouest de Qadesh. En réalité, l’armée hittite, cachée derrière la ville, charge la division de Rê, qui traverse le fleuve en désordre, puis déferle sur le camp. Le roi, presque seul, se bat avec sa garde ; l’arrivée de renforts, des jeunes recrues venues de la côte, le sauve. Le lendemain, la bataille se poursuit sans victoire nette.\n\nRamsès fait graver à Louxor, à Karnak, à Abydos et à Abou Simbel le récit de sa « victoire » (le *Poème de Pentaour* et le *Bulletin*). Les Hittites, eux, gardent Qadesh et la Syrie. Les chiffres, comme toujours, sont discutés : on parle de 35 000 à 47 000 Hittites et de 2 500 à 3 500 chars.",
+      "consequences": [
+        "Aucun des deux camps ne l’emporte : Qadesh reste hittite, l’Égypte garde la Palestine.",
+        "Les Hittites poussent plus au sud : Amourrou et la Syrie centrale leur appartiennent.",
+        "Une guerre d’usure de seize ans s’ouvre, sans résultat net.",
+        "Ramsès fait de Qadesh un thème de propagande : l’image du roi sauvé par Amon couvre les temples."
+      ],
+      "territory": "kadesh-1274",
+      "territoryNote": "Vers -1274, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte et la Palestine et la côte phénicienne jusqu’à Beyrouth environ ; la Syrie du nord et du centre (Qadesh, Amourrou, Ougarit) est hittite. Capitale : Pi-Ramsès. Rivaux : l’Empire hittite de Mouwatalli II, en pleine puissance, qui détient Qadesh ; Assur ; Babylone en retrait.",
+      "sources": [
+        {
+          "label": "Wikipédia — Bataille de Qadesh",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Qadesh"
+        },
+        {
+          "label": "Wikipédia — Ramsès II",
+          "url": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_II"
+        },
+        {
+          "label": "Wikipédia — Mouwatalli II",
+          "url": "https://fr.wikipedia.org/wiki/Mouwatalli_II"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte de Ramsès II",
+          "Hittites de Mouwatalli II et leurs alliés"
+        ],
+        "commanders": [
+          "Ramsès II",
+          "Mouwatalli II"
+        ],
+        "outcome": "Issue indécise ; les deux camps revendiquent la victoire, Qadesh reste hittite",
+        "forces": "Environ 20 000 Égyptiens et 2 000 chars ; Hittites : 35 000 à 47 000 hommes et jusqu’à 3 500 chars (chiffres très discutés)",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "id": "ramses-ii",
+          "side": "Armée de Ramsès II",
+          "from": "Pi-Ramsès",
+          "faction": "egyptiens",
+          "path": [
+            [
+              31.83,
+              30.8
+            ],
+            [
+              32.55,
+              31.04
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              35.18,
+              32.58
+            ],
+            [
+              36.3,
+              33.5
+            ],
+            [
+              36.53,
+              34.57
+            ]
+          ],
+          "strength": 3
+        },
+        {
+          "side": "Hittites de Mouwatalli II",
+          "from": "Hattusa",
+          "faction": "hittites",
+          "path": [
+            [
+              34.6,
+              40
+            ],
+            [
+              36.2,
+              37
+            ],
+            [
+              36.53,
+              34.65
+            ],
+            [
+              36.53,
+              34.57
+            ]
+          ],
+          "strength": 3
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ramsès II",
+          "role": "Pharaon de la XIXᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            36.4,
+            34.6
+          ],
+          "person": "ramses-ii",
+          "quote": "Amon vaut mieux que des millions de fantassins (selon le poème de Pentaour)"
+        },
+        {
+          "name": "Mouwatalli II",
+          "role": "Grand roi des Hittites",
+          "faction": "hittites",
+          "archetype": "roi",
+          "position": [
+            36.6,
+            34.65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traite-1259",
+      "year": -1259,
+      "title": "Le traité de paix égypto-hittite",
+      "type": "traité",
+      "location": [
+        34.6,
+        36
+      ],
+      "zoom": 3.8,
+      "summary": "Vers 1259, Ramsès II et le roi hittite Hattousili III signent le plus ancien traité de paix connu, en deux versions, l’une égyptienne, l’autre hittite.",
+      "details": "Quinze ans après Qadesh, la situation a changé. Au nord-est, l’**Assyrie** de **Salmanasar Ier** menace les Hittites, qui doivent défendre leur flanc. Le roi hittite **Hattousili III** (qui a pris le trône à son neveu) cherche la paix avec l’Égypte, dont il a besoin pour légitimer son pouvoir. Les deux souverains négocient par lettres, par l’intermédiaire de messagers et des reines, **Néfertari** pour l’Égypte et **Poudouhépa** pour les Hittites.\n\nLe traité est conclu vers la 21ᵉ année de Ramsès II (aux environs de 1259). Il est gravé en deux versions : en akkadien, langue des diplomates, sur une tablette d’argent hittite, et en égyptien sur les murs de Karnak. On en possède aussi une copie sur tablette d’argile à Hattoucha, la capitale hittite. Les deux rois y promettent une **paix perpétuelle**, une alliance défensive, l’**extradition des fugitifs** et le respect de leurs héritiers. Les dieux des deux pays sont pris à témoin.\n\nPlus tard, Ramsès épouse une princesse hittite, fille de Hattousili. Une copie du traité est exposée à l’ONU, à New York. La frontière est fixée près de Qadesh : l’Égypte garde la Palestine, les Hittites le nord de la Syrie. Les dates précises restent discutées.",
+      "consequences": [
+        "La frontière entre les deux empires est fixée en Syrie, avec Qadesh et Amourrou côté hittite.",
+        "Une paix durable s’ouvre pour plus d’un demi-siècle au Levant.",
+        "L’Égypte, apaisée, se consacre à ses chantiers : Pi-Ramsès, Abou Simbel, Karnak.",
+        "Le modèle du traité inspirera la diplomatie ultérieure du Proche-Orient."
+      ],
+      "territory": "traite-1259",
+      "territoryNote": "Vers -1259, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte, la Palestine et la côte phénicienne jusqu’à Beyrouth environ ; la Syrie centrale et du nord (Qadesh, Amourrou, Ougarit) appartient aux Hittites, désormais alliés. Capitale : Pi-Ramsès. Voisins : l’Empire hittite de Hattousili III (allié) ; l’Assyrie de Salmanasar Ier, menaçante ; les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Traité de Qadesh",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_paix_%C3%A9gypto-hittite"
+        },
+        {
+          "label": "Wikipédia — Ramsès II",
+          "url": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_II"
+        },
+        {
+          "label": "Wikipédia — Hattousili III",
+          "url": "https://fr.wikipedia.org/wiki/Hattousili_III"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ramsès II",
+          "role": "Pharaon, signataire du traité",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.83,
+            30.8
+          ],
+          "person": "ramses-ii"
+        },
+        {
+          "name": "Hattousili III",
+          "role": "Grand roi des Hittites",
+          "faction": "hittites",
+          "archetype": "roi",
+          "position": [
+            34.6,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merenptah-1208",
+      "year": -1208,
+      "title": "Mérenptah repousse les Libyens et leurs alliés",
+      "type": "bataille",
+      "location": [
+        30.3,
+        30.7
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 1208, le fils de Ramsès II, Mérenptah, bat dans le Delta une coalition de Libyens et de peuples venus de la mer. Sa stèle est la plus ancienne mention d’Israël.",
+      "details": "Quand **Mérenptah** monte sur le trône, vers 1213, il a déjà une soixantaine d’années : il est le treizième fils de Ramsès II. Dès la cinquième année, vers 1208, une menace sérieuse surgit à l’ouest : le roi des **Libyens**, **Mérayey**, s’allie à des groupes venus de la mer, que les textes nomment les Shekelesh, les Sherden, les Ekwesh, les Teresh et les Lukka. Ce sont les premiers « **Peuples de la Mer** » connus de l’histoire.\n\nLes envahisseurs entrent dans le Delta avec leurs familles et leur bétail. Mérenptah rassemble ses troupes à Memphis et les affronte à Pi-Yer, dans l’ouest du Delta. La bataille dure six heures, selon la **stèle de Karnak** : l’armée égyptienne l’emporte. Le texte compte plus de 6 000 morts et des milliers de prisonniers.\n\nLa même année, une autre stèle, la **stèle de Mérenptah** ou « stèle d’Israël », célèbre ses victoires. Elle cite pour la première fois, parmi les peuples vaincus de Canaan, un groupe nommé **Israël**. Cette mention modeste fait de ce texte une pièce centrale pour l’histoire des origines israélites. Le pharaon a repoussé la première vague ; la seconde, bien plus forte, viendra trente ans après.",
+      "consequences": [
+        "Le Delta est sauvé d’une invasion libyenne et maritime.",
+        "Des Libyens captifs sont installés en Égypte comme soldats : ils prendront plus tard le pouvoir.",
+        "Les places égyptiennes de Canaan sont réaffirmées après des troubles.",
+        "Les Peuples de la Mer entrent pour la première fois dans les sources égyptiennes."
+      ],
+      "territory": "merenptah-1208",
+      "territoryNote": "Vers -1208, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte, la Palestine et le sud de la côte phénicienne. Voisins et rivaux : les Libyens (Libou, Mashaouash) à l’ouest du Delta, vaincus ici ; les Peuples de la Mer, venus de la Méditerranée ; l’empire hittite, allié mais affaibli par la famine, au nord ; Assur.",
+      "sources": [
+        {
+          "label": "Wikipédia — Mérenptah",
+          "url": "https://fr.wikipedia.org/wiki/M%C3%A9renptah"
+        },
+        {
+          "label": "Wikipédia — Stèle de Mérenptah",
+          "url": "https://fr.wikipedia.org/wiki/St%C3%A8le_de_M%C3%A9renptah"
+        },
+        {
+          "label": "Wikipédia — Peuples de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Peuples_de_la_mer"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte de Mérenptah",
+          "Libyens de Mérayey et Peuples de la Mer"
+        ],
+        "commanders": [
+          "Mérenptah",
+          "Mérayey"
+        ],
+        "outcome": "Victoire égyptienne dans l’ouest du Delta",
+        "forces": "Inconnues",
+        "losses": "Selon la stèle de Karnak, plus de 6 000 morts libyens et alliés"
+      },
+      "armies": [
+        {
+          "side": "Armée de Mérenptah",
+          "from": "Memphis",
+          "faction": "egyptiens",
+          "path": [
+            [
+              31.25,
+              29.85
+            ],
+            [
+              30.8,
+              30.5
+            ],
+            [
+              30.3,
+              30.7
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Libyens et Peuples de la Mer",
+          "from": "Libye",
+          "faction": "peuples-de-la-mer",
+          "path": [
+            [
+              26.5,
+              31.3
+            ],
+            [
+              28.5,
+              31
+            ],
+            [
+              30.3,
+              30.7
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Mérenptah",
+          "role": "Fils et successeur de Ramsès II",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            30.8,
+            30.5
+          ]
+        },
+        {
+          "name": "Mérayey",
+          "role": "Roi des Libyens",
+          "faction": "peuples-de-la-mer",
+          "archetype": "roi",
+          "position": [
+            29.5,
+            30.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ramses3-1177",
+      "year": -1177,
+      "title": "Ramsès III repousse les Peuples de la Mer",
+      "type": "bataille",
+      "location": [
+        32,
+        31
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 1177, Ramsès III bat sur terre et dans une bataille navale dans le Delta les Peuples de la Mer. L’Égypte survit alors que les empires voisins s’effondrent.",
+      "details": "Vers 1200, la Méditerranée orientale connaît un effondrement : l’**Empire hittite** disparaît, Ougarit brûle, Chypre et le Levant sont ravagés. Les textes égyptiens l’attribuent aux **Peuples de la Mer**, des migrants aux origines multiples, dont les Philistins, les Tjekker, les Shekelesh ou les Denyen. Aujourd’hui, les chercheurs invoquent aussi sécheresses, famines, séismes et chaînes de commerce rompues.\n\n**Ramsès III** (vers 1186-1155), deuxième roi de la XXᵉ dynastie, affronte d’abord les Libyens (années 5 et 11), puis, vers 1177 (an 8), la grande coalition. Selon les reliefs de son temple de **Médinet Habou**, à Thèbes, il bloque les envahisseurs terrestres en **Djahy**, c’est-à-dire en Canaan, puis les détruit dans une bataille navale aux bouches du Nil : ses navires cernent la flotte adverse, tandis que des archets bordent le rivage et criblent les bateaux de flèches.\n\nL’Égypte est sauvée, mais épuisée. Elle perd peu à peu son influence en Canaan, où les **Philistins** s’installent sur la côte. Le règne s’achève dans la crise : première grève ouvrière connue (les artisans de Deir el-Médineh, impayés), conspiration du harem. La date de 1177 est la plus usuelle ; elle se situe à quelques années près.",
+      "consequences": [
+        "Le Delta échappe à l’invasion ; l’Égypte reste l’un des rares États du Proche-Orient à survivre.",
+        "Les Philistins et d’autres peuples s’installent sur la côte de Canaan : l’Égypte perd peu à peu le Levant.",
+        "Des captifs sont installés comme garnisons ; l’Égypte devient plus mercenaire.",
+        "Le trésor est épuisé : grèves, vols de tombes et conspirations marquent la fin du règne."
+      ],
+      "territory": "ramses3-1177",
+      "territoryNote": "Vers -1177, l’Égypte tient le Delta, la vallée du Nil, la Nubie jusqu’à la 4ᵉ cataracte et des places du sud de Canaan (Gaza, Bet-Shéan) qu’elle perdra bientôt. Rivaux : les Peuples de la Mer (Philistins, Tjekker, Denyen) installés sur la côte levantine ; les Libyens à l’ouest, vaincus ; les Hittites ont disparu ; l’Assyrie à l’est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Ramsès III",
+          "url": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_III"
+        },
+        {
+          "label": "Wikipédia — Peuples de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Peuples_de_la_mer"
+        },
+        {
+          "label": "Wikipédia — Médinet Habou",
+          "url": "https://fr.wikipedia.org/wiki/M%C3%A9dinet_Habou"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte de Ramsès III",
+          "Peuples de la Mer (Philistins, Tjekker, Denyen…)"
+        ],
+        "commanders": [
+          "Ramsès III"
+        ],
+        "outcome": "Victoire égyptienne, terrestre en Djahy puis navale dans le Delta",
+        "forces": "Inconnues",
+        "losses": "Inconnues ; les reliefs de Médinet Habou montrent des navires ennemis capturés"
+      },
+      "armies": [
+        {
+          "side": "Armée de Ramsès III",
+          "from": "Pi-Ramsès",
+          "faction": "egyptiens",
+          "path": [
+            [
+              31.83,
+              30.8
+            ],
+            [
+              32.3,
+              31.05
+            ],
+            [
+              32.55,
+              31.04
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Peuples de la Mer",
+          "from": "Levant",
+          "faction": "peuples-de-la-mer",
+          "path": [
+            [
+              35,
+              33
+            ],
+            [
+              34.2,
+              32.2
+            ],
+            [
+              33.2,
+              31.4
+            ],
+            [
+              32.55,
+              31.04
+            ]
+          ],
+          "strength": 3
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ramsès III",
+          "role": "Dernier grand pharaon du Nouvel Empire",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.3,
+            31.05
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fin-nouvel-1069",
+      "year": -1069,
+      "title": "La fin du Nouvel Empire",
+      "type": "chute",
+      "location": [
+        32.64,
+        25.72
+      ],
+      "zoom": 4,
+      "summary": "Vers 1069, la mort de Ramsès XI met fin au Nouvel Empire. Le pays se partage entre les rois de Tanis, dans le Delta, et les grands prêtres d’Amon, à Thèbes.",
+      "details": "Après **Ramsès III**, huit autres rois nommés Ramsès se succèdent. Leur autorité décline : tombes pillées, salaires impayés, famines, conflits entre le pharaon et le clergé d’**Amon**, riche propriétaire de terres. Sous **Ramsès XI** (vers 1099-1069), le **vice-roi de Kouch**, Panéhésy, marche sur Thèbes ; il est repoussé par le général Piânkh, qui devient grand prêtre d’Amon et gouverneur du sud. On perd alors la Nubie, qui devient indépendante autour de **Napata**.\n\nÀ la mort de Ramsès XI, vers 1069, le pays se scinde. Dans le Delta, **Smendès**, un notable du nord, fonde à **Tanis** la XXIᵉ dynastie. À Thèbes, une lignée de **grands prêtres d’Amon** gouverne la Haute-Égypte, avec des titres royaux qu’ils prennent parfois. Les deux pouvoirs coopèrent et s’allient par mariage, mais le pays n’est plus un empire. C’est le début de la **Troisième Période intermédiaire** (vers 1069-664).\n\nLes tombes royales ne sont plus creusées dans la Vallée des Rois : les momies des grands pharaons sont rassemblées en secret dans des cachettes, découvertes au XIXᵉ siècle. La Palestine, elle, est devenue indépendante depuis longtemps, ce qui permet à David puis Salomon de bâtir un royaume. Les dates sont données à quelques années près.",
+      "consequences": [
+        "L’Égypte perd la Nubie, qui devient un royaume indépendant autour de Napata.",
+        "Le pays se partage : rois de Tanis au nord, grands prêtres d’Amon à Thèbes au sud.",
+        "Le Levant n’est plus contrôlé : Israël et Juda se constituent.",
+        "Les momies royales sont cachées pour les protéger du pillage."
+      ],
+      "territory": "fin-nouvel-1069",
+      "territoryNote": "Vers -1069, l’Égypte se divise : les rois de la XXIᵉ dynastie tiennent le Delta depuis Tanis ; les grands prêtres d’Amon gouvernent Thèbes et la Haute-Égypte jusqu’à Éléphantine. La Nubie (Kouch, Napata) est perdue, le Levant aussi. Voisins : les royaumes d’Israël et de Juda naissants, les cités phéniciennes libres, les Libyens installés dans le Delta, la Nubie indépendante.",
+      "sources": [
+        {
+          "label": "Wikipédia — Troisième Période intermédiaire",
+          "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_P%C3%A9riode_interm%C3%A9diaire"
+        },
+        {
+          "label": "Wikipédia — Ramsès XI",
+          "url": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_XI"
+        },
+        {
+          "label": "Wikipédia — Tanis",
+          "url": "https://fr.wikipedia.org/wiki/Tanis"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ramsès XI",
+          "role": "Dernier pharaon du Nouvel Empire",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32.64,
+            25.72
+          ]
+        },
+        {
+          "name": "Smendès",
+          "role": "Premier roi de la XXIᵉ dynastie à Tanis",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.88,
+            30.98
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chechonq-925",
+      "year": -925,
+      "title": "Chéchonq Ier, un pharaon libyen à Jérusalem",
+      "type": "politique",
+      "location": [
+        35.22,
+        31.78
+      ],
+      "zoom": 4,
+      "summary": "Vers 925, Chéchonq Ier, chef des Libyens installés en Égypte, réunifie le pays et mène une campagne en Palestine. La Bible le nomme Shishaq.",
+      "details": "Depuis des générations, des **Libyens** (Mâ, ou « Mashaouash ») sont installés en Égypte comme soldats et propriétaires. L’un de leurs chefs, **Chéchonq**, devient pharaon vers 945 et fonde la XXIIᵉ dynastie, dite « libyenne » ou « bubastite », d’après sa capitale **Bubastis**. Il place son fils comme grand prêtre d’Amon à Thèbes, ce qui rétablit l’unité du pays.\n\nVers 925, il lance une grande campagne en Palestine, dont le récit est gravé sur le temple d’Amon à Karnak : une liste de plus de 150 villes conquises, dont Megiddo, où une stèle a été retrouvée. La **Bible** le nomme **Shishaq** : il aurait pillé le Temple de Jérusalem au temps de **Roboam**, fils de Salomon. Le texte égyptien, lui, n’évoque pas Jérusalem de façon claire. Les historiens débattent donc de l’ampleur réelle du raid : plutôt une opération de pillage que d’annexion durable.\n\nChéchonq a surtout voulu rouvrir les routes commerciales du Levant et restaurer l’image d’un roi conquérant. Mais ses successeurs ne conservent pas l’unité : vers 820, la dynastie se divise et plusieurs petits rois, parfois libyens, s’installent dans le Delta. Les dates varient de quelques décennies.",
+      "consequences": [
+        "L’unité de l’Égypte est brièvement restaurée sous un roi d’origine libyenne.",
+        "Un raid ravage Judée, Israël et les routes caravanières, mais sans occupation durable.",
+        "Les Libyens deviennent la nouvelle élite militaire et politique.",
+        "À la fin de la dynastie, l’Égypte se divise de nouveau entre plusieurs rois locaux."
+      ],
+      "territory": "chechonq-925",
+      "territoryNote": "Vers -925, l’Égypte tient le Delta (Bubastis), la vallée du Nil jusqu’à Éléphantine, l’oasis de Kharga ; un raid atteint Gaza, Megiddo et la Judée mais sans occupation. La Nubie (Napata) est indépendante. Voisins : les royaumes d’Israël (nord) et de Juda (sud, Jérusalem), qui subissent le raid ; les cités phéniciennes ; la Nubie, au sud.",
+      "sources": [
+        {
+          "label": "Wikipédia — Chéchonq Ier",
+          "url": "https://fr.wikipedia.org/wiki/Ch%C3%A9chonq_Ier"
+        },
+        {
+          "label": "Wikipédia — XXIIe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXIIe_dynastie_%C3%A9gyptienne"
+        },
+        {
+          "label": "Wikipédia — Roboam",
+          "url": "https://fr.wikipedia.org/wiki/Roboam"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Chéchonq Ier",
+          "role": "Pharaon libyen, fondateur de la XXIIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.5,
+            30.57
+          ]
+        },
+        {
+          "name": "Roboam",
+          "role": "Roi de Juda",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "position": [
+            35.22,
+            31.78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piankhy-728",
+      "year": -728,
+      "title": "Piânkhy et les pharaons kouchites",
+      "type": "chute",
+      "location": [
+        31.05,
+        18.55
+      ],
+      "zoom": 4,
+      "summary": "Vers 728, le roi de Napata Piânkhy descend le Nil, bat les princes du Delta et réunit l’Égypte. Ses héritiers forment la XXVᵉ dynastie, celle des pharaons noirs.",
+      "details": "Au sud, le royaume de **Kouch**, héritier de la Nubie ancienne, s’est reconstitué autour de **Napata**, au pied du Gebel Barkal, la montagne sacrée du dieu Amon. Ses rois, qui se disent les vrais défenseurs de l’ordre égyptien, ont étendu leur influence sur Thèbes, où la fille du roi **Kachta** est devenue « divine adoratrice d’Amon ».\n\nVers 728 (an 21 de son règne), **Piânkhy** réagit à l’expansion d’un prince du Delta, **Tefnakht** de Saïs, qui s’est constitué un royaume du nord. Il envoie son armée, qui remonte puis redescend le Nil, soumet plusieurs villes, dont Hermopolis, puis Memphis, et reçoit la soumission de tous les princes. Une grande stèle racontant cette campagne est dressée au Gebel Barkal : elle montre un roi pieux, qui épargne les vaincus et déteste qu’on laisse mourir de faim des chevaux. Puis il repart pour Napata, sans s’installer en Égypte.\n\nC’est son frère **Chabaka** qui, vers 716, fonde officiellement la **XXVᵉ dynastie** et règne à Memphis. Ces pharaons, qu’on appelle parfois « noirs », restaurent la religion traditionnelle, bâtissent des temples et reprennent l’architecture des pyramides. Les dates sont connues à quelques années près.",
+      "consequences": [
+        "La vallée du Nil entière, de la 4ᵉ cataracte à la Méditerranée, est réunie sous un roi kouchite.",
+        "Les princes du Delta sont soumis, mais gardent leurs territoires comme vassaux.",
+        "Un royaume africain gouverne l’Égypte ; les rois de Kouch se font enterrer en pyramides à Nouri et à El-Kourrou.",
+        "Le Levant, tombé sous le joug assyrien, devient une frontière dangereuse."
+      ],
+      "territory": "piankhy-728",
+      "territoryNote": "Vers -728, le royaume de Kouch (Napata) tient la Nubie jusqu’à la 4ᵉ cataracte et au-delà, et la Haute-Égypte jusqu’à Thèbes ; Piânkhy soumet aussi la Moyenne-Égypte et les princes du Delta (Tefnakht de Saïs, Osorkon de Tanis), qui restent vassaux. Voisins : l’Assyrie de Tiglath-Phalasar III, qui domine déjà la Syrie ; Israël et Juda ; les Libyens du Delta occidental.",
+      "sources": [
+        {
+          "label": "Wikipédia — Piânkhy",
+          "url": "https://fr.wikipedia.org/wiki/Pi%C3%A2nkhy"
+        },
+        {
+          "label": "Wikipédia — XXVe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXVe_dynastie_%C3%A9gyptienne"
+        },
+        {
+          "label": "Wikipédia — Royaume de Koush",
+          "url": "https://fr.wikipedia.org/wiki/Royaume_de_Koush"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Kouch de Piânkhy",
+          "Coalition des princes du Delta de Tefnakht"
+        ],
+        "commanders": [
+          "Piânkhy",
+          "Tefnakht"
+        ],
+        "outcome": "Victoire kouchite ; soumission des princes du Delta",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée de Piânkhy",
+          "from": "Napata",
+          "faction": "nubiens",
+          "path": [
+            [
+              31.05,
+              18.55
+            ],
+            [
+              32.64,
+              25.72
+            ],
+            [
+              30.75,
+              28.1
+            ],
+            [
+              31.25,
+              29.85
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Princes du Delta",
+          "from": "Saïs",
+          "faction": "egyptiens",
+          "path": [
+            [
+              30.77,
+              31
+            ],
+            [
+              31,
+              30.4
+            ],
+            [
+              31.25,
+              29.85
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Piânkhy",
+          "role": "Roi de Napata, fondateur de la domination kouchite",
+          "faction": "nubiens",
+          "archetype": "roi",
+          "position": [
+            31.05,
+            18.55
+          ],
+          "person": "piankhy"
+        }
+      ]
+    },
+    {
+      "id": "assarhaddon-671",
+      "year": -671,
+      "title": "Assarhaddon prend Memphis",
+      "type": "bataille",
+      "location": [
+        31.25,
+        29.85
+      ],
+      "zoom": 4,
+      "summary": "En 671, le roi assyrien Assarhaddon bat Taharqa et prend Memphis. En 663, Assurbanipal pille Thèbes. L’Égypte devient un vassal de l’Assyrie.",
+      "details": "Les pharaons kouchites ont pris parti pour les ennemis de l’**Assyrie**, grande puissance du nord de la Mésopotamie, en soutenant les révoltes de Juda et des cités de Phénicie. **Taharqa** (vers 690-664), le plus puissant d’entre eux, est attaqué par **Assarhaddon**, roi d’Assyrie (680-669). Une première campagne, en 674, échoue à la frontière du Delta. En **671**, le roi assyrien revient, traverse le Sinaï avec des chameaux fournis par les Arabes et bat Taharqa, qui doit fuir vers le sud. **Memphis** est prise, la famille royale est capturée, et le pharaon n’est sauvé que par sa fuite.\n\nAssarhaddon divise le Delta entre des princes loyaux, dont **Néchao de Saïs**, mais ceux-ci se soulèvent dès que l’Assyrie s’éloigne. À la mort du roi, en 669, son fils **Assurbanipal** reprend la route de l’Égypte (667), puis, en **663**, vainc le successeur de Taharqa, **Tanoutamon**, et saccage **Thèbes**, la grande ville sainte. Le choc est tel que le prophète Nahum s’en souvient plus tard.\n\nL’occupation reste cependant mince : l’Assyrie contrôle le Delta par ses vassaux et n’installe pas d’administration. Les dates sont données à quelques années près, et les chiffres des armées nous sont inconnus.",
+      "consequences": [
+        "Memphis et le Delta passent sous la tutelle assyrienne, par l’intermédiaire de princes égyptiens vassaux.",
+        "Les rois kouchites sont chassés d’Égypte et se replient définitivement à Napata, puis à Méroé.",
+        "Thèbes est pillée en 663, perd ses richesses et son prestige.",
+        "Néchao de Saïs, vassal assyrien, prépare la dynastie saïte de son fils."
+      ],
+      "territory": "assarhaddon-671",
+      "territoryNote": "Vers -671, l’Assyrie d’Assarhaddon tient Memphis et le Delta par des princes vassaux (Néchao Ier de Saïs). Les Kouchites de Taharqa se maintiennent en Haute-Égypte jusqu’à Thèbes, puis se replient vers la Nubie (Napata) après 663. Rivaux : l’Assyrie, maîtresse du Levant (Israël détruit, Juda vassal) ; les cités phéniciennes soumises.",
+      "sources": [
+        {
+          "label": "Wikipédia — Assarhaddon",
+          "url": "https://fr.wikipedia.org/wiki/Assarhaddon"
+        },
+        {
+          "label": "Wikipédia — Taharqa",
+          "url": "https://fr.wikipedia.org/wiki/Taharqa"
+        },
+        {
+          "label": "Wikipédia — Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie d’Assarhaddon",
+          "Égypte kouchite de Taharqa"
+        ],
+        "commanders": [
+          "Assarhaddon",
+          "Taharqa"
+        ],
+        "outcome": "Victoire assyrienne ; prise de Memphis",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Assarhaddon",
+          "from": "Ninive",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              38,
+              36.8
+            ],
+            [
+              36.3,
+              33.5
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              32.3,
+              30.85
+            ],
+            [
+              31.25,
+              29.85
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée de Taharqa",
+          "from": "Thèbes",
+          "faction": "nubiens",
+          "path": [
+            [
+              32.64,
+              25.72
+            ],
+            [
+              31.5,
+              28.3
+            ],
+            [
+              31.25,
+              29.85
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assarhaddon",
+          "role": "Roi d’Assyrie",
+          "faction": "mesopotamiens",
+          "archetype": "roi",
+          "position": [
+            32.3,
+            30.85
+          ]
+        },
+        {
+          "name": "Taharqa",
+          "role": "Pharaon kouchite de la XXVᵉ dynastie",
+          "faction": "nubiens",
+          "archetype": "roi",
+          "position": [
+            31.25,
+            29.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psammetique-664",
+      "year": -664,
+      "title": "Psammétique Ier et la renaissance saïte",
+      "type": "fondation",
+      "location": [
+        30.77,
+        31
+      ],
+      "zoom": 4.5,
+      "summary": "En 664, Psammétique Ier, prince de Saïs, devient roi d’Égypte. Il se libère de l’Assyrie en quelques années et réunifie le pays : c’est la XXVIᵉ dynastie.",
+      "details": "**Psammétique Ier** est le fils de **Néchao Ier**, prince de **Saïs** (dans le Delta occidental) tué par les Kouchites. L’Assyrie le met sur le trône du Delta vers 664. Il est d’abord un vassal. Mais **Assurbanipal**, occupé par une guerre contre Babylone et l’Élam, laisse l’Égypte à elle-même. Psammétique en profite : il s’allie avec **Gygès**, roi de Lydie, qui lui envoie des **mercenaires grecs** et cariens, expulse les garnisons assyriennes, et réunifie le pays jusqu’à Thèbes. Pour obtenir le ralliement du sud, il fait adopter sa fille **Nitocris Ire** par la « divine adoratrice d’Amon » (en 656).\n\nL’Égypte entre dans une époque de **renaissance** (« saïte »). Les artistes copient l’Ancien Empire, les temples sont rénovés, la religion des animaux sacrés est mise en avant. Le roi installe des mercenaires grecs à **Daphné** et des marchands grecs à **Naucratis**, port du Delta, et fait faire un recensement. Il règne cinquante-quatre ans (vers 664-610) et fait de Saïs la capitale.\n\nParallèlement, il s’allie avec l’Assyrie contre la menace babylonienne. Les dates, comme pour toute cette période, divergent de quelques années selon les auteurs.",
+      "consequences": [
+        "L’Égypte est réunifiée, du Delta à Éléphantine, sous la 26ᵉ dynastie, avec Saïs pour capitale.",
+        "Les garnisons assyriennes sont expulsées ; l’Égypte retrouve son indépendance.",
+        "Les mercenaires grecs et cariens deviennent la base de l’armée ; Naucratis, comptoir grec, se développe.",
+        "Les arts archaïsants de l’époque saïte imitent l’Ancien Empire."
+      ],
+      "territory": "psammetique-664",
+      "territoryNote": "Vers -664, l’Égypte saïte tient le Delta, la vallée du Nil jusqu’à Éléphantine (Thèbes ralliée en 656) et les oasis ; la Nubie (Napata) est perdue, le Levant est assyrien. Capitale : Saïs. Rivaux : l’Assyrie, en déclin ; le royaume de Kouch (Napata, puis Méroé) au sud ; Babylone, qui monte ; la Lydie, alliée.",
+      "sources": [
+        {
+          "label": "Wikipédia — Psammétique Ier",
+          "url": "https://fr.wikipedia.org/wiki/Psamm%C3%A9tique_Ier"
+        },
+        {
+          "label": "Wikipédia — XXVIe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXVIe_dynastie_%C3%A9gyptienne"
+        },
+        {
+          "label": "Wikipédia — Naucratis",
+          "url": "https://fr.wikipedia.org/wiki/Naucratis"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Psammétique Ier",
+          "role": "Fondateur de la XXVIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            30.77,
+            31
+          ]
+        },
+        {
+          "name": "Gygès",
+          "role": "Roi de Lydie, allié de Psammétique",
+          "faction": "grecs-macedoniens",
+          "archetype": "roi",
+          "position": [
+            28,
+            38.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nekao-605",
+      "year": -605,
+      "title": "Nékao II à Karkemish",
+      "type": "bataille",
+      "location": [
+        38,
+        36.83
+      ],
+      "zoom": 4.5,
+      "summary": "En 605, Nékao II, fils de Psammétique Ier, tente de soutenir les Assyriens contre Babylone à Karkemish. Il est battu par Nabuchodonosor II et perd le Levant.",
+      "details": "**Nékao II** (610-595), fils de Psammétique, mène une politique de puissance vers l’est. En 609, il marche vers l’Euphrate pour soutenir les derniers Assyriens, assiégés par les **Babyloniens** et les **Mèdes**, dont ils ont perdu Ninive en 612. À **Megiddo**, il bat et tue le roi de Juda, **Josias**, qui voulait l’arrêter, puis installe un roi docile à Jérusalem. La Bible raconte l’épisode.\n\nL’Égypte tient alors la Syrie-Palestine un temps, mais la guerre change : en **605**, le prince héritier babylonien **Nabuchodonosor** attaque l’armée égyptienne à **Karkemish**, sur l’Euphrate, et la défait à plates coutures. Le prophète Jérémie décrit ce désastre. Nékao se replie vers l’Égypte, perdant le Levant, tandis que Babylone devient la grande puissance régionale.\n\nNékao II s’illustre aussi sur les mers. Hérodote lui prête une expédition de marins phéniciens qui, en trois ans, font le tour de l’Afrique, et un projet de canal reliant le Nil à la mer Rouge, qui ne sera achevé que sous Darius. En 601, il arrête une première invasion de l’Égypte par Nabuchodonosor, mais sans reprendre Canaan. Les dates sont assurées à un an près.",
+      "consequences": [
+        "L’Égypte perd la Syrie et la Palestine, que Babylone annexe jusqu’au « torrent d’Égypte ».",
+        "Juda passe d’un suzerain à l’autre, ce qui prépare sa destruction en 586.",
+        "La frontière nord-est du Delta devient l’enjeu majeur de la sécurité égyptienne.",
+        "La flotte et le commerce maritime restent un outil de puissance, avec un canal vers la mer Rouge entrepris."
+      ],
+      "territory": "nekao-605",
+      "territoryNote": "Vers -605, l’Égypte saïte tient le Delta, la vallée du Nil jusqu’à Éléphantine, les oasis et, jusqu’à cette défaite, la Palestine et le sud de la Syrie, perdus ensuite jusqu’au « torrent d’Égypte » (Wadi el-Arish). Rivaux : l’Empire néo-babylonien de Nabuchodonosor II, vainqueur ; les Mèdes, alliés de Babylone ; le royaume de Juda, vassal fluctuant ; les derniers Assyriens, détruits.",
+      "sources": [
+        {
+          "label": "Wikipédia — Nékao II",
+          "url": "https://fr.wikipedia.org/wiki/N%C3%A9kao_II"
+        },
+        {
+          "label": "Wikipédia — Bataille de Karkemish",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Karkemish"
+        },
+        {
+          "label": "Wikipédia — Nabuchodonosor II",
+          "url": "https://fr.wikipedia.org/wiki/Nabuchodonosor_II"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Égypte de Nékao II et derniers Assyriens",
+          "Babylone de Nabuchodonosor II"
+        ],
+        "commanders": [
+          "Nékao II",
+          "Nabuchodonosor II"
+        ],
+        "outcome": "Victoire babylonienne décisive",
+        "forces": "Inconnues",
+        "losses": "Lourdes pertes égyptiennes selon la Bible et les chroniques babyloniennes"
+      },
+      "armies": [
+        {
+          "side": "Armée de Nékao II",
+          "from": "Saïs",
+          "faction": "egyptiens",
+          "path": [
+            [
+              30.77,
+              31
+            ],
+            [
+              32.3,
+              30.85
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              35.18,
+              32.58
+            ],
+            [
+              36.3,
+              33.5
+            ],
+            [
+              38,
+              36.83
+            ]
+          ],
+          "strength": 3
+        },
+        {
+          "side": "Armée de Nabuchodonosor",
+          "from": "Babylone",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              44.42,
+              32.54
+            ],
+            [
+              41,
+              34.5
+            ],
+            [
+              39.5,
+              35.8
+            ],
+            [
+              38,
+              36.83
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        }
+      ],
+      "figures": [
+        {
+          "name": "Nékao II",
+          "role": "Pharaon de la XXVIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            37.5,
+            36.5
+          ]
+        },
+        {
+          "name": "Nabuchodonosor II",
+          "role": "Roi de Babylone",
+          "faction": "mesopotamiens",
+          "archetype": "roi",
+          "position": [
+            38.5,
+            36.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amasis-570",
+      "year": -570,
+      "title": "Amasis et l’Égypte ouverte aux Grecs",
+      "type": "politique",
+      "location": [
+        30.58,
+        30.9
+      ],
+      "zoom": 4.5,
+      "summary": "Vers 570, le général Amasis prend le pouvoir. Pendant quarante ans, il gouverne une Égypte prospère et confie à Naucratis le commerce avec les Grecs.",
+      "details": "En 570, le pharaon **Apriès**, battu en Cyrénaïque, est renversé par une révolte de l’armée : un général nommé **Amasis** (Ahmôsis II) prend sa place. Hérodote raconte comment ce roi d’origine modeste gagna l’estime de son peuple en se moquant de lui-même : une cuvette d’or, dont on avait fait une statue de dieu, avait d’abord servi à se laver les pieds.\n\nAmasis règne jusqu’à 526. Il fait de **Naucratis**, port du Delta, le seul comptoir ouvert aux Grecs : une manière de concentrer les taxes et de surveiller les étrangers, mais aussi d’attirer l’argent grec. Il épouse une femme de Cyrène, noue des alliances avec **Polycrate**, tyran de Samos, et avec **Crésus**, roi de Lydie, contre la menace perse qui monte. Il fait offrir des dons au temple de Delphes et rebâtit des temples égyptiens.\n\nL’économie est à son apogée : 20 000 villes, selon Hérodote, est une exagération, mais le pays est riche et densément peuplé. Mais la puissance perse de **Cyrus**, qui a conquis Lydie et Babylone, regarde vers l’ouest. Amasis meurt en 526, quelques mois avant l’attaque de **Cambyse**. L’Égypte n’est plus qu’un pays de vallée et de delta, sans empire.",
+      "consequences": [
+        "L’Égypte reste un État riche et indépendant, de la Méditerranée à Éléphantine.",
+        "Naucratis est le seul comptoir grec légalement ouvert : le commerce grec se concentre dans le Delta.",
+        "L’alliance avec Samos, Cyrène et la Lydie vise à contenir la Perse.",
+        "Aucune conquête hors des frontières : l’Égypte est devenue une puissance défensive."
+      ],
+      "territory": "amasis-570",
+      "territoryNote": "Vers -570, l’Égypte tient le Delta, la vallée du Nil jusqu’à Éléphantine (limite avec Kouch), les oasis occidentales et, par alliance, Cyrène ; le Levant est babylonien. Capitale : Saïs. Voisins et rivaux : l’Empire néo-babylonien au nord-est ; la Lydie et Samos (alliées) ; Cyrène (grecque, alliée) ; le royaume de Kouch (Napata, Méroé) au sud.",
+      "sources": [
+        {
+          "label": "Wikipédia — Amasis II",
+          "url": "https://fr.wikipedia.org/wiki/Ahm%C3%B4sis_II"
+        },
+        {
+          "label": "Wikipédia — Naucratis",
+          "url": "https://fr.wikipedia.org/wiki/Naucratis"
+        },
+        {
+          "label": "Wikipédia — XXVIe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXVIe_dynastie_%C3%A9gyptienne"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Amasis II",
+          "role": "Pharaon de la XXVIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            30.58,
+            30.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peluse-525",
+      "year": -525,
+      "title": "Péluse : la fin de l’Égypte saïte",
+      "type": "bataille",
+      "location": [
+        32.55,
+        31.04
+      ],
+      "zoom": 5.5,
+      "summary": "En 525, Cambyse II bat le pharaon Psammétique III à Péluse, porte du Delta, puis prend Memphis. L’Égypte devient une satrapie perse.",
+      "details": "Le pharaon **Amasis** meurt en 526, quelques mois avant l’attaque perse. Son fils **Psammétique III** monte sur un trône menacé : **Cambyse II**, fils de Cyrus et roi des Perses, prépare depuis plusieurs années l’invasion de l’Égypte. Selon Hérodote, un mercenaire grec du roi, **Phanès d’Halicarnasse**, passe chez Cambyse et lui indique comment traverser le désert du Sinaï avec l’aide des Arabes, qui fournissent l’eau.\n\nLa bataille se livre en 525 à **Péluse**, porte orientale du Delta. Hérodote raconte que les Perses placent devant leur ligne des chats et d’autres animaux sacrés, pour que les Égyptiens n’osent pas tirer ; l’anecdote est tardive et douteuse. Les troupes égyptiennes, dont des mercenaires grecs et cariens, sont battues. Péluse tombe, puis **Memphis**, capitale du pays, après un siège. Psammétique est capturé et sera exilé ou exécuté, selon les versions.\n\nCambyse prend ensuite un titre de pharaon et honore officiellement les dieux locaux, selon les sources égyptiennes, alors que les Grecs le décrivent comme un fou sacrilège. L’Égypte devient une satrapie, la première étape d’une domination de plus d’un siècle (la XXVIIᵉ dynastie, 525-404). Cette date de 525 est l’une des mieux établies de l’histoire égyptienne tardive. Ce sont presque tous les contacts du pays avec l’Orient qui sont désormais organisés depuis Persépolis et Suse.",
+      "consequences": [
+        "L’Égypte, de la Méditerranée à Éléphantine, devient une satrapie perse, avec Memphis pour centre.",
+        "La dynastie saïte s’éteint ; plus aucun roi égyptien ne règne pendant plus d’un siècle.",
+        "Chypre et les villes phéniciennes fournissent la flotte perse ; la Cyrénaïque reconnaît la suzeraineté du Grand Roi.",
+        "Des Égyptiens servent dans l’administration royale perse et leurs temples gardent leurs revenus."
+      ],
+      "territory": "peluse-525",
+      "territoryNote": "Vers -525, l’Égypte, du Delta à Éléphantine, passe sous Cambyse II comme satrapie perse, avec la Cyrénaïque vassale. Le pays n’a plus de Levant depuis Karkemish. Rivaux : l’Empire perse achéménide, qui tient aussi la Babylonie, la Syrie, la Phénicie et l’Anatolie ; le royaume de Kouch (Méroé, Napata), indépendant au sud ; les cités grecques et les Libyens à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Bataille de Péluse (525 av. J.-C.)",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_P%C3%A9luse"
+        },
+        {
+          "label": "Wikipédia — Cambyse II",
+          "url": "https://fr.wikipedia.org/wiki/Cambyse_II"
+        },
+        {
+          "label": "Wikipédia — Psammétique III",
+          "url": "https://fr.wikipedia.org/wiki/Psamm%C3%A9tique_III"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Perses de Cambyse II",
+          "Égyptiens de Psammétique III"
+        ],
+        "commanders": [
+          "Cambyse II",
+          "Psammétique III"
+        ],
+        "outcome": "Victoire perse ; chute de Memphis, fin de la 26ᵉ dynastie",
+        "forces": "Inconnues ; Hérodote parle de mercenaires grecs et cariens côté égyptien",
+        "losses": "Inconnues ; massacre de mercenaires selon Hérodote"
+      },
+      "armies": [
+        {
+          "id": "cambyse",
+          "side": "Armée de Cambyse",
+          "from": "Sidon",
+          "faction": "parthes-perses",
+          "path": [
+            [
+              35.37,
+              33.57
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              32.55,
+              31.04
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée égyptienne",
+          "from": "Memphis",
+          "faction": "egyptiens",
+          "path": [
+            [
+              31.25,
+              29.85
+            ],
+            [
+              32,
+              30.6
+            ],
+            [
+              32.55,
+              31.04
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Psammétique III",
+          "role": "Dernier pharaon de la XXVIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32,
+            30.7
+          ]
+        },
+        {
+          "name": "Cambyse II",
+          "role": "Grand Roi, futur pharaon",
+          "faction": "parthes-perses",
+          "archetype": "grand-roi",
+          "position": [
+            32.3,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amyrtee-404",
+      "year": -404,
+      "title": "Amyrtée libère l’Égypte des Perses",
+      "type": "politique",
+      "location": [
+        30.77,
+        31
+      ],
+      "zoom": 4,
+      "summary": "En 404, Amyrtée de Saïs chasse les Perses du Delta. L’Égypte retrouve soixante ans d’indépendance, sous les XXVIIIᵉ, XXIXᵉ et XXXᵉ dynasties.",
+      "details": "Depuis la conquête de **Cambyse** (525), l’Égypte est une **satrapie perse** (la XXVIIᵉ dynastie, 525-404). Darius Iᵉʳ y a laissé de grands travaux, dont le canal vers la mer Rouge et le temple d’Hibis dans l’oasis de Kharga. Les Égyptiens, qui gardent leur religion et leurs temples, se révoltent plusieurs fois, en 486, en 460-454 avec l’aide d’**Athènes**, et enfin à la mort de Darius II.\n\nEn **404**, un prince du Delta, **Amyrtée** (un descendant des Saïtes), prend le pouvoir à Saïs. Il n’est reconnu que dans le Delta d’abord, mais son successeur **Néphéritès Ier** (399) fonde la XXIXᵉ dynastie à **Mendès**. La XXXᵉ dynastie, celle de **Nectanébo Ier** (380-362) et de **Téos**, puis **Nectanébo II**, repousse plusieurs expéditions perses, en 391 avec l’aide du roi de Chypre, Évagoras, et en 373 grâce à l’Athénien Chabrias et à des troupes grecques. Ces rois bâtissent des temples, dont celui d’Isis à Philae.\n\nPendant 60 ans, l’Égypte est donc indépendante. Mais les Perses, qui ont réprimé la révolte de Sidon, préparent la reconquête. Les dates précises de cette période, très discutées, varient de quelques années.",
+      "consequences": [
+        "L’Égypte reprend son indépendance, avec le Delta et la vallée du Nil jusqu’à Éléphantine.",
+        "Des mercenaires grecs et des généraux athéniens (Chabrias) défendent le pays.",
+        "De grands temples sont bâtis : Philae, Behbeit el-Hagar, Saqqarah.",
+        "Les Perses ne renoncent pas : cinq tentatives de reconquête échouent avant 343."
+      ],
+      "territory": "amyrtee-404",
+      "territoryNote": "Vers -404, l’Égypte, libérée de la satrapie perse, tient le Delta (Saïs, Mendès) et peu à peu la vallée jusqu’à Éléphantine ; la Cyrénaïque et le Levant échappent. Rivaux : l’Empire perse achéménide, qui prépare la reconquête depuis la Phénicie ; les Grecs d’Athènes et de Cyrène, parfois alliés ; le royaume de Méroé en Nubie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Amyrtée",
+          "url": "https://fr.wikipedia.org/wiki/Amyrt%C3%A9e"
+        },
+        {
+          "label": "Wikipédia — XXVIIe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXVIIe_dynastie_%C3%A9gyptienne"
+        },
+        {
+          "label": "Wikipédia — XXXe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXXe_dynastie_%C3%A9gyptienne"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Amyrtée",
+          "role": "Pharaon, libérateur du Delta",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            30.77,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nectanebo-343",
+      "year": -343,
+      "title": "Nectanébo II et la seconde conquête perse",
+      "type": "bataille",
+      "location": [
+        32.55,
+        31.04
+      ],
+      "zoom": 5,
+      "summary": "En 343, le Grand Roi Artaxerxès III écrase Nectanébo II, dernier pharaon égyptien de souche, à Péluse. L’Égypte retombe sous domination perse.",
+      "details": "**Nectanébo II** (360-343), dernier souverain de la XXXᵉ dynastie, passe pour un grand bâtisseur et un roi pieux. Mais il règne sur un pays menacé. En 351, **Artaxerxès III** a déjà échoué dans une première tentative. Le roi perse a ensuite écrasé la révolte de Sidon (345) grâce à une aide grecque, celle du Rhodien **Mentor**, et il a regroupé 330 000 hommes, selon Diodore, un chiffre manifestement excessif.\n\nVers l’hiver 343, il envahit l’Égypte par le Sinaï. Nectanébo dispose de forces importantes, avec 20 000 mercenaires grecs, mais il commet des erreurs. Les Perses passent à **Péluse** et prennent la place par une habile manœuvre, puis divisent leurs forces pour s’emparer des autres villes du Delta, tandis que Nectanébo, craignant d’être encerclé, se replie sur **Memphis**. Les mercenaires grecs négocient leur reddition, et le pharaon s’enfuit vers la Haute-Égypte, puis en Nubie, où il disparaît de l’histoire.\n\nArtaxerxès rase les murs des villes, pille les temples et, dit-on, tue le bœuf Apis, geste qui lui vaut la haine des Égyptiens. Le pays redevient une satrapie. C’est le dernier pharaon d’origine égyptienne : plus aucun roi de souche ne régnera. La date de 343 est classique ; certains auteurs disent 342.",
+      "consequences": [
+        "L’Égypte redevient une satrapie perse (XXXIᵉ dynastie), avec Memphis pour centre.",
+        "Les murs des villes du Delta sont démantelés, les temples pillés.",
+        "Nectanébo II, dernier pharaon égyptien, se réfugie en Nubie.",
+        "Dix ans plus tard, l’arrivée d’Alexandre est accueillie comme une libération."
+      ],
+      "territory": "nectanebo-343",
+      "territoryNote": "Vers -343, l’Égypte, de la Méditerranée à Éléphantine, retombe sous la satrapie perse d’Artaxerxès III ; la Haute-Égypte est soumise après la chute de Memphis. Rivaux : l’Empire perse achéménide, qui tient aussi la Phénicie, Chypre et la Syrie ; les mercenaires grecs, qui passent aux Perses ; le royaume de Méroé en Nubie, refuge du pharaon.",
+      "sources": [
+        {
+          "label": "Wikipédia — Nectanébo II",
+          "url": "https://fr.wikipedia.org/wiki/Nectan%C3%A9bo_II"
+        },
+        {
+          "label": "Wikipédia — Artaxerxès III",
+          "url": "https://fr.wikipedia.org/wiki/Artaxerx%C3%A8s_III"
+        },
+        {
+          "label": "Wikipédia — XXXe dynastie égyptienne",
+          "url": "https://fr.wikipedia.org/wiki/XXXe_dynastie_%C3%A9gyptienne"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Perses d’Artaxerxès III",
+          "Égyptiens de Nectanébo II et mercenaires grecs"
+        ],
+        "commanders": [
+          "Artaxerxès III",
+          "Nectanébo II",
+          "Mentor de Rhodes (côté perse)"
+        ],
+        "outcome": "Victoire perse ; chute de Péluse puis de Memphis",
+        "forces": "Selon Diodore, 330 000 Perses et 100 000 Égyptiens, chiffres manifestement exagérés",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Artaxerxès III",
+          "from": "Sidon",
+          "faction": "parthes-perses",
+          "path": [
+            [
+              35.37,
+              33.57
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              33.4,
+              31.1
+            ],
+            [
+              32.55,
+              31.04
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée de Nectanébo II",
+          "from": "Memphis",
+          "faction": "egyptiens",
+          "path": [
+            [
+              31.25,
+              29.85
+            ],
+            [
+              32,
+              30.6
+            ],
+            [
+              32.55,
+              31.04
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Artaxerxès III",
+          "role": "Grand Roi de Perse",
+          "faction": "parthes-perses",
+          "archetype": "grand-roi",
+          "position": [
+            33,
+            31.1
+          ]
+        },
+        {
+          "name": "Nectanébo II",
+          "role": "Dernier pharaon de souche égyptienne",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            32,
+            30.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alexandre-332",
+      "year": -332,
+      "title": "Alexandre le Grand en Égypte",
+      "type": "fondation",
+      "location": [
+        25.5,
+        29.2
+      ],
+      "zoom": 4,
+      "summary": "En 332, Alexandre entre en Égypte sans combat : les Perses se rendent et les Égyptiens l’accueillent en libérateur. Il fonde Alexandrie en 331 et consulte l’oracle d’Ammon à Siwa.",
+      "details": "Après sa victoire d’**Issos** (333) et le siège de **Tyr** (332), **Alexandre le Grand**, roi de Macédoine, s’empare de Gaza et se dirige vers l’Égypte. Le satrape perse **Mazakès** lui livre **Memphis** sans résistance : les Égyptiens, qui n’ont pas oublié les profanations d’Artaxerxès III, accueillent le jeune roi comme un libérateur. À Memphis, il sacrifie au bœuf Apis, geste de respect envers les cultes locaux.\n\nAu début de 331, il fonde sur la côte, face à l’île de Pharos, une ville qui portera son nom : **Alexandrie**. Il fait ensuite un voyage dans le désert jusqu’à l’oasis de **Siwa**, où le prêtre de l’oracle d’**Amon** (que les Grecs identifient à Zeus) le salue comme fils du dieu. Cet épisode nourrit la légende d’une origine divine. Selon la tradition, il est aussi couronné pharaon à Memphis, mais le fait n’est pas assuré.\n\nIl repart au printemps 331 vers l’est pour affronter Darius III. Il laisse la gestion à des officiers macédoniens et à des Égyptiens, dont **Cléomène de Naucratis**, chargé de bâtir Alexandrie. L’Égypte devient une province du nouvel empire. Après sa mort en 323, elle sera le premier lot de l’empire à passer aux mains d’un de ses généraux, Ptolémée.",
+      "consequences": [
+        "L’Égypte passe de la Perse à l’empire d’Alexandre sans combat.",
+        "Alexandrie, fondée en 331, devient le grand port de la Méditerranée orientale.",
+        "Alexandre respecte les temples et les cultes, ce qui rallie les prêtres.",
+        "Le pays, riche en blé, devient une base économique du nouvel empire."
+      ],
+      "territory": "alexandre-332",
+      "territoryNote": "Vers -332, l’Égypte, du Delta à Éléphantine et à l’oasis de Siwa, passe de la satrapie perse à l’empire d’Alexandre, sans combat. Alexandre tient aussi la Syrie, la Phénicie et l’Asie Mineure ; Alexandrie est fondée en 331. Rivaux : l’Empire perse de Darius III, battu à Issos mais encore puissant à l’est ; la Cyrénaïque, qui se rallie ; le royaume de Méroé, au sud.",
+      "sources": [
+        {
+          "label": "Wikipédia — Alexandre le Grand",
+          "url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+        },
+        {
+          "label": "Wikipédia — Alexandrie",
+          "url": "https://fr.wikipedia.org/wiki/Alexandrie"
+        },
+        {
+          "label": "Wikipédia — Siwa",
+          "url": "https://fr.wikipedia.org/wiki/Siwa_(oasis)"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Alexandre le Grand",
+          "role": "Roi de Macédoine, pharaon d’Égypte",
+          "faction": "grecs-macedoniens",
+          "archetype": "roi",
+          "position": [
+            31.25,
+            29.85
+          ]
+        },
+        {
+          "name": "Mazakès",
+          "role": "Satrape perse d’Égypte",
+          "faction": "parthes-perses",
+          "archetype": "general",
+          "position": [
+            31.3,
+            29.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ptolemee-305",
+      "year": -305,
+      "title": "Ptolémée Ier et la naissance du royaume lagide",
+      "type": "fondation",
+      "location": [
+        29.92,
+        31.2
+      ],
+      "zoom": 4,
+      "summary": "En 305, Ptolémée, ancien général d’Alexandre, se proclame roi d’Égypte. Il fonde la dynastie lagide et fait d’Alexandrie sa capitale.",
+      "details": "Quand **Alexandre** meurt en 323, ses généraux, les **diadoques** (« successeurs »), se partagent l’empire. **Ptolémée**, fils de Lagos, obtient l’Égypte : il y arrive en 323 et se fait aussitôt remarquer en détournant le corps d’Alexandre, destiné à la Macédoine, qui sera enterré à Memphis, puis à Alexandrie. Il s’impose contre **Perdiccas**, qui voulait l’attaquer en 321, et gagne la guerre contre **Antigone le Borgne**, qui voulait tout reprendre.\n\nEn **305**, quand ses rivaux prennent le titre de roi, il fait de même et devient **Ptolémée Ier Sôter** (« le Sauveur »). Il garde la côte syrienne et la Cœlé-Syrie (la Syrie creuse), qui provoqueront des guerres avec les **Séleucides**, rois d’Asie, pendant un siècle. Il fait d’**Alexandrie** sa capitale, à la place de Memphis, et commence les grands travaux.\n\nSon régime est une **monarchie bicéphale** : Grecs et Macédoniens, qui dirigent l’armée et l’administration, d’un côté ; Égyptiens, qui gardent leurs temples et leur droit, de l’autre. Le roi se présente aux deux peuples sous des visages différents. Les Lagides régneront près de trois siècles. La date de 305 est assurée, car elle repose sur des documents contemporains.",
+      "consequences": [
+        "La dynastie lagide fonde un royaume hellénistique qui durera 275 ans.",
+        "Alexandrie, nouvelle capitale, supplante Memphis ; le corps d’Alexandre y est transféré.",
+        "La Cœlé-Syrie, la Phénicie du sud, Chypre et la Cyrénaïque passent sous contrôle ptolémaïque.",
+        "Les prêtres égyptiens sont ménagés ; les Grecs forment l’élite militaire."
+      ],
+      "territory": "ptolemee-305",
+      "territoryNote": "Vers -305, le royaume lagide tient l’Égypte (Delta, vallée jusqu’à Éléphantine, oasis), la Cyrénaïque, Chypre, la Cœlé-Syrie, avec la Palestine et la côte phénicienne. Capitale : Alexandrie. Rivaux : l’Empire séleucide (Syrie, Mésopotamie) de Séleucos Ier ; la Macédoine d’Antigonides ; le royaume de Méroé, au sud ; Rhodes, amie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Ptolémée Ier",
+          "url": "https://fr.wikipedia.org/wiki/Ptol%C3%A9m%C3%A9e_Ier"
+        },
+        {
+          "label": "Wikipédia — Diadoques",
+          "url": "https://fr.wikipedia.org/wiki/Diadoques"
+        },
+        {
+          "label": "Wikipédia — Dynastie lagide",
+          "url": "https://fr.wikipedia.org/wiki/Dynastie_lagide"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ptolémée Ier Sôter",
+          "role": "Ancien général d’Alexandre, premier roi lagide",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            29.92,
+            31.2
+          ],
+          "person": "ptolemee-ier"
+        }
+      ]
+    },
+    {
+      "id": "alexandrie-280",
+      "year": -280,
+      "title": "Alexandrie, capitale du savoir : le Phare et le Musée",
+      "type": "fondation",
+      "location": [
+        29.92,
+        31.2
+      ],
+      "zoom": 5,
+      "summary": "Vers 280, sous Ptolémée II, Alexandrie est la plus grande ville du monde grec : le Phare, le Musée et sa Bibliothèque y attirent savants et poètes.",
+      "details": "**Ptolémée II Philadelphe** (285-246) poursuit l’œuvre de son père. Il fait élever sur l’île de **Pharos**, à l’entrée du port, le **phare d’Alexandrie**, tour de plus de cent mètres, achevée vers 280. Cette « merveille du monde », détruite par des séismes entre le XIVᵉ siècle et 1480, a laissé son nom au mot « phare ».\n\nLes rois fondent aussi le **Musée** (« temple des Muses »), un centre de recherche où vivent, aux frais du roi, des savants et des poètes. Il possède une immense **bibliothèque**, qui cherche à rassembler tous les livres du monde : on confisque les rouleaux des bateaux de passage pour les copier. On y travaille sur le texte d’Homère, la géométrie avec **Euclide**, l’astronomie avec **Aristarque**, et la mesure de la Terre avec **Ératosthène**.\n\nC’est aussi à Alexandrie que la **Bible hébraïque** est traduite en grec : la *Septante*. Le prêtre égyptien **Manéthon**, de son côté, écrit en grec une *Histoire de l’Égypte*, dont la division en trente dynasties est encore utilisée aujourd’hui. Le royaume est alors à son sommet : il tient aussi la Cœlé-Syrie, Chypre et les îles de l’Égée. Les dates de ces fondations varient de quelques années selon les sources.",
+      "consequences": [
+        "Alexandrie devient la plus grande ville du monde hellénistique, avec des centaines de milliers d’habitants.",
+        "Le Phare (vers 280) fait du port la porte maritime de l’Égypte et de la Méditerranée orientale.",
+        "Le Musée et la Bibliothèque concentrent le savoir antique ; Manéthon y fixe l’histoire dynastique.",
+        "Le royaume ptolémaïque atteint sa plus grande extension maritime : Cyrénaïque, Chypre, Cyclades, côtes d’Asie Mineure."
+      ],
+      "territory": "alexandrie-280",
+      "territoryNote": "Vers -280, le royaume lagide tient l’Égypte (Delta, vallée jusqu’à Éléphantine, côte de la mer Rouge), la Cyrénaïque, Chypre, la Cœlé-Syrie (Palestine et sud de la Phénicie) et des positions dans l’Égée. Capitale : Alexandrie. Rivaux : l’Empire séleucide d’Antiochos Ier ; la Macédoine d’Antigone Gonatas ; Méroé, au sud ; Carthage et Rome, lointaines.",
+      "sources": [
+        {
+          "label": "Wikipédia — Phare d’Alexandrie",
+          "url": "https://fr.wikipedia.org/wiki/Phare_d'Alexandrie"
+        },
+        {
+          "label": "Wikipédia — Bibliothèque d’Alexandrie",
+          "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d'Alexandrie"
+        },
+        {
+          "label": "Wikipédia — Ptolémée II",
+          "url": "https://fr.wikipedia.org/wiki/Ptol%C3%A9m%C3%A9e_II"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ptolémée II Philadelphe",
+          "role": "Roi lagide, protecteur des savants",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            29.92,
+            31.2
+          ]
+        },
+        {
+          "name": "Manéthon",
+          "role": "Prêtre et historien de l’Égypte",
+          "faction": "egyptiens",
+          "archetype": "sage",
+          "position": [
+            29.9,
+            31.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raphia-217",
+      "year": -217,
+      "title": "Raphia : Ptolémée IV bat Antiochos III",
+      "type": "bataille",
+      "location": [
+        34.24,
+        31.3
+      ],
+      "zoom": 5,
+      "summary": "En 217, Ptolémée IV bat l’armée séleucide d’Antiochos III à Raphia, au sud de la Palestine. Des Égyptiens entraînés à la grecque y jouent un rôle décisif.",
+      "details": "Depuis un siècle, Lagides et **Séleucides** se disputent la **Cœlé-Syrie**. Lors de la quatrième guerre de Syrie, le roi séleucide **Antiochos III** reprend Tyr et Ptolémaïs (Acre) en 219 et menace l’Égypte. **Ptolémée IV Philopator** (221-204), souvent jugé faible, est sauvé par son ministre **Sosibios**, qui réorganise l’armée dans l’urgence.\n\nLa nouveauté est de recruter une vingtaine de milliers d’**Égyptiens**, les *machimoi*, entraînés à combattre en phalange à la grecque. Selon **Polybe**, l’historien de la bataille, Ptolémée aligne environ 70 000 fantassins, 5 000 cavaliers et 73 éléphants africains. Antiochos en rassemble 62 000, 6 000 cavaliers et 102 éléphants, des éléphants indiens, plus gros. Les armées se rencontrent le **22 juin 217** à **Raphia**, près de Gaza.\n\nLes éléphants de Ptolémée, plus petits, prennent la fuite. Antiochos bat l’aile droite adverse et poursuit trop loin ; pendant ce temps, la phalange de Ptolémée, avec les Égyptiens, écrase le centre ennemi. Antiochos est vaincu. Ptolémée récupère la Cœlé-Syrie. Mais les soldats égyptiens, devenus conscients de leur force, se révolteront bientôt : la Haute-Égypte fait sécession pendant vingt ans (205-186).",
+      "consequences": [
+        "La Cœlé-Syrie reste lagide pour quelques années, jusqu’à la défaite de Panion en 200.",
+        "Les soldats égyptiens deviennent une force politique majeure.",
+        "La Haute-Égypte, soulevée par des rois locaux, échappe à Alexandrie de 205 à 186.",
+        "L’Égypte lagide entre dans un long déclin, dominée par les intrigues de cour."
+      ],
+      "territory": "raphia-217",
+      "territoryNote": "Vers -217, le royaume lagide tient l’Égypte (Delta, vallée jusqu’à Éléphantine), la Cyrénaïque, Chypre et, après Raphia, la Cœlé-Syrie (Palestine et sud de la Phénicie), avec quelques places d’Asie Mineure et d’Égée. Capitale : Alexandrie. Rivaux : l’Empire séleucide d’Antiochos III, battu ici mais puissant ; Rhodes et Pergame, voisins ; Rome, qui monte à l’ouest.",
+      "sources": [
+        {
+          "label": "Wikipédia — Bataille de Raphia",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Raphia"
+        },
+        {
+          "label": "Wikipédia — Ptolémée IV",
+          "url": "https://fr.wikipedia.org/wiki/Ptol%C3%A9m%C3%A9e_IV"
+        },
+        {
+          "label": "Wikipédia — Antiochos III",
+          "url": "https://fr.wikipedia.org/wiki/Antiochos_III"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Lagides de Ptolémée IV",
+          "Séleucides d’Antiochos III"
+        ],
+        "commanders": [
+          "Ptolémée IV",
+          "Antiochos III",
+          "Sosibios"
+        ],
+        "outcome": "Victoire lagide ; Cœlé-Syrie conservée",
+        "forces": "Selon Polybe, 70 000 fantassins, 5 000 cavaliers et 73 éléphants (Ptolémée) ; 62 000 fantassins, 6 000 cavaliers et 102 éléphants (Antiochos)",
+        "losses": "Selon Polybe, environ 10 000 fantassins et 300 cavaliers séleucides tués ; environ 1 500 fantassins et 700 cavaliers lagides"
+      },
+      "armies": [
+        {
+          "side": "Armée de Ptolémée IV",
+          "from": "Alexandrie",
+          "faction": "egyptiens",
+          "path": [
+            [
+              29.92,
+              31.2
+            ],
+            [
+              31.25,
+              30.9
+            ],
+            [
+              32.55,
+              31.04
+            ],
+            [
+              33.4,
+              31.1
+            ],
+            [
+              34.24,
+              31.3
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée d’Antiochos III",
+          "from": "Antioche",
+          "faction": "grecs-macedoniens",
+          "path": [
+            [
+              36.16,
+              36.2
+            ],
+            [
+              35.2,
+              33.5
+            ],
+            [
+              34.9,
+              32.5
+            ],
+            [
+              34.24,
+              31.3
+            ]
+          ],
+          "strength": 3
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ptolémée IV Philopator",
+          "role": "Roi lagide, vainqueur à Raphia",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            34,
+            31.3
+          ]
+        },
+        {
+          "name": "Antiochos III",
+          "role": "Roi séleucide, dit le Grand",
+          "faction": "grecs-macedoniens",
+          "archetype": "roi",
+          "position": [
+            34.4,
+            31.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rosette-196",
+      "year": -196,
+      "title": "La pierre de Rosette et le décret de Memphis",
+      "type": "politique",
+      "location": [
+        31.25,
+        29.85
+      ],
+      "zoom": 4.5,
+      "summary": "En 196, un décret des prêtres de Memphis, trilingue, loue Ptolémée V. Gravé sur la pierre de Rosette, il permettra à Champollion de déchiffrer les hiéroglyphes en 1822.",
+      "details": "**Ptolémée V** monte sur le trône à six ans, en 204. Le royaume est en crise : la Haute-Égypte est en révolte, les Séleucides de **Antiochos III** ont conquis la Cœlé-Syrie à la bataille de **Panion** (200), et Rome commence à intervenir. En **196**, à Memphis, le roi, âgé de treize ans, est couronné selon le rite égyptien, et un synode de prêtres promulgue un **décret** qui énumère ses bienfaits : réduction d’impôts, grâces aux temples, amnistie des rebelles, restauration des cultes.\n\nLe texte est gravé en **trois écritures** sur une stèle de granodiorite : en hiéroglyphes (pour les prêtres), en **démotique** (écriture courante de l’époque) et en grec (la langue de l’administration). Cette triple version, qui exprime la nature bilingue du royaume, deviendra le fameux **pierre de Rosette**, découverte par les soldats de Bonaparte en 1799 près de Rachid (Rosette) et conservée aujourd’hui au British Museum.\n\nLe grec, qu’on sait lire, a servi de clé : **Jean-François Champollion** a pu, en **1822**, démontrer que les hiéroglyphes notent à la fois des sons et des idées. Ainsi, une obscure affaire de politique ptolémaïque a rendu leur voix à trois mille ans d’histoire égyptienne.",
+      "consequences": [
+        "Le roi cède aux prêtres, dont le pouvoir et les biens sont confirmés : l’Église égyptienne devient un appui du trône.",
+        "La Cœlé-Syrie est perdue : l’Égypte lagide se limite à l’Égypte, la Cyrénaïque, Chypre et quelques places.",
+        "Rome devient arbitre des conflits entre les royaumes hellénistiques.",
+        "La pierre, redécouverte en 1799, permet le déchiffrement des hiéroglyphes (1822)."
+      ],
+      "territory": "rosette-196",
+      "territoryNote": "Vers -196, le royaume lagide tient l’Égypte (Delta, vallée jusqu’à Éléphantine, avec la Haute-Égypte en partie rebelle), la Cyrénaïque et Chypre ; la Cœlé-Syrie est perdue au profit des Séleucides. Capitale : Alexandrie ; couronnement à Memphis. Rivaux : l’Empire séleucide d’Antiochos III, qui tient la Palestine et la Phénicie ; Rome, qui monte ; Méroé au sud.",
+      "sources": [
+        {
+          "label": "Wikipédia — Pierre de Rosette",
+          "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette"
+        },
+        {
+          "label": "Wikipédia — Ptolémée V",
+          "url": "https://fr.wikipedia.org/wiki/Ptol%C3%A9m%C3%A9e_V"
+        },
+        {
+          "label": "Wikipédia — Jean-François Champollion",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ptolémée V Épiphane",
+          "role": "Roi-enfant, couronné à Memphis",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "position": [
+            31.25,
+            29.85
+          ]
+        },
+        {
+          "name": "Un prêtre de Memphis",
+          "role": "Rédacteur du décret de 196",
+          "faction": "egyptiens",
+          "archetype": "sage",
+          "position": [
+            31.2,
+            29.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatre-48",
+      "year": -48,
+      "title": "Cléopâtre VII et César",
+      "type": "politique",
+      "location": [
+        29.92,
+        31.2
+      ],
+      "zoom": 4.5,
+      "summary": "En 48, Cléopâtre VII, en lutte avec son frère Ptolémée XIII, rencontre César à Alexandrie. L’alliance avec Rome lui rend le trône et lui donne un fils, Césarion.",
+      "details": "**Cléopâtre VII** (née en 69) monte sur le trône en 51, à dix-huit ans, avec son jeune frère **Ptolémée XIII**, qu’elle doit épouser selon l’usage. Les conseillers du jeune roi la chassent de la capitale. Elle réunit une armée en Syrie. Quand **Pompée**, vaincu par **César** à Pharsale (48), demande refuge à Péluse, il est assassiné sur ordre de Ptolémée XIII, qui espère s’attirer les faveurs du vainqueur.\n\nCésar, arrivé à **Alexandrie** peu après, est choqué. Il prend le parti de la reine, qui, selon Plutarque, se serait fait introduire dans son palais cachée dans un sac de linge. Se déclenche alors la **guerre d’Alexandrie** (48-47) : César, assiégé, met le feu à des navires dans le port, qui aurait propagé l’incendie à une partie de la **bibliothèque**. Après l’arrivée de renforts, Ptolémée XIII se noie dans le Nil. Cléopâtre règne seule avec un autre frère, et donne naissance à **Césarion** en 47.\n\nElle se rend à Rome en 46, mais l’assassinat de César, en mars 44, la ramène en Égypte. Son pays reste riche en blé, mais dépend de la protection romaine. Les historiens soulignent que Cléopâtre, qui parle plusieurs langues dont l’égyptien, est surtout une habile politicienne, dont l’image est transformée par la propagande d’Octave.",
+      "consequences": [
+        "Cléopâtre, soutenue par Rome, conserve le trône d’Égypte et Chypre.",
+        "Rome devient de fait le protecteur du royaume, qui lui fournit son blé.",
+        "Une partie du port et de la bibliothèque d’Alexandrie est détruite par l’incendie.",
+        "La naissance de Césarion pose la question de l’avenir dynastique."
+      ],
+      "territory": "cleopatre-48",
+      "territoryNote": "Vers -48, le royaume lagide, sous protection romaine, tient l’Égypte (Delta, vallée jusqu’à Éléphantine), la Cyrénaïque en partie ; Chypre est rendue ensuite à Cléopâtre. Capitale : Alexandrie. Rivaux et protecteurs : Rome de César, qui domine la Méditerranée ; Ptolémée XIII, frère rival, vaincu ; le royaume de Méroé (Kouch) au sud ; les Parthes à l’est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Cléopâtre VII",
+          "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+        },
+        {
+          "label": "Wikipédia — Guerre d’Alexandrie",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Alexandrie"
+        },
+        {
+          "label": "Wikipédia — Jules César",
+          "url": "https://fr.wikipedia.org/wiki/Jules_C%C3%A9sar"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Cléopâtre VII",
+          "role": "Dernière reine lagide d’Égypte",
+          "faction": "egyptiens",
+          "archetype": "reine-egyptienne",
+          "position": [
+            29.92,
+            31.2
+          ],
+          "person": "cleopatre-vii"
+        },
+        {
+          "name": "Jules César",
+          "role": "Dictateur romain",
+          "faction": "romains",
+          "archetype": "consul",
+          "position": [
+            29.88,
+            31.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actium-31",
+      "year": -31,
+      "title": "Actium : la défaite d’Antoine et de Cléopâtre",
+      "type": "bataille",
+      "location": [
+        20.62,
+        38.94
+      ],
+      "zoom": 5,
+      "summary": "Le 2 septembre 31, la flotte d’Octave bat celle d’Antoine et de Cléopâtre au large du golfe d’Ambracie, en Grèce. C’est la fin du dernier royaume hellénistique.",
+      "details": "Après la mort de César, **Marc Antoine** s’est vu confier l’Orient, où il s’est allié à **Cléopâtre VII**. En 34, il distribue à ses enfants et à elle des royaumes d’Orient, ce qu’Octave, héritier de César, dénonce à Rome comme une trahison au profit d’une reine étrangère. En 32, le Sénat déclare la guerre à Cléopâtre : Antoine est désigné comme son complice.\n\nAntoine installe ses forces en Grèce, à Patras et Actium, à l’entrée du **golfe d’Ambracie**. Octave, aidé par son ami et amiral **Agrippa**, le bloque par mer et coupe son ravitaillement. Les maladies, la faim et les désertions affaiblissent l’armée d’Antoine. Le **2 septembre 31**, il tente de forcer le blocus. Les navires de Cléopâtre, qui transportent aussi le trésor, se détachent de la ligne et cinglent vers l’Égypte, avec Antoine qui les suit ; le gros de la flotte et l’armée se rendent à Octave quelques jours plus tard.\n\nLes historiens discutent encore de l’intention réelle : fuite ou manœuvre prévue. Plutarque parle de 500 navires pour Antoine et de 250 pour Octave, chiffres sûrement exagérés. Pour l’Égypte, la défaite signifie que le royaume ptolémaïque, soutien d’Antoine, sera envahi l’année suivante.",
+      "consequences": [
+        "Antoine et Cléopâtre, privés de leur flotte, se replient sur l’Égypte.",
+        "Octave devient le maître incontesté du monde romain.",
+        "Le royaume lagide, sans allié, est envahi l’année suivante.",
+        "L’Orient hellénistique passe sous la tutelle de Rome."
+      ],
+      "territory": "actium-31",
+      "territoryNote": "En -31, l’Égypte lagide tient encore le Delta, la vallée du Nil jusqu’à Éléphantine, la Cyrénaïque, Chypre et des positions en Orient données par Antoine (Cœlé-Syrie, côte de Cilicie). Cléopâtre garde ces territoires par la protection d’Antoine. Rivaux : Rome d’Octave, victorieuse ; le royaume de Méroé au sud ; les Parthes à l’est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Bataille d’Actium",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Actium"
+        },
+        {
+          "label": "Wikipédia — Cléopâtre VII",
+          "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+        },
+        {
+          "label": "Wikipédia — Marc Antoine",
+          "url": "https://fr.wikipedia.org/wiki/Marc_Antoine"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Octavien (Rome)",
+          "Marc Antoine et l'Égypte de Cléopâtre"
+        ],
+        "commanders": [
+          "Octavien",
+          "Marcus Vipsanius Agrippa",
+          "Marc Antoine",
+          "Cléopâtre VII",
+          "Caius Sosius"
+        ],
+        "outcome": "Victoire décisive d'Octavien",
+        "forces": "Selon Plutarque, environ 250 navires pour Octavien contre 500 pour Antoine (dont beaucoup ne purent être armés) ; sur terre, environ 80 000 fantassins pour Octavien et 100 000 pour Antoine",
+        "losses": "Selon Plutarque, environ 5 000 morts et 300 navires capturés côté antonien ; pertes d'Octavien faibles"
+      },
+      "armies": [
+        {
+          "side": "Octavien",
+          "from": "Brindes",
+          "faction": "romains",
+          "path": [
+            [
+              17.94,
+              40.64
+            ],
+            [
+              19,
+              39.9
+            ],
+            [
+              19.8,
+              39.2
+            ],
+            [
+              20.62,
+              38.94
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Antoine",
+          "from": "Patras",
+          "faction": "romains",
+          "path": [
+            [
+              21.73,
+              38.24
+            ],
+            [
+              21.12,
+              38.38
+            ],
+            [
+              20.8,
+              38.96
+            ]
+          ],
+          "strength": 3
+        },
+        {
+          "side": "Cléopâtre",
+          "from": "Alexandrie",
+          "faction": "egyptiens",
+          "path": [
+            [
+              29.9,
+              31.2
+            ],
+            [
+              24,
+              34.3
+            ],
+            [
+              21.3,
+              36.6
+            ],
+            [
+              20.1,
+              37.8
+            ],
+            [
+              20.2,
+              38.7
+            ],
+            [
+              20.78,
+              38.97
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Cléopâtre VII",
+          "role": "Reine d’Égypte, alliée d’Antoine",
+          "faction": "egyptiens",
+          "archetype": "reine-egyptienne",
+          "position": [
+            20.5,
+            38.9
+          ],
+          "person": "cleopatre-vii"
+        },
+        {
+          "name": "Marc Antoine",
+          "role": "Triumvir romain",
+          "faction": "romains",
+          "archetype": "consul",
+          "position": [
+            20.7,
+            38.95
+          ]
+        },
+        {
+          "name": "Octave",
+          "role": "Futur empereur Auguste",
+          "faction": "romains",
+          "archetype": "consul",
+          "position": [
+            20.4,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatre-30",
+      "year": -30,
+      "title": "La mort de Cléopâtre et l’annexion romaine",
+      "type": "chute",
+      "location": [
+        29.92,
+        31.2
+      ],
+      "zoom": 4,
+      "summary": "En 30, Octave entre dans Alexandrie. Antoine, puis Cléopâtre, se donnent la mort. L’Égypte devient une province romaine, domaine personnel de l’empereur.",
+      "details": "Après sa défaite à **Actium** (31), Marc Antoine se replie sur l’Égypte avec Cléopâtre. Pendant l’été 30, **Octave** envahit le pays par deux côtés : il prend Péluse, puis marche sur **Alexandrie**, tandis que Cornélius Gallus attaque depuis la Cyrénaïque. La flotte et la cavalerie d’Antoine l’abandonnent. Le 1ᵉʳ août, celui-ci, qui croit Cléopâtre morte, se jette sur son épée ; il meurt dans ses bras.\n\nCléopâtre tente de négocier pour ses enfants, mais, quand elle comprend qu’Octave veut l’exhiber à son triomphe, elle se donne la mort, le **12 août** 30, probablement par le venin d’un aspic, selon la tradition rapportée par Plutarque. Les historiens modernes évoquent aussi un poison, et la vérité reste incertaine. Son fils Césarion est exécuté, ainsi que le fils aîné d’Antoine, Antyllus.\n\nOctave transforme l’Égypte en province romaine, avec un statut spécial : c’est une **propriété personnelle** de l’empereur, gouvernée par un préfet de rang équestre. Les sénateurs ne peuvent pas y aller sans permission, car le blé du Nil nourrit Rome. Après trois mille ans, la longue histoire de l’Égypte indépendante est terminée, mais sa culture survivra aux siècles suivants. Les dates tiennent sur des jours précis, mais l’écart de calendrier d’époque est à connaître.",
+      "consequences": [
+        "L’Égypte devient une province romaine, domaine personnel d’Octave, gouvernée par un préfet.",
+        "La dynastie lagide s’éteint ; plus aucun pharaon ne régnera sur un État indépendant.",
+        "Le blé égyptien assure le ravitaillement de Rome.",
+        "Alexandrie reste un grand centre de commerce et de savoir sous la domination romaine."
+      ],
+      "territory": "cleopatre-30",
+      "territoryNote": "En -30, l’Égypte, de la Méditerranée à Philae (près d’Éléphantine), la Cyrénaïque et Chypre passent à Rome comme province d’Égypte. Rivaux et acteurs : Rome d’Octave, victorieuse ; Marc Antoine et Cléopâtre, vaincus ; le royaume de Méroé (Kouch), au sud, qui fera la guerre à Rome en 25 ; les Parthes à l’est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Cléopâtre VII",
+          "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+        },
+        {
+          "label": "Wikipédia — Égypte romaine",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_romaine"
+        },
+        {
+          "label": "Wikipédia — Auguste",
+          "url": "https://fr.wikipedia.org/wiki/Auguste"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Cléopâtre VII",
+          "role": "Dernière reine d’Égypte",
+          "faction": "egyptiens",
+          "archetype": "reine-egyptienne",
+          "position": [
+            29.92,
+            31.2
+          ],
+          "person": "cleopatre-vii"
+        },
+        {
+          "name": "Octave",
+          "role": "Futur empereur Auguste",
+          "faction": "romains",
+          "archetype": "consul",
+          "position": [
+            29.95,
+            31.2
+          ]
+        }
+      ]
+    }
+  ]
+}

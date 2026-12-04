@@ -1,0 +1,186 @@
+[
+  {
+    "id": "hieroglyphes",
+    "name": "L’écriture hiéroglyphique",
+    "year": -3100,
+    "approx": true,
+    "place": "Abydos",
+    "at": [
+      31.92,
+      26.18
+    ],
+    "category": "ecriture",
+    "description": "Les plus anciens signes égyptiens, gravés sur des étiquettes de tombe à Abydos, datent d’environ 3300-3100 av. J.-C. Les hiéroglyphes mêlent des dessins qui notent des idées et d’autres qui notent des sons. L’Égypte invente cette écriture à peu près à la même époque que la Mésopotamie, sans que l’on sache laquelle a influencé l’autre. Elle sera utilisée pendant plus de trois mille ans.",
+    "impact": "Elle permet à l’État de compter les récoltes, de rédiger des lois et de graver la mémoire des rois : l’administration d’un pays de 1 000 kilomètres devient possible.",
+    "sources": [
+      {
+        "label": "Wikipédia — Hiéroglyphes égyptiens",
+        "url": "https://fr.wikipedia.org/wiki/Hi%C3%A9roglyphes_%C3%A9gyptiens"
+      }
+    ]
+  },
+  {
+    "id": "papyrus",
+    "name": "Le papyrus",
+    "year": -3000,
+    "approx": true,
+    "place": "Memphis",
+    "at": [
+      31.25,
+      29.85
+    ],
+    "category": "ecriture",
+    "description": "Les Égyptiens fabriquent depuis la Ire dynastie un support d’écriture avec les tiges d’une plante des marais, le papyrus. Ils les découpent en lamelles, les croisent en deux couches, les pressent et les polissent. Le résultat, léger et souple, s’enroule en rouleau. C’est l’ancêtre du papier, mais il ne s’agit pas de papier au sens strict, car il n’y a ni pâte ni fibre broyée.",
+    "impact": "Un support léger et peu cher remplace les tablettes d’argile : lettres, contrats et livres circulent, et le papyrus sera la base du livre dans tout le monde méditerranéen pendant trois mille ans.",
+    "sources": [
+      {
+        "label": "Wikipédia — Papyrus",
+        "url": "https://fr.wikipedia.org/wiki/Papyrus_(papier)"
+      }
+    ]
+  },
+  {
+    "id": "calendrier",
+    "name": "Le calendrier de 365 jours",
+    "year": -2700,
+    "approx": true,
+    "place": "Memphis",
+    "at": [
+      31.25,
+      29.85
+    ],
+    "category": "science",
+    "description": "Les Égyptiens observent que la crue du Nil revient à peu près tous les 365 jours, au moment où l’étoile Sirius se lève avant le soleil. Ils divisent l’année en douze mois de trente jours, plus cinq jours supplémentaires, et en trois saisons : inondation, semailles et récolte. L’année civile dérive d’un jour tous les quatre ans par rapport au soleil. Jules César s’en inspirera pour son calendrier.",
+    "impact": "C’est le premier calendrier solaire à durée fixe : l’ancêtre direct de notre année de douze mois, transmis à Rome et au monde moderne.",
+    "sources": [
+      {
+        "label": "Wikipédia — Calendrier égyptien",
+        "url": "https://fr.wikipedia.org/wiki/Calendrier_%C3%A9gyptien"
+      }
+    ]
+  },
+  {
+    "id": "pierre-taillee",
+    "name": "L’architecture monumentale en pierre",
+    "year": -2650,
+    "approx": true,
+    "place": "Saqqarah",
+    "at": [
+      31.22,
+      29.87
+    ],
+    "inventor": "Imhotep",
+    "category": "architecture",
+    "description": "Jusqu’au règne de Djéser, les tombes et les palais sont en brique crue, et la pierre n’est qu’un détail. Son vizir Imhotep construit à Saqqarah un ensemble entier en calcaire taillé : une pyramide à six degrés de 60 mètres, des colonnes et des cours. Moins d’un siècle plus tard, les pyramides de Gizeh seront bâties avec des millions de blocs.",
+    "impact": "La pierre taillée, durable, change l’échelle de l’architecture : temples et pyramides défient les millénaires, et l’Égypte invente la colonne et la grande maçonnerie.",
+    "sources": [
+      {
+        "label": "Wikipédia — Pyramide à degrés de Djéser",
+        "url": "https://fr.wikipedia.org/wiki/Complexe_fun%C3%A9raire_de_Dj%C3%A9ser"
+      }
+    ]
+  },
+  {
+    "id": "medecine",
+    "name": "La médecine des papyrus Edwin Smith et Ebers",
+    "year": -1600,
+    "approx": true,
+    "place": "Thèbes",
+    "at": [
+      32.64,
+      25.72
+    ],
+    "category": "medecine",
+    "description": "Le papyrus Edwin Smith, copié vers 1600 av. J.-C. d’un texte plus ancien, décrit quarante-huit cas de blessures. Pour chacun, il suit un schéma : examen, diagnostic, traitement ou refus de soigner. Le papyrus Ebers, vers 1550, rassemble plus de 700 remèdes et formules, à la fois pratiques et magiques. Les médecins égyptiens étaient réputés dans tout le Proche-Orient.",
+    "impact": "Pour la première fois, des cas médicaux sont décrits selon une méthode d’observation : on examine, on nomme, on traite. C’est un jalon vers la médecine rationnelle.",
+    "sources": [
+      {
+        "label": "Wikipédia — Médecine dans l’Égypte antique",
+        "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_dans_l'%C3%89gypte_antique"
+      }
+    ]
+  },
+  {
+    "id": "mathematiques",
+    "name": "Les mathématiques du papyrus Rhind",
+    "year": -1550,
+    "approx": true,
+    "place": "Thèbes",
+    "at": [
+      32.64,
+      25.72
+    ],
+    "inventor": "Ahmès (scribe)",
+    "category": "science",
+    "description": "Le papyrus Rhind, copié vers 1550 av. J.-C. par le scribe Ahmès, contient 84 problèmes : partages de pain, surface des champs, volume des greniers. Les Égyptiens calculent avec des fractions dont le numérateur est 1, estiment le cercle avec un rapport proche de 3,16 et savent trouver l’aire d’un triangle ou d’un cercle.",
+    "impact": "Les scribes disposent d’un savoir de géométrie pratique pour arpenter les champs après chaque crue et organiser les chantiers : c’est la base de l’arithmétique d’État.",
+    "sources": [
+      {
+        "label": "Wikipédia — Papyrus Rhind",
+        "url": "https://fr.wikipedia.org/wiki/Papyrus_Rhind"
+      }
+    ]
+  },
+  {
+    "id": "chadouf",
+    "name": "Le chadouf et l’irrigation par bassins",
+    "year": -1400,
+    "approx": true,
+    "place": "Thèbes",
+    "at": [
+      32.64,
+      25.72
+    ],
+    "category": "agriculture",
+    "description": "Depuis l’Ancien Empire, les Égyptiens divisent les terres en bassins entourés de digues, où l’eau de crue stagne et dépose du limon. Au Nouvel Empire, ils adoptent le chadouf : un balancier à contrepoids qui permet à un homme de soulever l’eau d’un canal vers un champ plus haut. L’invention est sans doute née en Mésopotamie, mais l’Égypte la répand.",
+    "impact": "Un seul paysan peut arroser un jardin hors crue : on peut cultiver plus longtemps et plus haut sur la berge, ce qui accroît les récoltes et nourrit des villes plus grandes.",
+    "sources": [
+      {
+        "label": "Wikipédia — Chadouf",
+        "url": "https://fr.wikipedia.org/wiki/Chadouf"
+      }
+    ]
+  },
+  {
+    "id": "phare",
+    "name": "Le phare d’Alexandrie",
+    "year": -280,
+    "approx": true,
+    "place": "Alexandrie",
+    "at": [
+      29.92,
+      31.2
+    ],
+    "inventor": "Sostrate de Cnide (selon la tradition)",
+    "category": "navigation",
+    "description": "Sous Ptolémée II, on élève à l’entrée du port d’Alexandrie, sur l’île de Pharos, une tour de pierre de plus de cent mètres de haut. Un feu, sans doute allumé la nuit et réfléchi par des miroirs, guide les navires. Le phare est resté debout plus de quinze siècles, avant d’être détruit par des séismes. Son nom a donné le mot « phare » dans plusieurs langues.",
+    "impact": "Un repère lumineux de plus de cent mètres rend sûr un littoral plat et dangereux : le plus ancien grand phare du monde fait d’Alexandrie le port principal du commerce.",
+    "sources": [
+      {
+        "label": "Wikipédia — Phare d’Alexandrie",
+        "url": "https://fr.wikipedia.org/wiki/Phare_d'Alexandrie"
+      }
+    ]
+  },
+  {
+    "id": "musee",
+    "name": "Le Musée et la mesure de la Terre",
+    "year": -240,
+    "approx": true,
+    "place": "Alexandrie",
+    "at": [
+      29.92,
+      31.2
+    ],
+    "inventor": "Ératosthène",
+    "category": "science",
+    "description": "Le Musée d’Alexandrie, fondé par les Ptolémées, rassemble des savants pensionnés par le roi, avec une immense bibliothèque. Vers 240 av. J.-C., son directeur Ératosthène mesure la circonférence de la Terre : il compare l’ombre d’un bâton à Alexandrie et à Syène, le jour du solstice. Son résultat, environ 40 000 kilomètres, est proche de la valeur réelle.",
+    "impact": "Une institution de recherche financée par un État réunit les savants : Euclide, Archimède de passage, Ératosthène. La science devient une activité organisée.",
+    "sources": [
+      {
+        "label": "Wikipédia — Bibliothèque d’Alexandrie",
+        "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d'Alexandrie"
+      }
+    ]
+  }
+]

@@ -725,5 +725,69 @@
       "1615 : le siège d'Osaka met fin au clan Toyotomi"
     ],
     "wikipedia": "https://fr.wikipedia.org/wiki/Osaka"
+  },
+  {
+    "id": "memphis",
+    "summary": "Fondée selon la tradition par Narmer vers 3100 av. J.-C. à la pointe du Delta, Memphis est la capitale de l'Ancien Empire, au pied des nécropoles de Saqqarah et de Gizeh. Elle reste pendant trois mille ans l'une des grandes villes du pays et le siège du dieu Ptah, avant d'être éclipsée par Alexandrie puis abandonnée.",
+    "facts": [
+      "-3100 : capitale de l'Égypte unifiée, selon la tradition",
+      "-2650 : la pyramide à degrés de Djéser s'élève à Saqqarah, sa nécropole",
+      "-671 : prise par le roi assyrien Assarhaddon"
+    ],
+    "population": "peut-être 30 000 habitants vers 2500 av. J.-C. (estimation incertaine)",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Memphis_(%C3%89gypte)"
+  },
+  {
+    "id": "thebes-egypte",
+    "summary": "Ville de Haute-Égypte sur les deux rives du Nil, Thèbes (aujourd'hui Louxor) est la capitale du Moyen Empire puis du Nouvel Empire. Ses temples de Karnak et de Louxor, dédiés au dieu Amon, et la Vallée des Rois sur la rive ouest en font le grand centre religieux du pays jusqu'à son sac par les Assyriens.",
+    "facts": [
+      "-2055 : Montouhotep II, prince thébain, réunifie l'Égypte",
+      "-1550 : capitale du Nouvel Empire après l'expulsion des Hyksos",
+      "-663 : saccagée par l'armée d'Assurbanipal"
+    ],
+    "population": "peut-être 50 000 à 80 000 habitants vers 1300 av. J.-C. (estimation incertaine)",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A8bes_(%C3%89gypte)"
+  },
+  {
+    "id": "akhetaton",
+    "summary": "Akhetaton, « l'horizon d'Aton », est fondée vers 1346 av. J.-C. en Moyenne-Égypte par le pharaon Akhénaton pour le culte du seul disque solaire. Capitale pendant une quinzaine d'années, elle est abandonnée peu après sa mort. Le site, appelé aujourd'hui Amarna, a livré les célèbres lettres diplomatiques et le buste de Néfertiti.",
+    "facts": [
+      "-1346 : fondation par Akhénaton, nouvelle capitale",
+      "-1332 : abandon sous Toutânkhamon, retour à Thèbes et Memphis",
+      "1912 : découverte du buste de Néfertiti dans l'atelier du sculpteur Thoutmôsis"
+    ],
+    "population": "environ 20 000 à 50 000 habitants vers 1340 av. J.-C.",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Amarna"
+  },
+  {
+    "id": "pi-ramses",
+    "summary": "Pi-Ramsès, « la maison de Ramsès », est la capitale construite par Ramsès II dans l'est du Delta, près de l'ancienne Avaris des Hyksos. Base de départ des armées vers Canaan et la Syrie, elle rassemble palais, temples et casernes. Quand la branche du Nil qui la desservait s'ensable, ses monuments sont démontés et réemployés à Tanis.",
+    "facts": [
+      "-1279 : Ramsès II en fait sa capitale",
+      "-1274 : l'armée part de Pi-Ramsès vers Qadesh",
+      "-1069 : délaissée au profit de Tanis"
+    ],
+    "population": "peut-être 100 000 habitants vers 1250 av. J.-C. (estimation incertaine)",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Pi-Rams%C3%A8s"
+  },
+  {
+    "id": "tanis",
+    "summary": "Tanis, dans le nord-est du Delta, devient la capitale des pharaons des XXIe et XXIIe dynasties, quand le pays est partagé entre les rois du Nord et les grands prêtres d'Amon de Thèbes. Ses temples sont bâtis avec des pierres venues de Pi-Ramsès. Les tombes royales intactes découvertes en 1939 ont livré un trésor d'or et d'argent.",
+    "facts": [
+      "-1069 : capitale des rois de la XXIe dynastie",
+      "-925 : la XXIIe dynastie libyenne y règne encore",
+      "1939 : Pierre Montet découvre les tombes royales intactes"
+    ],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Tanis"
+  },
+  {
+    "id": "sais",
+    "summary": "Saïs, dans l'ouest du Delta, est la ville de la déesse Neith et le berceau de la XXVIe dynastie. Psammétique Ier en fait la capitale d'une Égypte réunifiée qui renaît après la domination assyrienne et s'ouvre aux marchands et aux mercenaires grecs. Il n'en reste presque rien aujourd'hui.",
+    "facts": [
+      "-664 : Psammétique Ier, prince de Saïs, devient pharaon",
+      "-570 : Amasis y règne et ouvre Naucratis aux Grecs",
+      "-525 : prise par les Perses de Cambyse"
+    ],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Sa%C3%AFs"
   }
 ]

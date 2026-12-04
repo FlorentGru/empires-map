@@ -1731,6 +1731,56 @@ export const SOLDIER_SPECS = {
       ell(8.5, 23, 5.2, 9, '#2f5f9b') + circ(8.5, 19.8, 1.6, 'none', `stroke="${GOLD}" stroke-width="1"`) + stroke('M8.5 21.4V29.2M5.6 23.4H11.4', GOLD, 1.1),
     weapon: spear(),
   },
+  hittites: {
+    skin: '#c79a6e',
+    tunic: '#3d6b6b',
+    legs: 'pants',
+    legColor: '#3d6b6b',
+    boots: '#4a3626',
+    deco: stroke('M10.5 16Q16 19.5 21.5 16', '#d8c48a', 1.2, 'stroke-linecap="round"'),
+    back: path('M21.4 12Q25.4 16 24 25Q23.2 27 22.4 25Q23.6 17 20.2 13Z', '#2a1e14'),
+    head: path('M11.4 8.8Q11.6 6.2 13 4.4L14.4 1.4L17.8 2.2L19.6 4.2Q20.6 6.2 20.6 8.8Q16 7.4 11.4 8.8Z', '#3d6b6b'),
+    shield: path('M3.4 16.6H10.6V29.6Q7 32 3.4 29.6Z', '#7a4e26') + stroke('M7 16.6V31M3.4 22H10.6', '#c9a25a', 0.9),
+    weapon: spear(),
+  },
+  cananeens: {
+    skin: '#b07d52',
+    tunic: '#9b3b2f',
+    legs: 'pants',
+    legColor: '#9b3b2f',
+    boots: '#4a3626',
+    deco: rect(9.6, 22, 12.8, 2.2, '#c9873a', 0, 'stroke="none"') + stroke('M10.5 17Q16 20 21.5 17', '#c9873a', 1.2),
+    head:
+      path('M12.2 8.6Q12.4 3.8 16 3.6Q19.6 3.8 19.8 8.6Q16 6.8 12.2 8.6Z', '#1c1714') +
+      path('M13 12.6Q16 18.6 19 12.6Q16 14.6 13 12.6Z', '#1c1714', 'stroke="none"') +
+      rect(12.4, 7, 7.2, 1.4, '#c9873a', 0, 'stroke="none"'),
+    shield: circ(8.2, 23, 5.6, WOOD) + circ(8.2, 23, 1.8, '#c9a25a'),
+    weapon: rect(25.2, 20, 1.6, 18, WOOD) + path('M26 20L29.6 12.6Q31 14.4 29.4 17.6L27.2 20Z', STEEL),
+  },
+  nubiens: {
+    skin: '#5a3a22',
+    tunic: '#f4efe0',
+    legs: 'bare',
+    boots: '#3a2616',
+    deco: rect(9.6, 22, 12.8, 2.4, '#a8281e', 0, 'stroke="none"'),
+    back: path('M21.6 8L24.8 6.2L25.6 17L22.4 18Z', '#6b4a2a') + stroke('M22.8 8L23.8 4', '#c9a25a', 0.8),
+    head: path('M12 8.4Q12.4 3.6 16 3.4Q19.6 3.6 20 8.4Q16 6.6 12 8.4Z', '#1c1714') + path('M17.2 4.2Q19.6 1.2 22.4 2.4Q20 3.4 19 6Z', '#c0262a'),
+    shield: '',
+    weapon: bow('#6b3a1e'),
+  },
+  'peuples-de-la-mer': {
+    skin: '#c99a72',
+    tunic: '#9a9288',
+    legs: 'pants',
+    legColor: '#7a6a4a',
+    boots: '#5a4a32',
+    deco: stroke('M10 20H22M10 23.6H22', '#5a544c', 1, 'stroke-linecap="round"'),
+    head:
+      path('M11.8 8.6Q11.6 4.4 16 4.2Q20.4 4.4 20.2 8.6Q16 7 11.8 8.6Z', STEEL) +
+      stroke('M13.6 4.6Q12.4 2 13 0.2M16 4.2V0.2M18.4 4.6Q19.6 2 19 0.2', '#e8e0c8', 1.1),
+    shield: circ(8.2, 23, 5.4, '#a8281e') + circ(8.2, 23, 2.2, GOLD),
+    weapon: path('M26.1 3L27.2 15H24.9Z', STEEL) + rect(23.6, 15, 4.8, 1.4, BRONZE) + rect(25.2, 16.4, 1.6, 4, WOOD),
+  },
   daces: {
     tunic: '#e8dcc0',
     legs: 'pants',

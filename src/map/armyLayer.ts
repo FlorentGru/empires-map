@@ -124,6 +124,10 @@ const PEOPLE: Record<Faction, string> = {
   'japonais-xxe': 'Japonais (1937-1945)',
   'chinois-xxe': 'Chinois (1894-1945)',
   'americains-xxe': 'Américains (1941-1945)',
+  hittites: 'Hittites',
+  cananeens: 'Cananéens',
+  nubiens: 'Nubiens',
+  'peuples-de-la-mer': 'Peuples de la Mer',
 };
 const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (v: string) =>

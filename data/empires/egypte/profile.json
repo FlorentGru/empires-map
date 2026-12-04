@@ -1,0 +1,725 @@
+{
+  "empire": "egypte",
+  "periods": [
+    {
+      "id": "ancien",
+      "name": "L’Ancien Empire",
+      "start": -3100,
+      "end": -2055,
+      "population": {
+        "total": {
+          "value": 1500000,
+          "low": 1000000,
+          "high": 2000000,
+          "year": -2500,
+          "note": "Ordre de grandeur reconstruit ; aucun recensement conservé.",
+          "source": {
+            "label": "Wikipédia : Démographie de l’Égypte antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "cities": [
+          {
+            "name": "Memphis",
+            "population": {
+              "value": 30000,
+              "low": 10000,
+              "high": 50000,
+              "year": -2500,
+              "note": "Estimation très incertaine, d’après la surface bâtie.",
+              "source": {
+                "label": "Wikipédia : Memphis (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Memphis_(%C3%89gypte)"
+              }
+            }
+          },
+          {
+            "name": "Hiérakonpolis",
+            "population": {
+              "value": 8000,
+              "low": 3000,
+              "high": 15000,
+              "year": -3200,
+              "note": "Ville de l’époque prédynastique, fouillée par les archéologues.",
+              "source": {
+                "label": "Wikipédia : Hiérakonpolis",
+                "url": "https://fr.wikipedia.org/wiki/Hi%C3%A9rakonpolis"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Blé et orge de la crue du Nil",
+          "Calcaire de Toura et granit d’Assouan",
+          "Cuivre et turquoise du Sinaï",
+          "Or de Nubie et du désert oriental"
+        ],
+        "currency": "Pas de monnaie : on échange des biens, comptés en unités de poids (deben) de cuivre ou de grain.",
+        "taxation": "Impôt en grains et en travail : les paysans sont mobilisés pendant la crue, quand les champs sont inondés.",
+        "trade": "Bois de cèdre de Byblos, encens de Pount, ivoire et ébène de Nubie ; bateaux sur le Nil."
+      },
+      "army": {
+        "size": {
+          "value": 10000,
+          "low": 5000,
+          "high": 20000,
+          "year": -2500,
+          "note": "Pas de véritable armée permanente : levées temporaires.",
+          "source": {
+            "label": "Wikipédia : Armée égyptienne antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "composition": "Fantassins armés de lances et d’arcs ; ouvriers mobilisés ; expéditions courtes vers le Sinaï et la Nubie.",
+        "recruitment": "Levée dans les provinces par les nomarques, selon les besoins.",
+        "famousUnits": [
+          "Expéditions d’Ouni, sous Pépi Ier",
+          "Troupes de nomarques",
+          "Archers nubiens (mercenaires)"
+        ],
+        "innovations": [
+          "Armes de cuivre",
+          "Murs de brique fortifiés"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie divine : le roi est fils de Rê, garant de l’ordre cosmique (maât).",
+        "head": "Le roi, ensuite appelé pharaon.",
+        "succession": "Dévolution au fils aîné ou à un parent proche, sans règle fixe.",
+        "institutions": "Vizir à la tête de l’administration, chefs de départements, scribes ; cour royale à Memphis.",
+        "administration": "Territoire divisé en provinces (nomes) gouvernées par des fonctionnaires royaux, puis des nomarques héréditaires.",
+        "provinces": {
+          "value": 42,
+          "low": 38,
+          "high": 42,
+          "year": -2500,
+          "unit": "nomes",
+          "note": "Environ 22 nomes en Haute-Égypte et 20 en Basse-Égypte, selon la tradition.",
+          "source": {
+            "label": "Wikipédia : Nome (Égypte antique)",
+            "url": "https://fr.wikipedia.org/wiki/Nome_(%C3%89gypte_antique)"
+          }
+        },
+        "law": "Droit coutumier, fondé sur la maât ; le vizir juge les affaires graves."
+      },
+      "society": {
+        "religions": [
+          "Culte solaire de Rê",
+          "Osiris et les dieux funéraires",
+          "Dieux locaux de chaque province"
+        ],
+        "languages": [
+          "Égyptien ancien",
+          "Nubien (frontière sud)"
+        ],
+        "structure": "Roi, noblesse et prêtres, scribes, artisans, paysans nombreux ; peu d’esclaves.",
+        "women": "Les femmes peuvent posséder des biens, hériter et gérer une maison ; des reines et des prêtresses ont une influence réelle."
+      },
+      "culture": {
+        "inventions": [
+          "Hiéroglyphes",
+          "Papyrus",
+          "Architecture en pierre",
+          "Calendrier de 365 jours"
+        ],
+        "works": [
+          "Pyramide à degrés de Saqqarah",
+          "Grande Pyramide de Gizeh",
+          "Sphinx de Gizeh"
+        ],
+        "scholars": [
+          "Imhotep",
+          "Hémiounou, architecte de Khéops"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Le Nil sert de grande route. Canaux et digues de crue ; carrières et rampes pour les pyramides ; ports sur la mer Rouge à partir de l’Ancien Empire."
+      },
+      "legacy": "Un État unifié qui bâtit les pyramides, invente l’écriture et fixe l’idée d’un roi divin pour trois mille ans."
+    },
+    {
+      "id": "moyen",
+      "name": "Le Moyen Empire",
+      "start": -2055,
+      "end": -1550,
+      "population": {
+        "total": {
+          "value": 2000000,
+          "low": 1500000,
+          "high": 2500000,
+          "year": -1850,
+          "note": "Ordre de grandeur ; reconstruit à partir des surfaces cultivées.",
+          "source": {
+            "label": "Wikipédia : Démographie de l’Égypte antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "cities": [
+          {
+            "name": "Thèbes",
+            "population": {
+              "value": 30000,
+              "low": 15000,
+              "high": 50000,
+              "year": -1900,
+              "note": "Estimation incertaine.",
+              "source": {
+                "label": "Wikipédia : Thèbes (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Th%C3%A8bes_(%C3%89gypte)"
+              }
+            }
+          },
+          {
+            "name": "Itjtaouy",
+            "population": {
+              "value": 25000,
+              "low": 10000,
+              "high": 40000,
+              "year": -1900,
+              "note": "Capitale fondée par Amenemhat Ier ; site non retrouvé.",
+              "source": {
+                "label": "Wikipédia : Itjtaouy",
+                "url": "https://fr.wikipedia.org/wiki/Licht"
+              }
+            }
+          },
+          {
+            "name": "Avaris",
+            "population": {
+              "value": 30000,
+              "low": 10000,
+              "high": 60000,
+              "year": -1700,
+              "note": "Grande ville du Delta, d’après les fouilles de Tell el-Dab’a.",
+              "source": {
+                "label": "Wikipédia : Avaris",
+                "url": "https://fr.wikipedia.org/wiki/Avaris"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Blé et lin de la vallée",
+          "Cuivre et turquoise du Sinaï",
+          "Or de Nubie",
+          "Poissons et oiseaux des marais"
+        ],
+        "currency": "Pas de monnaie : unité de compte en poids (deben) de cuivre, d’argent ou de grain.",
+        "taxation": "Impôt sur les récoltes, évalué grâce au niveau de crue du Nil ; corvées pour l’État.",
+        "trade": "Échanges avec Byblos (cèdre), la Crète, le pays de Pount et Kerma (or, ivoire)."
+      },
+      "army": {
+        "size": {
+          "value": 20000,
+          "low": 10000,
+          "high": 30000,
+          "year": -1860,
+          "note": "Estimation tirée des forteresses de Nubie.",
+          "source": {
+            "label": "Wikipédia : Armée égyptienne antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "composition": "Fantassins avec lances, arcs et haches ; contingents nubiens ; garnisons de forteresses.",
+        "recruitment": "Levée par les nomes, avec des soldats de métier dans les forts ; mercenaires nubiens.",
+        "famousUnits": [
+          "Garnisons de Bouhen et de Semna",
+          "Archers nubiens (Medjaÿ)",
+          "Flottille du Nil"
+        ],
+        "innovations": [
+          "Forteresses en brique à fossé",
+          "Murs du Prince au Delta"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie divine, avec une administration centralisée.",
+        "head": "Le pharaon, qui prend en général un co-régent dès son vivant.",
+        "succession": "Corégence : le roi associe son fils au trône avant sa mort.",
+        "institutions": "Vizir, trésorier, grands départements du Nord, du Sud et de la Tête du Sud (sous Sésostris III).",
+        "administration": "Nomarques réduits au rang de maires ; fonctionnaires royaux.",
+        "provinces": {
+          "value": 42,
+          "low": 38,
+          "high": 42,
+          "year": -1850,
+          "unit": "nomes",
+          "note": "Les nomes sont maintenus, mais leurs gouverneurs perdent leur pouvoir.",
+          "source": {
+            "label": "Wikipédia : Nome (Égypte antique)",
+            "url": "https://fr.wikipedia.org/wiki/Nome_(%C3%89gypte_antique)"
+          }
+        },
+        "law": "Droit coutumier ; textes de sagesse qui prônent la justice du roi."
+      },
+      "society": {
+        "religions": [
+          "Amon, dieu montant de Thèbes",
+          "Osiris, dieu des morts",
+          "Cultes locaux"
+        ],
+        "languages": [
+          "Moyen égyptien (langue classique)",
+          "Nubien",
+          "Sémitique (Asiatiques du Delta)"
+        ],
+        "structure": "Fonctionnaires et scribes en nombre croissant ; classe moyenne d’artisans et de soldats.",
+        "women": "Mêmes droits qu’avant ; les femmes figurent dans les contrats et les tombes, et quelques-unes régnent à la fin de la XIIᵉ dynastie."
+      },
+      "culture": {
+        "inventions": [
+          "Écriture classique du moyen égyptien",
+          "Textes des sarcophages",
+          "Forteresses de Nubie"
+        ],
+        "works": [
+          "Conte de Sinouhé",
+          "Pyramides de Licht et de Dahchour",
+          "Temple de Deir el-Bahari"
+        ],
+        "scholars": [
+          "Scribes de la littérature classique",
+          "Ipou-our, prophète"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Canal de la première cataracte ; aménagement du Fayoum (digues, lac Moeris) ; chaîne de forteresses jusqu’à Semna."
+      },
+      "legacy": "L’âge classique de la littérature, des statues réalistes et des grands travaux d’irrigation, avant l’arrivée des Hyksos."
+    },
+    {
+      "id": "nouvel",
+      "name": "Le Nouvel Empire",
+      "start": -1550,
+      "end": -1069,
+      "population": {
+        "total": {
+          "value": 3000000,
+          "low": 2000000,
+          "high": 4500000,
+          "year": -1250,
+          "note": "Estimation reconstruite à partir des terres cultivées.",
+          "source": {
+            "label": "Wikipédia : Démographie de l’Égypte antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "cities": [
+          {
+            "name": "Thèbes",
+            "population": {
+              "value": 80000,
+              "low": 50000,
+              "high": 100000,
+              "year": -1350,
+              "note": "Plus grande ville du monde connu sous Amenhotep III, selon plusieurs auteurs.",
+              "source": {
+                "label": "Wikipédia : Thèbes (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Th%C3%A8bes_(%C3%89gypte)"
+              }
+            }
+          },
+          {
+            "name": "Memphis",
+            "population": {
+              "value": 60000,
+              "low": 30000,
+              "high": 90000,
+              "year": -1300,
+              "note": "Estimation approximative.",
+              "source": {
+                "label": "Wikipédia : Memphis (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Memphis_(%C3%89gypte)"
+              }
+            }
+          },
+          {
+            "name": "Pi-Ramsès",
+            "population": {
+              "value": 30000,
+              "low": 15000,
+              "high": 50000,
+              "year": -1250,
+              "note": "Capitale de Ramsès II ; estimation approximative.",
+              "source": {
+                "label": "Wikipédia : Pi-Ramsès",
+                "url": "https://fr.wikipedia.org/wiki/Pi-Rams%C3%A8s"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Blé, orge et lin",
+          "Or de Nubie",
+          "Cèdre du Liban",
+          "Cuivre du Sinaï, chevaux de Syrie"
+        ],
+        "currency": "Pas de monnaie : le troc, avec le deben (environ 91 g de cuivre) comme unité de valeur.",
+        "taxation": "Impôt en grains et tributs des pays soumis ; les temples reçoivent des terres.",
+        "trade": "Or et ivoire de Nubie, myrrhe de Pount, tributs de Canaan ; correspondance avec les grands rois du Proche-Orient."
+      },
+      "army": {
+        "size": {
+          "value": 20000,
+          "low": 10000,
+          "high": 50000,
+          "year": -1274,
+          "note": "À Qadesh, environ 20 000 hommes en quatre divisions ; sources discutées.",
+          "source": {
+            "label": "Wikipédia : Bataille de Qadesh",
+            "url": "https://fr.wikipedia.org/wiki/Bataille_de_Qadesh"
+          }
+        },
+        "composition": "Chars de guerre, fantassins, archers à arc composite ; mercenaires Sherdens et Nubiens.",
+        "recruitment": "Armée permanente de métier, complétée par des levées et des mercenaires.",
+        "famousUnits": [
+          "Division d’Amon, de Rê, de Ptah et de Seth",
+          "Chars de la garde royale",
+          "Sherdens, gardes du corps de Ramsès II"
+        ],
+        "innovations": [
+          "Char léger tiré par deux chevaux",
+          "Arc composite",
+          "Épée courbe khépesh"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie divine, appuyée sur une armée permanente et sur le clergé d’Amon.",
+        "head": "Le pharaon, qui commande l’armée et préside les grands cultes.",
+        "succession": "Fils aîné, ou fils d’une épouse secondaire désigné par le roi ; trois femmes ont régné de fait.",
+        "institutions": "Deux vizirs (nord et sud), trésorier, grand prêtre d’Amon, vice-roi de Kouch.",
+        "administration": "Nomes en Égypte ; vice-roi en Nubie ; gouverneurs et garnisons dans les cités du Levant.",
+        "law": "Droit coutumier ; le vizir rend la justice ; des tribunaux locaux (kenbet) règlent les litiges."
+      },
+      "society": {
+        "religions": [
+          "Amon-Rê, dieu d’État",
+          "Osiris, Isis, Horus",
+          "Aton, sous Akhénaton"
+        ],
+        "languages": [
+          "Néo-égyptien",
+          "Akkadien (diplomatie)",
+          "Nubien"
+        ],
+        "structure": "Pharaon et grands prêtres, armée et fonctionnaires, scribes, artisans, paysans ; esclaves de guerre.",
+        "women": "Elles héritent, plaident et possèdent des biens ; quelques reines gouvernent : Hatchepsout, Néfertiti et Taousert."
+      },
+      "culture": {
+        "inventions": [
+          "Chadouf",
+          "Verre égyptien",
+          "Clepsydre",
+          "Papyrus médicaux (Ebers)"
+        ],
+        "works": [
+          "Temple de Karnak",
+          "Abou Simbel",
+          "Vallée des Rois",
+          "Tombe de Néfertari"
+        ],
+        "scholars": [
+          "Senenmout, architecte",
+          "Scribes de Deir el-Médineh",
+          "Prêtres d’Amon"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Routes militaires jusqu’à Gaza (la route d’Horus), forteresses du Sinaï, ports de la mer Rouge, nécropoles de Thèbes ; Pi-Ramsès, nouvelle capitale du Delta."
+      },
+      "legacy": "L’âge des pharaons conquérants : l’Égypte domine le Levant et la Nubie, et laisse Karnak, Abou Simbel et la Vallée des Rois."
+    },
+    {
+      "id": "basse",
+      "name": "La Basse Époque",
+      "start": -1069,
+      "end": -332,
+      "population": {
+        "total": {
+          "value": 3500000,
+          "low": 2500000,
+          "high": 4500000,
+          "year": -550,
+          "note": "Estimation reconstruite ; certains auteurs avancent beaucoup plus.",
+          "source": {
+            "label": "Wikipédia : Démographie de l’Égypte antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "cities": [
+          {
+            "name": "Memphis",
+            "population": {
+              "value": 50000,
+              "low": 25000,
+              "high": 100000,
+              "year": -525,
+              "note": "Estimation incertaine ; capitale des satrapes perses.",
+              "source": {
+                "label": "Wikipédia : Memphis (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Memphis_(%C3%89gypte)"
+              }
+            }
+          },
+          {
+            "name": "Saïs",
+            "population": {
+              "value": 25000,
+              "low": 10000,
+              "high": 40000,
+              "year": -600,
+              "note": "Capitale de la XXVIᵉ dynastie ; estimation approximative.",
+              "source": {
+                "label": "Wikipédia : Saïs",
+                "url": "https://fr.wikipedia.org/wiki/Sa%C3%AFs"
+              }
+            }
+          },
+          {
+            "name": "Thèbes",
+            "population": {
+              "value": 30000,
+              "low": 15000,
+              "high": 50000,
+              "year": -700,
+              "note": "Déclin après le pillage assyrien de 663.",
+              "source": {
+                "label": "Wikipédia : Thèbes (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Th%C3%A8bes_(%C3%89gypte)"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Blé et lin",
+          "Natron du Ouadi Natroun",
+          "Pierres de carrière",
+          "Bois importé du Liban"
+        ],
+        "currency": "Le troc et l’argent pesé ; les monnaies grecques et perses commencent à circuler au VIᵉ siècle.",
+        "taxation": "Impôt sur les récoltes et taxes sur le commerce ; Naucratis perçoit des droits sur les marchands grecs.",
+        "trade": "Naucratis, comptoir grec du Delta ; grains, papyrus et lin exportés vers la Grèce, la Phénicie et l’Asie."
+      },
+      "army": {
+        "size": {
+          "value": 40000,
+          "low": 20000,
+          "high": 60000,
+          "year": -570,
+          "note": "Hérodote donne des chiffres bien supérieurs, peu fiables.",
+          "source": {
+            "label": "Wikipédia : Armée égyptienne antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "composition": "Mercenaires grecs, cariens et juifs (garnison d’Éléphantine) ; troupes d’infanterie égyptiennes ; flotte.",
+        "recruitment": "Mercenaires payés par le roi ; caste de guerriers (machimoi) en Égypte.",
+        "famousUnits": [
+          "Mercenaires grecs de Daphné",
+          "Garnison juive d’Éléphantine",
+          "Machimoi, guerriers égyptiens"
+        ],
+        "innovations": [
+          "Trières construites en Égypte",
+          "Hoplites grecs"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie divine, souvent faible ou partagée ; sous domination étrangère à plusieurs reprises.",
+        "head": "Un pharaon libyen, kouchite, saïte ou un satrape perse selon les époques.",
+        "succession": "Héréditaire en principe ; adoptions et usurpations fréquentes.",
+        "institutions": "Divines adoratrices d’Amon à Thèbes ; princes locaux ; satrape et administration perse.",
+        "administration": "Plusieurs royaumes pendant la période intermédiaire ; puis un pouvoir central à Saïs ; satrapie sous les Perses.",
+        "law": "Droit démotique ; code de Darius (rassemblement du droit égyptien sous les Perses)."
+      },
+      "society": {
+        "religions": [
+          "Amon, Osiris, Isis",
+          "Culte des animaux sacrés (Apis)",
+          "Cultes grecs à Naucratis",
+          "Judaïsme (Éléphantine)"
+        ],
+        "languages": [
+          "Néo-égyptien et démotique",
+          "Araméen (administration perse)",
+          "Grec",
+          "Nubien"
+        ],
+        "structure": "Prêtres et soldats libyens ou kouchites, scribes, paysans ; communautés étrangères (Grecs, Juifs, Phéniciens).",
+        "women": "Les divines adoratrices d’Amon tiennent un rôle politique majeur à Thèbes ; les femmes gardent leurs droits civils."
+      },
+      "culture": {
+        "inventions": [
+          "Écriture démotique",
+          "Statuaire archaïsante saïte",
+          "Grands temples tardifs"
+        ],
+        "works": [
+          "Pyramides de Napata et de Méroé",
+          "Temple d’Isis à Philae",
+          "Stèle de la Victoire de Piânkhy"
+        ],
+        "scholars": [
+          "Prêtres-scribes de Saïs",
+          "Hérodote, visiteur"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Canal du Nil à la mer Rouge, commencé sous Nékao II et achevé par Darius ; forteresses de Péluse et de Daphné ; port de Naucratis."
+      },
+      "legacy": "Une Égypte tour à tour divisée, rénovée sous les Saïtes, conquise par Perses : elle garde sa culture mais perd son indépendance."
+    },
+    {
+      "id": "ptolemaique",
+      "name": "L’Égypte des Ptolémées",
+      "start": -332,
+      "end": -30,
+      "population": {
+        "total": {
+          "value": 5000000,
+          "low": 3000000,
+          "high": 7000000,
+          "year": -250,
+          "note": "Diodore parle de sept millions ; les estimations modernes sont plus basses.",
+          "source": {
+            "label": "Wikipédia : Démographie de l’Égypte antique",
+            "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique"
+          }
+        },
+        "cities": [
+          {
+            "name": "Alexandrie",
+            "population": {
+              "value": 300000,
+              "low": 200000,
+              "high": 500000,
+              "year": -200,
+              "note": "Plus grande ville du monde grec ; chiffres antiques contestés.",
+              "source": {
+                "label": "Wikipédia : Alexandrie",
+                "url": "https://fr.wikipedia.org/wiki/Alexandrie"
+              }
+            }
+          },
+          {
+            "name": "Memphis",
+            "population": {
+              "value": 60000,
+              "low": 30000,
+              "high": 100000,
+              "year": -200,
+              "note": "Estimation approximative.",
+              "source": {
+                "label": "Wikipédia : Memphis (Égypte)",
+                "url": "https://fr.wikipedia.org/wiki/Memphis_(%C3%89gypte)"
+              }
+            }
+          },
+          {
+            "name": "Ptolémaïs Hermiou",
+            "population": {
+              "value": 30000,
+              "low": 15000,
+              "high": 50000,
+              "year": -200,
+              "note": "Capitale grecque de la Haute-Égypte ; estimation approximative.",
+              "source": {
+                "label": "Wikipédia : Ptolémaïs Hermiou",
+                "url": "https://fr.wikipedia.org/wiki/Ptol%C3%A9ma%C3%AFs_(%C3%89gypte)"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Blé du Delta et de la vallée",
+          "Papyrus",
+          "Lin et textile",
+          "Or de Nubie, éléphants de guerre"
+        ],
+        "currency": "Monnaies d’argent et de bronze frappées à Alexandrie ; économie fermée avec monnaie lagide spécifique.",
+        "taxation": "Impôts royaux affermés, monopoles d’État (huile, bière, papyrus) ; contrôle serré des cultures.",
+        "trade": "Alexandrie, grand port du blé vers la Méditerranée ; routes de la mer Rouge vers l’Inde et l’Arabie."
+      },
+      "army": {
+        "size": {
+          "value": 70000,
+          "low": 50000,
+          "high": 75000,
+          "year": -217,
+          "note": "À Raphia, selon Polybe : 70 000 fantassins, 5 000 cavaliers.",
+          "source": {
+            "label": "Wikipédia : Bataille de Raphia",
+            "url": "https://fr.wikipedia.org/wiki/Bataille_de_Raphia"
+          }
+        },
+        "composition": "Phalange macédonienne, cavalerie, éléphants africains, mercenaires, Égyptiens entraînés à la grecque.",
+        "recruitment": "Colons militaires (clérouques) installés sur des terres, mercenaires, recrues égyptiennes à partir de 217.",
+        "famousUnits": [
+          "Phalange macédonienne",
+          "Cavalerie des clérouques",
+          "Éléphants africains de Raphia"
+        ],
+        "innovations": [
+          "Quinquérèmes et grands navires",
+          "Clérouquies, colons-soldats"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie hellénistique, avec culte du roi et de la reine.",
+        "head": "Le roi ou la reine lagide, en général co-régents (frère et sœur).",
+        "succession": "Souvent par mariage entre frère et sœur ; les crises dynastiques sont fréquentes.",
+        "institutions": "Cour d’Alexandrie, ministre des finances (dioecète), généraux ; synodes de prêtres égyptiens.",
+        "administration": "Nomes dirigés par des stratèges grecs ; fonctionnaires et scribes en grec et en démotique.",
+        "law": "Double droit : grec pour les Grecs, égyptien pour les Égyptiens ; textes sur papyrus."
+      },
+      "society": {
+        "religions": [
+          "Sarapis, dieu gréco-égyptien",
+          "Isis, Osiris et dieux égyptiens",
+          "Culte royal lagide",
+          "Judaïsme (communauté d’Alexandrie)"
+        ],
+        "languages": [
+          "Grec (administration)",
+          "Démotique",
+          "Hébreu et araméen (Juifs d’Alexandrie)"
+        ],
+        "structure": "Grecs et Macédoniens au sommet ; Égyptiens (majorité) ; communauté juive importante.",
+        "women": "Reines puissantes (Arsinoé II, Cléopâtre VII) ; les femmes peuvent posséder, hériter et contracter."
+      },
+      "culture": {
+        "inventions": [
+          "Musée d’Alexandrie",
+          "Mesure de la Terre par Ératosthène",
+          "Phare d’Alexandrie"
+        ],
+        "works": [
+          "Phare de Pharos",
+          "Pierre de Rosette",
+          "Temple d’Edfou",
+          "Temple d’Isis à Philae"
+        ],
+        "scholars": [
+          "Euclide",
+          "Ératosthène",
+          "Manéthon",
+          "Aristarque"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Alexandrie, ville à plan orthogonal, avec phare, port et canal vers le Nil ; réseau de canaux dans le Fayoum ; routes caravanières vers la mer Rouge."
+      },
+      "legacy": "Un royaume grec sur le Nil, foyer du savoir : le Phare, la Bibliothèque, le grec comme langue commune et la pierre de Rosette."
+    }
+  ]
+}

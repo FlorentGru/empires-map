@@ -71,7 +71,14 @@
       31.2
     ],
     "founded": -331,
-    "rank": 1
+    "rank": 1,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -331,
+        "to": -30
+      }
+    ]
   },
   {
     "id": "antiochia",
@@ -7401,7 +7408,8 @@
     "founded": -1500,
     "rank": 3,
     "empires": [
-      "perse-achemenide"
+      "perse-achemenide",
+      "egypte"
     ]
   },
   {
@@ -7579,7 +7587,19 @@
       29.85
     ],
     "founded": -3000,
-    "rank": 2
+    "rank": 2,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -3100,
+        "to": -2181
+      },
+      {
+        "empire": "egypte",
+        "from": -1336,
+        "to": -1292
+      }
+    ]
   },
   {
     "id": "kufa",
@@ -9220,6 +9240,296 @@
     "rank": 3,
     "empires": [
       "japon"
+    ]
+  },
+  {
+    "id": "thebes-egypte",
+    "modern": "Louxor, Égypte",
+    "names": [
+      {
+        "name": "Thèbes"
+      }
+    ],
+    "coords": [
+      32.639,
+      25.719
+    ],
+    "founded": -3200,
+    "rank": 1,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -2055,
+        "to": -1991
+      },
+      {
+        "empire": "egypte",
+        "from": -1550,
+        "to": -1353
+      },
+      {
+        "empire": "egypte",
+        "from": -1323,
+        "to": -1292
+      }
+    ]
+  },
+  {
+    "id": "hierakonpolis",
+    "modern": "Kôm el-Ahmar, Égypte",
+    "names": [
+      {
+        "name": "Nékhen (Hiérakonpolis)"
+      }
+    ],
+    "coords": [
+      32.78,
+      25.09
+    ],
+    "founded": -3500,
+    "rank": 3
+  },
+  {
+    "id": "abydos",
+    "modern": "Abydos, Égypte",
+    "names": [
+      {
+        "name": "Abydos"
+      }
+    ],
+    "coords": [
+      31.92,
+      26.18
+    ],
+    "founded": -3300,
+    "rank": 3
+  },
+  {
+    "id": "avaris",
+    "modern": "Tell el-Dab'a, Égypte",
+    "names": [
+      {
+        "name": "Avaris"
+      }
+    ],
+    "coords": [
+      31.82,
+      30.79
+    ],
+    "founded": -2000,
+    "rank": 3
+  },
+  {
+    "id": "akhetaton",
+    "modern": "Tell el-Amarna, Égypte",
+    "names": [
+      {
+        "name": "Akhetaton"
+      }
+    ],
+    "coords": [
+      30.9,
+      27.65
+    ],
+    "founded": -1353,
+    "rank": 3,
+    "destroyed": -1320,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -1353,
+        "to": -1336
+      }
+    ]
+  },
+  {
+    "id": "pi-ramses",
+    "modern": "Qantir, Égypte",
+    "names": [
+      {
+        "name": "Pi-Ramsès"
+      }
+    ],
+    "coords": [
+      31.83,
+      30.8
+    ],
+    "founded": -1279,
+    "rank": 2,
+    "destroyed": -1070,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -1279,
+        "to": -1069
+      }
+    ]
+  },
+  {
+    "id": "tanis",
+    "modern": "San el-Hagar, Égypte",
+    "names": [
+      {
+        "name": "Tanis"
+      }
+    ],
+    "coords": [
+      31.88,
+      30.98
+    ],
+    "founded": -1069,
+    "rank": 3,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -1069,
+        "to": -945
+      }
+    ]
+  },
+  {
+    "id": "sais",
+    "modern": "Sa el-Hagar, Égypte",
+    "names": [
+      {
+        "name": "Saïs"
+      }
+    ],
+    "coords": [
+      30.77,
+      31
+    ],
+    "founded": -3000,
+    "rank": 3,
+    "capitalOf": [
+      {
+        "empire": "egypte",
+        "from": -664,
+        "to": -525
+      }
+    ]
+  },
+  {
+    "id": "elephantine",
+    "modern": "Assouan, Égypte",
+    "names": [
+      {
+        "name": "Éléphantine"
+      }
+    ],
+    "coords": [
+      32.89,
+      24.09
+    ],
+    "founded": -3000,
+    "rank": 3
+  },
+  {
+    "id": "kerma",
+    "modern": "Kerma, Soudan",
+    "names": [
+      {
+        "name": "Kerma"
+      }
+    ],
+    "coords": [
+      30.41,
+      19.6
+    ],
+    "founded": -2500,
+    "rank": 3,
+    "empires": [
+      "egypte"
+    ]
+  },
+  {
+    "id": "napata",
+    "modern": "Karima, Soudan",
+    "names": [
+      {
+        "name": "Napata"
+      }
+    ],
+    "coords": [
+      31.05,
+      18.55
+    ],
+    "founded": -1450,
+    "rank": 3,
+    "empires": [
+      "egypte"
+    ]
+  },
+  {
+    "id": "qadesh",
+    "modern": "Tell Nébi Mend, Syrie",
+    "names": [
+      {
+        "name": "Qadesh"
+      }
+    ],
+    "coords": [
+      36.53,
+      34.57
+    ],
+    "founded": -2000,
+    "rank": 3,
+    "empires": [
+      "egypte"
+    ]
+  },
+  {
+    "id": "megiddo",
+    "modern": "Tell el-Moutesellim, Israël",
+    "names": [
+      {
+        "name": "Megiddo"
+      }
+    ],
+    "coords": [
+      35.18,
+      32.58
+    ],
+    "founded": -3000,
+    "rank": 3,
+    "empires": [
+      "egypte"
+    ]
+  },
+  {
+    "id": "karkemish",
+    "modern": "Karkemish, Turquie",
+    "names": [
+      {
+        "name": "Karkemish"
+      }
+    ],
+    "coords": [
+      38,
+      36.83
+    ],
+    "founded": -2500,
+    "rank": 3,
+    "empires": [
+      "egypte"
+    ]
+  },
+  {
+    "id": "raphia",
+    "modern": "Rafah, Palestine",
+    "names": [
+      {
+        "name": "Raphia"
+      }
+    ],
+    "coords": [
+      34.24,
+      31.3
+    ],
+    "founded": -1500,
+    "rank": 3,
+    "empires": [
+      "egypte"
     ]
   }
 ]

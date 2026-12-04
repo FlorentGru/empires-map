@@ -102,4 +102,8 @@ export const FACTION_COLORS = {
   'japonais-xxe': '#8c6b2f',
   'chinois-xxe': '#4f7a8a',
   'americains-xxe': '#3f5f3a',
+  hittites: '#3d6b6b',
+  cananeens: '#9b3b2f',
+  nubiens: '#6b4a2a',
+  'peuples-de-la-mer': '#7a6a4a',
 } satisfies Record<Faction, string>;

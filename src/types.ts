@@ -279,7 +279,12 @@ export type Faction =
   // Empire du Japon
   | 'japonais-xxe'
   | 'chinois-xxe'
-  | 'americains-xxe';
+  | 'americains-xxe'
+  // Égypte pharaonique : Hittites ; Hyksos, Cananéens, Mitanniens et Syriens ; Kerma, Kouch et Méroé ; Peuples de la Mer et Libyens
+  | 'hittites'
+  | 'cananeens'
+  | 'nubiens'
+  | 'peuples-de-la-mer';
 
 export const FACTIONS: Faction[] = [
   'romains',
@@ -381,6 +386,10 @@ export const FACTIONS: Faction[] = [
   'japonais-xxe',
   'chinois-xxe',
   'americains-xxe',
+  'hittites',
+  'cananeens',
+  'nubiens',
+  'peuples-de-la-mer',
 ];
 
 export type Archetype =
@@ -442,7 +451,10 @@ export type Archetype =
   // Empire russe
   | 'revolutionnaire'
   // Tous empires : savant, philosophe (et figure du guide de l'Atlas)
-  | 'sage';
+  | 'sage'
+  // Égypte pharaonique
+  | 'pharaon'
+  | 'reine-egyptienne';
 
 export const ARCHETYPES: Archetype[] = [
   'senateur',
@@ -492,6 +504,8 @@ export const ARCHETYPES: Archetype[] = [
   'askia',
   'grand-roi',
   'revolutionnaire',
+  'pharaon',
+  'reine-egyptienne',
 ];
 
 export interface ArmyMove {

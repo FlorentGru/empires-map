@@ -932,6 +932,41 @@ export const CHARACTER_SPECS = {
       moust('#1c1714'),
     front: line('M25 20L30.6 40', GOLD, 1.1) + circ(25, 20, 1.2, GOLD, NS),
   },
+  pharaon: {
+    skin: '#b07a4e',
+    robe: WHITE,
+    body: WIDE,
+    deco:
+      rect(9.4, 18.6, 17.2, 2.2, GOLD, 0, NS) +
+      path('M10.4 18.6Q18 27 25.6 18.6L26.6 21.2Q18 31 9.4 21.2Z', GOLD) +
+      line('M11.4 21.4Q18 28.4 24.6 21.4', '#2b4c9a', 0.9) +
+      path('M12 34L10 46H26L24 34Z', WHITE) +
+      line('M14.6 35V45M18 35V45M21.4 35V45', '#cfc6a8', 0.6),
+    back: path('M10.6 8Q10 3.4 18 3.2Q26 3.4 25.4 8L26.4 22L9.6 22Z', '#2b4c9a'),
+    head:
+      path('M11.6 10L11.4 3.4Q18 0.6 24.6 3.4L24.4 10Q18 7.8 11.6 10Z', '#2b4c9a') +
+      line('M11.5 5.6Q18 3.6 24.5 5.6M11.5 8Q18 6 24.5 8', GOLD, 0.9) +
+      path('M17 4.6Q18 1.6 19 4.6L18.6 6.6H17.4Z', GOLD) +
+      circ(18, 3.2, 0.7, GOLD, NS) +
+      path('M15.8 13.6Q18 21 20.2 13.6Q18 16 15.8 13.6Z', '#1c1714'),
+    front: line('M26 18L30 44', GOLD, 1.1) + path('M26.4 18Q29 14.6 31 17.4Q29.6 18.6 28 17.6', GOLD) + line('M27.6 24L31.4 19.6M28.6 23.4L32.6 21', GOLD, 0.9),
+  },
+  'reine-egyptienne': {
+    skin: '#d6a57a',
+    robe: WHITE,
+    body: BODY,
+    deco:
+      path('M10.4 18.2Q18 26 25.6 18.2L26.8 21.4Q18 30.2 9.2 21.4Z', '#2b4c9a') +
+      line('M11.6 21.2Q18 27 24.4 21.2', GOLD, 0.8) +
+      line('M15 30Q14 38 13 46M21 30Q22 38 23 46', '#d8d0b8', 0.7) +
+      path('M10 18.6Q5.6 25 5.6 33.6L8 33.6Q8.2 25.6 11.8 21Z', '#d6a57a') +
+      path('M26 18.6Q30.4 25 30.4 33.6L28 33.6Q27.8 25.6 24.2 21Z', '#d6a57a'),
+    back: path('M10 8Q9.4 2.6 18 2.4Q26.6 2.6 26 8L28 30Q18 34 8 30L10 8Z', '#1f1a14'),
+    head:
+      path('M12.6 9.4L11.2 2.6H15L16.4 0.2H19.6L21 2.6H24.8L23.4 9.4Q18 7.4 12.6 9.4Z', '#2b4c9a') +
+      line('M12.8 6.6Q18 5 23.2 6.6', GOLD, 0.8) +
+      circ(18, 3.4, 0.8, GOLD, NS),
+  },
 } satisfies Record<Archetype, CharSpec>;
 
 export function characterSvg(archetype: Archetype, tint?: string): string {

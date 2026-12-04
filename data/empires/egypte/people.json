@@ -1,0 +1,364 @@
+[
+  {
+    "id": "narmer",
+    "name": "Narmer",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "title": "Roi de l’unification de l’Égypte",
+    "bio": "Narmer est le roi qu’on associe d’ordinaire à la naissance de l’Égypte unifiée, vers 3100 av. J.-C. Nous ne savons presque rien de sa vie. Il nous est connu par quelques inscriptions et surtout par la palette de Narmer, une plaque de schiste sculptée trouvée à Hiérakonpolis, dans le sud du pays. Sur une face, il porte la couronne blanche de la Haute-Égypte et assomme un ennemi ; sur l’autre, il coiffe la couronne rouge de la Basse-Égypte et inspecte des prisonniers. Son nom s’écrit avec deux signes : un poisson-chat (« nar ») et un burin (« mer »). La tradition grecque, d’après le prêtre Manéthon, parle d’un roi nommé Ménès, qu’on identifie parfois à lui, parfois à son successeur Aha. La date de 3100 est conventionnelle : les chronologues la placent entre 3200 et 3000. L’unification a probablement duré plusieurs générations, et la palette est autant une image de propagande qu’un récit de bataille. Sa réussite est cependant considérable : un État territorial gouverné depuis Memphis, avec une écriture et une administration, qui durera trois mille ans.",
+    "keyFacts": [
+      "Vers 3100 av. J.-C. : réunit, selon la tradition, la Haute et la Basse-Égypte",
+      "Sa palette, trouvée à Hiérakonpolis, montre les deux couronnes",
+      "Son nom est écrit avec un poisson-chat et un burin",
+      "Les Grecs le confondent avec le roi légendaire Ménès"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Narmer",
+        "url": "https://fr.wikipedia.org/wiki/Narmer"
+      },
+      {
+        "label": "Wikipédia — Palette de Narmer",
+        "url": "https://fr.wikipedia.org/wiki/Palette_de_Narmer"
+      }
+    ]
+  },
+  {
+    "id": "imhotep",
+    "name": "Imhotep",
+    "archetype": "sage",
+    "faction": "egyptiens",
+    "born": -2700,
+    "died": -2600,
+    "title": "Architecte et vizir de Djéser",
+    "bio": "Imhotep (« celui qui vient en paix ») est vizir du pharaon Djéser, vers 2650 av. J.-C. Son nom figure sur le socle d’une statue de ce roi, avec ses titres : chancelier du roi, grand prêtre d’Héliopolis, chef des sculpteurs. On lui attribue la conception de la pyramide à degrés de Saqqarah, le premier grand monument en pierre taillée de l’histoire. Les générations suivantes en font un sage : on lui prête des conseils, des textes de médecine et de l’astronomie. Plus de deux mille ans plus tard, sous les Ptolémées, il est divinisé et vénéré comme dieu de la guérison, que les Grecs assimilent à Asclépios. Des pèlerins viennent dormir dans son sanctuaire de Saqqarah pour recevoir un rêve guérisseur. Les historiens sont prudents : peu de sources contemporaines permettent d’attribuer à Imhotep des découvertes médicales précises, et le papyrus qui fait de lui un médecin est bien postérieur. Il reste l’exemple d’un homme de talent, issu d’un milieu modeste, devenu le plus célèbre architecte de l’Antiquité.",
+    "keyFacts": [
+      "Vers 2650 av. J.-C. : conçoit la pyramide à degrés de Djéser à Saqqarah",
+      "Titres : vizir, grand prêtre d’Héliopolis, chef des sculpteurs",
+      "Divinisé sous les Ptolémées, assimilé à Asclépios",
+      "Son tombeau n’a jamais été retrouvé"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Imhotep",
+        "url": "https://fr.wikipedia.org/wiki/Imhotep"
+      },
+      {
+        "label": "Wikipédia — Pyramide à degrés de Djéser",
+        "url": "https://fr.wikipedia.org/wiki/Complexe_fun%C3%A9raire_de_Dj%C3%A9ser"
+      }
+    ]
+  },
+  {
+    "id": "kheops",
+    "name": "Khéops",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -2620,
+    "died": -2560,
+    "title": "Bâtisseur de la Grande Pyramide",
+    "bio": "Khéops, de son nom égyptien Khoufou (« Khnoum me protège »), est le deuxième pharaon de la IVᵉ dynastie. Il règne une vingtaine d’années, vers 2580-2560 av. J.-C. Il est le fils de Snéfrou, qui avait déjà élevé trois pyramides, et le père de Khéphren et de Djédefrê, qui lui succéderont. Les sources contemporaines sont rares : seule une statuette d’ivoire de moins de neuf centimètres nous donne son visage. Il est resté célèbre pour sa pyramide à Gizeh, la plus haute du monde pendant près de quatre millénaires. Hérodote, qui visite l’Égypte vingt siècles plus tard, en fait un tyran qui aurait forcé son peuple au travail ; les fouilles montrent au contraire des ouvriers nourris et logés, et un chef d’équipe, Merer, qui tient le journal de son transport de pierre. Autour de la pyramide, des barques funéraires, dont une, démontée, a été retrouvée en 1954, devaient accompagner le roi dans l’au-delà. Les dates de ce règne sont discutées, à plusieurs décennies près selon les chronologies.",
+    "keyFacts": [
+      "Vers 2580-2560 av. J.-C. : règne de Khéops, IVᵉ dynastie",
+      "Fait bâtir la Grande Pyramide : 146 m à l’origine, environ 2,3 millions de blocs",
+      "Une barque funéraire de 43 m est retrouvée près de la pyramide en 1954",
+      "Le journal de Merer décrit le transport des blocs de Toura"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Khéops",
+        "url": "https://fr.wikipedia.org/wiki/Kh%C3%A9ops"
+      },
+      {
+        "label": "Wikipédia — Pyramide de Khéops",
+        "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kh%C3%A9ops"
+      }
+    ]
+  },
+  {
+    "id": "senousret-iii",
+    "name": "Sésostris III",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1900,
+    "died": -1840,
+    "title": "Roi guerrier de la XIIᵉ dynastie",
+    "bio": "Sésostris III, de son nom égyptien Senousret, règne une trentaine d’années, vers 1872-1853 av. J.-C. Il appartient à la XIIᵉ dynastie, la plus brillante du Moyen Empire. Son règne est connu par ses campagnes en Nubie, où il fait creuser un canal à la première cataracte et bâtir des forteresses, comme Bouhen et Semna, qui tiennent la frontière. À Semna, une stèle interdit aux Nubiens de passer vers le nord avec leurs troupeaux. Il mène aussi une courte expédition vers Sekmem, au Levant. À l’intérieur, il réorganise l’administration : les nomarques disparaissent, remplacés par des fonctionnaires royaux. Ses statues, au visage creusé, aux yeux lourds, détonnent par rapport à la sérénité des pharaons précédents et sont parmi les œuvres les plus saisissantes de l’art égyptien. Il reçut un culte posthume en Nubie. Les Grecs, qui confondent plusieurs rois, en feront un conquérant légendaire, « Sésostris », que l’on dit maître de l’Asie. Les dates varient d’environ vingt ans selon les auteurs.",
+    "keyFacts": [
+      "Vers 1872-1853 av. J.-C. : règne, selon la chronologie moyenne",
+      "Quatre campagnes en Nubie et forteresses de Semna et Bouhen",
+      "Fait creuser un canal de navigation à la première cataracte",
+      "Supprime le pouvoir héréditaire des nomarques"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Sésostris III",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9sostris_III"
+      },
+      {
+        "label": "Wikipédia — Forteresses nubiennes",
+        "url": "https://fr.wikipedia.org/wiki/Forteresses_nubiennes"
+      }
+    ]
+  },
+  {
+    "id": "ahmosis",
+    "name": "Ahmôsis Ier",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1570,
+    "died": -1525,
+    "title": "Libérateur de l’Égypte, fondateur du Nouvel Empire",
+    "bio": "Ahmôsis Ier (« Rê est né ») est le dernier roi de la XVIIᵉ dynastie ou le premier de la XVIIIᵉ, selon la façon de compter. Il monte sur le trône enfant, vers 1550 av. J.-C., après la mort de son père Seqenenrê Taâ, tué au combat contre les Hyksos, et de son frère Kamosé. Sa mère, Ahhotep, assure la régence et reçoit des honneurs militaires : on a retrouvé dans sa tombe des insignes de guerre. Devenu adulte, il prend Avaris, la capitale des Hyksos, puis les poursuit jusqu’à Sharouhen, dans le sud de la Palestine. Il soumet ensuite la Basse-Nubie et détruit le royaume de Kerma. Son règne rétablit l’unité du pays et lance le Nouvel Empire. Ahmès, fils d’Abana, officier de sa flotte, a fait graver sa vie dans sa tombe, à El-Kab : c’est la source principale sur les campagnes. Les Égyptiens vénéreront Ahmôsis comme un fondateur et un dieu protecteur de Thèbes, honoré à Abydos pendant des siècles. Les dates de son règne varient d’une vingtaine d’années.",
+    "keyFacts": [
+      "Vers 1550 av. J.-C. : prend Avaris et chasse les Hyksos",
+      "Poursuit les Hyksos jusqu’à Sharouhen, en Canaan",
+      "Détruit le royaume de Kerma et reprend la Basse-Nubie",
+      "Sa mère Ahhotep assure la régence pendant sa jeunesse"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Ahmôsis Ier",
+        "url": "https://fr.wikipedia.org/wiki/Ahm%C3%B4sis_Ier"
+      },
+      {
+        "label": "Wikipédia — Hyksôs",
+        "url": "https://fr.wikipedia.org/wiki/Hyks%C3%B4s"
+      }
+    ]
+  },
+  {
+    "id": "hatchepsout",
+    "name": "Hatchepsout",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1507,
+    "died": -1458,
+    "title": "Femme pharaon de la XVIIIᵉ dynastie",
+    "bio": "Hatchepsout (« la première des nobles dames ») est la fille de Thoutmôsis Ier. Elle épouse son demi-frère Thoutmôsis II, puis gouverne à sa mort comme régente de son neveu Thoutmôsis III, alors enfant. Vers 1473 av. J.-C., elle se fait couronner roi : elle porte les attributs royaux, dont la barbe postiche, tout en gardant des formes féminines dans l’écriture. Cette prise de pouvoir est appuyée par le haut fonctionnaire Senenmout, son intendant et l’architecte de son temple. Son règne, d’une vingtaine d’années, est surtout marqué par la paix, le commerce et les grands travaux : les obélisques de Karnak, et surtout son temple funéraire de Deir el-Bahari, aux terrasses de calcaire blanc. Elle y fait représenter l’expédition au pays de Pount, d’où ses navires rapportent myrrhe, encens et arbres vivants. À sa mort, son nom est martelé sur plusieurs monuments, sans doute sous Thoutmôsis III, mais bien après, pour rétablir la succession masculine plutôt que par haine. Sa momie a peut-être été identifiée en 2007, avec des preuves qui restent discutées.",
+    "keyFacts": [
+      "Vers 1473 av. J.-C. : se fait couronner roi après sa régence",
+      "Fait bâtir le temple de Deir el-Bahari avec Senenmout",
+      "Vers 1470 : expédition au pays de Pount (myrrhe, encens, ébène)",
+      "Son nom est effacé de certains monuments longtemps après sa mort"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Hatchepsout",
+        "url": "https://fr.wikipedia.org/wiki/Hatchepsout"
+      },
+      {
+        "label": "Wikipédia — Pount",
+        "url": "https://fr.wikipedia.org/wiki/Pays_de_Pount"
+      }
+    ]
+  },
+  {
+    "id": "thoutmosis-iii",
+    "name": "Thoutmôsis III",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1481,
+    "died": -1425,
+    "title": "Le pharaon conquérant, maître du Levant",
+    "bio": "Thoutmôsis III monte sur le trône enfant, vers 1479 av. J.-C., mais la régence de sa tante Hatchepsout, qui devient roi à ses côtés, le tient en retrait pendant plus de vingt ans. Il en profite pour devenir un chef de guerre aguerri. À la mort de la reine, vers 1458, il règne seul. Son règne de trente-trois ans est marqué par une série de campagnes, dix-sept selon les annales de Karnak, en Palestine et en Syrie. La première, à Megiddo, est la mieux connue : il choisit le défilé d’Aruna, étroit mais inattendu, et brise la coalition de Qadesh. En 1446, il franchit l’Euphrate et bat le Mitanni. Il crée un système de tributs, prend les fils des princes en otages à Thèbes et installe des garnisons. À sa mort, l’Égypte atteint sa plus grande extension, de la quatrième cataracte à l’Euphrate. Il est aussi un grand bâtisseur à Karnak et un botaniste curieux : une salle de temple montre les plantes rapportées de Syrie. Ses dates varient d’une quinzaine d’années selon les auteurs.",
+    "keyFacts": [
+      "Vers 1458 av. J.-C. : règne seul après la mort d’Hatchepsout",
+      "Vers 1457 : bat la coalition cananéenne à Megiddo",
+      "Environ 17 campagnes en Palestine et en Syrie, selon les annales de Karnak",
+      "Atteint l’Euphrate et bat le Mitanni"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Thoutmôsis III",
+        "url": "https://fr.wikipedia.org/wiki/Thoutm%C3%B4sis_III"
+      },
+      {
+        "label": "Wikipédia — Annales de Thoutmôsis III",
+        "url": "https://fr.wikipedia.org/wiki/Annales_de_Thoutm%C3%B4sis_III"
+      }
+    ]
+  },
+  {
+    "id": "akhenaton",
+    "name": "Akhénaton",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1380,
+    "died": -1336,
+    "title": "Le pharaon du dieu unique Aton",
+    "bio": "Le fils d’Amenhotep III, d’abord appelé Amenhotep IV, monte sur le trône vers 1353 av. J.-C. Peu après, il change de nom et devient Akhénaton (« celui qui est utile à Aton »). Il impose le culte exclusif d’Aton, le disque solaire, ferme les temples d’Amon, que l’on martèle, et fonde en pleine terre vierge une capitale, Akhetaton (aujourd’hui Amarna), où il règne avec Néfertiti. Les historiens se demandent s’il s’agit d’un premier monothéisme ou d’une exaltation du soleil. Le roi est représenté de manière inhabituelle : visage allongé, ventre, hanches larges, en famille et en tendre geste avec ses filles. Il compose peut-être le Grand hymne à Aton, qui rappelle certains psaumes bibliques. Mais sa politique extérieure est négligée : les lettres d’Amarna montrent des alliés en détresse. À sa mort, vers 1336, sa ville est abandonnée, son nom effacé des listes royales, et les cultes traditionnels reviennent sous Toutânkhamon. Freud et d’autres l’ont lu comme un précurseur de Moïse, thèse que les historiens n’acceptent pas. Les dates sont connues à une dizaine d’années près.",
+    "keyFacts": [
+      "Vers 1353 av. J.-C. : monte sur le trône sous le nom d’Amenhotep IV",
+      "Vers 1348 : adopte le nom d’Akhénaton et fonde Akhetaton",
+      "Impose le culte d’Aton et ferme les temples d’Amon",
+      "Mort vers 1336 ; son nom est effacé des listes royales"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Akhénaton",
+        "url": "https://fr.wikipedia.org/wiki/Akh%C3%A9naton"
+      },
+      {
+        "label": "Wikipédia — Amarna",
+        "url": "https://fr.wikipedia.org/wiki/Amarna"
+      }
+    ]
+  },
+  {
+    "id": "nefertiti",
+    "name": "Néfertiti",
+    "archetype": "reine-egyptienne",
+    "faction": "egyptiens",
+    "born": -1370,
+    "died": -1330,
+    "title": "Grande épouse royale d’Akhénaton",
+    "bio": "Néfertiti (« la belle est venue ») est l’épouse d’Akhénaton. On ignore son origine : on l’a dite fille du vizir Aÿ, ou princesse du Mitanni, sans preuve. Elle apparaît dès le début du règne, à Karnak, sur des reliefs où elle fait les mêmes gestes que le roi, ce qui est exceptionnel. À Amarna, elle partage avec lui le culte d’Aton, et ses six filles sont représentées en famille sous les rayons du soleil. Elle semble avoir un rôle politique et religieux de premier plan : on la voit coiffée de la couronne bleue, voire en train de frapper des ennemis. Vers la douzième année du règne, elle disparaît des sources, sans qu’on sache pourquoi : mort, disgrâce, ou changement de titre pour devenir corégente sous le nom de Smenkhkarê. Son buste de calcaire peint, trouvé en 1912 par l’archéologue allemand Ludwig Borchardt, est conservé à Berlin et en fait l’une des figures les plus célèbres de l’Antiquité. Sa momie n’a jamais été identifiée avec certitude.",
+    "keyFacts": [
+      "Épouse d’Akhénaton dès le début de son règne, vers 1353 av. J.-C.",
+      "Représentée dans les mêmes poses que le roi : une exception",
+      "Mère de six filles dont Ânkhésenamon, future épouse de Toutânkhamon",
+      "Son buste, découvert en 1912 à Amarna, est exposé à Berlin"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Néfertiti",
+        "url": "https://fr.wikipedia.org/wiki/N%C3%A9fertiti"
+      },
+      {
+        "label": "Wikipédia — Amarna",
+        "url": "https://fr.wikipedia.org/wiki/Amarna"
+      }
+    ]
+  },
+  {
+    "id": "toutankhamon",
+    "name": "Toutânkhamon",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1341,
+    "died": -1323,
+    "title": "Le pharaon-enfant de la Restauration",
+    "bio": "Toutânkhamon naît vers 1341 av. J.-C., probablement fils d’Akhénaton et d’une épouse secondaire. Il monte sur le trône vers 1332, à neuf ou dix ans, sous le nom de Toutânkhaton, et l’épouse Ânkhésenamon, sa demi-sœur. Guidé par son vizir Aÿ et par le général Horemheb, il restaure le culte d’Amon, change son nom et quitte Amarna. Il meurt vers 1323, à dix-huit ou dix-neuf ans, sans héritier. Les analyses de sa momie ont montré un pied malformé et une fracture à la jambe, peut-être compliquée d’une infection et de paludisme. Sa renommée vient de sa tombe, dans la Vallée des Rois, que l’archéologue Howard Carter découvre en novembre 1922, quasi intacte : plus de cinq mille objets, dont le masque d’or, des chars, des lits et des coffres. Les historiens soulignent le caractère modeste de son règne : sa tombe n’était pas faite pour un roi mort si jeune, et ses richesses n’ont rien d’exceptionnel pour l’époque. Les dates varient de quelques années.",
+    "keyFacts": [
+      "Vers 1332 av. J.-C. : monte sur le trône à neuf ans environ",
+      "Restaure le culte d’Amon et quitte Amarna",
+      "Mort vers 1323, à dix-huit ou dix-neuf ans",
+      "Sa tombe est découverte par Howard Carter en 1922"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Toutânkhamon",
+        "url": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon"
+      },
+      {
+        "label": "Wikipédia — Howard Carter",
+        "url": "https://fr.wikipedia.org/wiki/Howard_Carter"
+      }
+    ]
+  },
+  {
+    "id": "ramses-ii",
+    "name": "Ramsès II",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -1303,
+    "died": -1213,
+    "title": "Pharaon de Qadesh et d’Abou Simbel",
+    "bio": "Ramsès II, dit « le Grand », règne soixante-six ans, de 1279 à 1213 av. J.-C. environ, la plus longue durée de l’Égypte après Pépi II. Il monte sur le trône à une vingtaine d’années, après son père Séthi Ier. Sa cinquième année est marquée par la bataille de Qadesh contre les Hittites : il y échappe de peu à une embuscade, et fait graver l’événement comme une victoire dans plusieurs temples. Après seize ans de guerre indécise, il signe avec Hattousili III un traité de paix, dont une copie est exposée à l’ONU. Il épouse ensuite une princesse hittite. Grand bâtisseur, il fait fonder la ville de Pi-Ramsès dans le Delta, agrandit Karnak et Louxor et creuse les temples d’Abou Simbel, en Nubie, dont les colosses seront sauvés des eaux du Nil dans les années 1960. Il aurait eu une centaine d’enfants avec ses épouses, dont Néfertari. Sa momie, retrouvée à Deir el-Bahari en 1881, est exposée au Caire. Les dates sont connues à quelques années près.",
+    "keyFacts": [
+      "Vers 1279 av. J.-C. : monte sur le trône ; règne 66 ans",
+      "Vers 1274 : bataille de Qadesh contre les Hittites",
+      "Vers 1259 : traité de paix avec Hattousili III",
+      "Fonde Pi-Ramsès et creuse Abou Simbel"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Ramsès II",
+        "url": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_II"
+      },
+      {
+        "label": "Wikipédia — Bataille de Qadesh",
+        "url": "https://fr.wikipedia.org/wiki/Bataille_de_Qadesh"
+      }
+    ]
+  },
+  {
+    "id": "piankhy",
+    "name": "Piânkhy",
+    "archetype": "roi",
+    "faction": "nubiens",
+    "born": -770,
+    "died": -715,
+    "title": "Roi de Napata, conquérant de l’Égypte",
+    "bio": "Piânkhy, que l’on écrit aussi Piyé, est roi de Kouch, un royaume du nord du Soudan actuel, installé à Napata, au pied du Gebel Barkal. Il appartient à une dynastie qui se veut gardienne de la religion d’Amon et de l’Égypte traditionnelle. Vers 728 av. J.-C., il intervient pour arrêter Tefnakht, prince de Saïs, qui étend son pouvoir dans le Delta et la Moyenne-Égypte. Sa campagne est connue par la grande stèle de la Victoire, gravée dans le temple d’Amon du Gebel Barkal : il y décrit la prise de Memphis, le respect des temples, et la soumission des princes du Delta, qui viennent s’agenouiller devant lui. Il montre de la compassion pour les chevaux, qu’on a laissé mourir de faim pendant un siège, et se montre piqué contre les princes qui les ont maltraités. Il repart ensuite pour Napata. Son frère Chabaka et ses successeurs, dont Taharqa, formeront la XXVᵉ dynastie. Ces rois d’origine nubienne se feront enterrer dans des pyramides à Nouri, à el-Kourrou. Les dates sont connues à quelques années près.",
+    "keyFacts": [
+      "Vers 728 av. J.-C. : campagne contre Tefnakht, prend Memphis",
+      "Stèle de la Victoire au Gebel Barkal, sa plus grande source",
+      "Soumet les princes du Delta mais retourne à Napata",
+      "Ses successeurs fondent la XXVᵉ dynastie"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Piânkhy",
+        "url": "https://fr.wikipedia.org/wiki/Pi%C3%A2nkhy"
+      },
+      {
+        "label": "Wikipédia — XXVe dynastie égyptienne",
+        "url": "https://fr.wikipedia.org/wiki/XXVe_dynastie_%C3%A9gyptienne"
+      }
+    ]
+  },
+  {
+    "id": "ptolemee-ier",
+    "name": "Ptolémée Ier Sôter",
+    "archetype": "pharaon",
+    "faction": "egyptiens",
+    "born": -367,
+    "died": -283,
+    "title": "Fondateur de la dynastie lagide",
+    "bio": "Ptolémée, fils de Lagos, est un noble macédonien, compagnon d’enfance d’Alexandre le Grand. Il combat à ses côtés pendant toute la conquête de l’Orient et rédige une histoire de ses campagnes, aujourd’hui perdue mais utilisée par l’historien Arrien. À la mort d’Alexandre, en 323 av. J.-C., il demande l’Égypte comme province. Il s’y installe, détourne le corps d’Alexandre pour l’enterrer à Memphis, puis à Alexandrie, et s’impose contre Perdiccas, puis contre Antigone. En 305, il prend le titre de roi. Il fonde une dynastie qui régnera près de trois siècles. Il fait d’Alexandrie une capitale, y établit le Musée et la Bibliothèque et gouverne avec un mélange de Grecs et d’Égyptiens. Il garde des liens avec les prêtres, mais l’administration reste en grec. Il abdique en faveur de son fils Ptolémée II vers 285 et meurt vers 283. Son surnom de « Sôter », le Sauveur, lui vient, dit-on, du secours qu’il aurait apporté aux Rhodiens, assiégés par Démétrios. Les dates tiennent à quelques années près.",
+    "keyFacts": [
+      "323 av. J.-C. : obtient l’Égypte à la mort d’Alexandre",
+      "305 : prend le titre de roi et fonde la dynastie lagide",
+      "Fait d’Alexandrie sa capitale et y place le corps d’Alexandre",
+      "Fonde le Musée et la Bibliothèque"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Ptolémée Ier",
+        "url": "https://fr.wikipedia.org/wiki/Ptol%C3%A9m%C3%A9e_Ier"
+      },
+      {
+        "label": "Wikipédia — Dynastie lagide",
+        "url": "https://fr.wikipedia.org/wiki/Dynastie_lagide"
+      }
+    ]
+  },
+  {
+    "id": "cleopatre-vii",
+    "name": "Cléopâtre VII",
+    "archetype": "reine-egyptienne",
+    "faction": "egyptiens",
+    "born": -69,
+    "died": -30,
+    "title": "Dernière reine d’Égypte",
+    "bio": "Cléopâtre VII Philopator naît en 69 av. J.-C., dans la dynastie des Lagides, descendants de Ptolémée Ier. Elle monte sur le trône à dix-huit ans, avec son frère Ptolémée XIII. Chassée par la cour, elle se rapproche de Jules César, venu à Alexandrie en 48, et lui donne un fils, Césarion, en 47. Après l’assassinat de César, elle s’allie à Marc Antoine, dont elle a trois enfants. Elle est la seule de sa dynastie à apprendre l’égyptien, selon Plutarque, et parle plusieurs langues. Elle se présente comme une nouvelle Isis, déesse protectrice. Vaincue à Actium en 31 av. J.-C., elle se retire à Alexandrie et se suicide le 12 août 30, après la mort d’Antoine, sans doute par un poison dont la nature reste incertaine. Octave, devenu Auguste, annexe l’Égypte. Notre image d’elle vient surtout de ses adversaires, les écrivains romains, qui l’ont transformée en séductrice dangereuse. Les historiens y voient plutôt une politicienne talentueuse, qui a tenté de sauver son royaume.",
+    "keyFacts": [
+      "51 av. J.-C. : monte sur le trône à dix-huit ans",
+      "48 : s’allie à César à Alexandrie ; naissance de Césarion en 47",
+      "Alliée à Marc Antoine, vaincue à Actium (31)",
+      "12 août 30 : met fin à ses jours ; l’Égypte devient romaine"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Cléopâtre VII",
+        "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+      },
+      {
+        "label": "Wikipédia — Bataille d’Actium",
+        "url": "https://fr.wikipedia.org/wiki/Bataille_d'Actium"
+      }
+    ]
+  }
+]

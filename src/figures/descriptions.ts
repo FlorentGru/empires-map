@@ -54,6 +54,26 @@ export const FACTION_INFO: Record<Faction, FigureInfo> = {
     era: 'IIIe millénaire av. J.-C. – Ier s. av. J.-C.',
     text: "Les troupes du royaume pharaonique, puis de l'Égypte lagide. Les soldats portent la jupe de lin, un bouclier et une arme courte ; l'arc et le char de guerre dominent au Nouvel Empire. Sous les Ptolémées, l'armée suit le modèle macédonien avec des phalangites et des mercenaires. L'Égypte reste, par ses récoltes, le grenier du monde antique. La défaite d'Actium en 31 av. J.-C. la fait passer sous la domination romaine.",
   },
+  hittites: {
+    label: 'Hittites',
+    era: 'XVIIe – XIIe s. av. J.-C.',
+    text: "Royaume d'Anatolie centrale, dont la capitale est Hattusa. Leurs chars lourds portent trois hommes, et leurs fantassins combattent avec une lance et un grand bouclier. Rivaux de l'Égypte en Syrie, ils s'affrontent à Qadesh en 1274 av. J.-C. Le premier traité de paix connu, signé vers 1259 av. J.-C. avec Ramsès II, met fin à ce conflit.",
+  },
+  cananeens: {
+    label: 'Cananéens',
+    era: 'IIe millénaire – VIIe s. av. J.-C.',
+    text: 'Peuples des cités-États du Levant, de Canaan à la Syrie. Les Hyksos, venus du Levant, dominent le Delta égyptien vers 1650 av. J.-C. Le royaume du Mitanni, aux cavaliers redoutés, prospère au nord de la Syrie. Une coalition de cités est vaincue à Megiddo vers 1457 av. J.-C. par Thoutmosis III.',
+  },
+  nubiens: {
+    label: 'Nubiens',
+    era: 'IIIe millénaire av. J.-C. – IVe s.',
+    text: "Habitants de la vallée du Nil au sud de l'Égypte, des royaumes de Kerma, puis de Kouch, avec Napata et Méroé. Leurs archers sont réputés, au point que l'Égypte appelle leur pays « pays de l'arc ». Des pharaons kouchites de la XXVe dynastie gouvernent l'Égypte, et l'élite de Méroé développe une écriture propre.",
+  },
+  'peuples-de-la-mer': {
+    label: 'Peuples de la mer',
+    era: 'XIIIe – XIIe s. av. J.-C.',
+    text: "Coalition de peuples venus de la Méditerranée, comme les Shardanes et les Peleset (probables Philistins), alliés aux Libyens. Ils attaquent l'Égypte, repoussés par Mérenptah puis par Ramsès III vers 1177 av. J.-C. Leurs origines restent débattues, et leur mouvement met fin à plusieurs royaumes de l'âge du bronze.",
+  },
   daces: {
     label: 'Daces',
     era: 'Ier s. av. J.-C. – IIe s. apr. J.-C.',
@@ -736,6 +756,16 @@ export const ARCHETYPE_INFO: Record<Archetype, FigureInfo> = {
     label: 'Grand Roi',
     era: 'Perse achéménide (550-330 av. J.-C.)',
     text: "Le souverain achéménide se dit « roi des rois ». Il règne depuis Suse, Persépolis, Ecbatane et Babylone sur des satrapies, des provinces confiées à des gouverneurs. On se prosterne devant lui (proskynèse), et ses inscriptions, comme celle de Behistoun, proclament qu'il tient son pouvoir d'Ahura Mazda.",
+  },
+  pharaon: {
+    label: 'Pharaon',
+    era: 'De Narmer aux Ptolémées (vers 3100 – 30 av. J.-C.)',
+    text: "Roi-dieu de l'Égypte, il est le garant de la Maât, l'ordre du monde. Il porte le némès rayé, la fausse barbe et l'uræus au front, et tient le crochet et le fléau, insignes de son pouvoir. Il dirige les armées et la religion, et son image orne temples et stèles.",
+  },
+  'reine-egyptienne': {
+    label: "Reine d'Égypte",
+    era: "Nouvel Empire – fin de l'Égypte lagide",
+    text: 'Grandes épouses royales comme Néfertiti ou Néfertari, et reines régnantes comme Cléopâtre VII. Elles incarnent la fonction religieuse et politique de la royauté, portent perruque, collier ousekh et couronne, et leur image accompagne celle du roi dans les temples.',
   },
   prelat: {
     label: 'Évêque ou abbé',
