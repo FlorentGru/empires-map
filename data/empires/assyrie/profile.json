@@ -1,0 +1,437 @@
+{
+  "empire": "assyrie",
+  "periods": [
+    {
+      "id": "renouveau",
+      "name": "Le renouveau assyrien",
+      "start": -911,
+      "end": -745,
+      "population": {
+        "total": {
+          "value": 1500000,
+          "low": 800000,
+          "high": 2500000,
+          "year": -850,
+          "note": "Ordre de grandeur reconstruit ; aucun recensement conservé.",
+          "source": {
+            "label": "Wikipédia : Empire néo-assyrien",
+            "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien"
+          }
+        },
+        "cities": [
+          {
+            "name": "Kalkhu",
+            "population": {
+              "value": 60000,
+              "low": 30000,
+              "high": 100000,
+              "year": -860,
+              "note": "Les inscriptions d’Assurnasirpal parlent de 69 574 invités à l’inauguration ; chiffre de propagande.",
+              "source": {
+                "label": "Wikipédia : Nimrud",
+                "url": "https://fr.wikipedia.org/wiki/Nimrud"
+              }
+            }
+          },
+          {
+            "name": "Assur",
+            "population": {
+              "value": 20000,
+              "low": 10000,
+              "high": 40000,
+              "year": -850,
+              "note": "Estimation très incertaine, d’après la surface bâtie.",
+              "source": {
+                "label": "Wikipédia : Assur",
+                "url": "https://fr.wikipedia.org/wiki/Assur_(ville)"
+              }
+            }
+          },
+          {
+            "name": "Ninive",
+            "population": {
+              "value": 20000,
+              "low": 10000,
+              "high": 40000,
+              "year": -850,
+              "note": "Estimation très incertaine avant les grands travaux de Sennachérib.",
+              "source": {
+                "label": "Wikipédia : Ninive",
+                "url": "https://fr.wikipedia.org/wiki/Ninive"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Orge et blé des plaines irriguées",
+          "Moutons et chevaux élevés dans le nord",
+          "Calcaire et gypse des carrières du Tigre",
+          "Fer, cuivre et bois importés des montagnes"
+        ],
+        "currency": "Pas de monnaie frappée : paiements en argent pesé, en orge ou en bétail.",
+        "taxation": "Impôts en nature, corvées, tribut des pays soumis et butin de guerre.",
+        "trade": "Routes entre le Taurus, la Syrie et la Babylonie ; cèdre du Liban, métaux, chevaux, chars."
+      },
+      "army": {
+        "size": {
+          "value": 50000,
+          "low": 20000,
+          "high": 100000,
+          "year": -850,
+          "note": "Ordre de grandeur reconstruit d’après les listes de coalition et de levée.",
+          "source": {
+            "label": "Wikipédia : Armée assyrienne",
+            "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+          }
+        },
+        "composition": "Fantassins lanciers et archers, chars, cavalerie encore peu nombreuse, béliers de siège.",
+        "recruitment": "Levée annuelle des paysans libres du pays, complétée par des contingents tributaires.",
+        "famousUnits": [
+          "Armée de Salmanazar III à Qarqar",
+          "Troupes de chars du roi",
+          "Archers et lanciers de la garde royale"
+        ],
+        "innovations": [
+          "Béliers montés sur roues",
+          "Cavaliers par paires (archer et porte-bouclier)"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie : le roi est le vicaire du dieu Assur sur terre.",
+        "head": "Le roi d’Assyrie, assisté d’un turtanu (général en chef).",
+        "succession": "Au fils désigné par le roi, parfois contesté par un frère ou un grand.",
+        "institutions": "Cour royale, grands dignitaires, devins et scribes ; liste annuelle des éponymes.",
+        "administration": "Provinces de l’Assyrie propre ; ailleurs, vassaux qui paient un tribut.",
+        "law": "Droit mésopotamien de tradition ancienne, justice royale et serments devant les dieux."
+      },
+      "society": {
+        "religions": [
+          "Culte du dieu Assur",
+          "Ishtar d’Arbèles et de Ninive",
+          "Nabû et Sîn"
+        ],
+        "languages": [
+          "Akkadien (dialecte assyrien)",
+          "Araméen (en progression)"
+        ],
+        "structure": "Roi, grands dignitaires, prêtres, paysans libres, artisans, déportés et esclaves.",
+        "women": "Les reines ont un palais et un domaine propres ; Sammuramat gouverne comme régente vers 811-806."
+      },
+      "culture": {
+        "inventions": [
+          "Bas-reliefs narratifs",
+          "Armée de cavaliers",
+          "Techniques de siège"
+        ],
+        "works": [
+          "Palais nord-ouest de Kalkhu",
+          "Obélisque noir de Salmanazar III",
+          "Stèle du banquet d’Assurnasirpal"
+        ],
+        "scholars": [
+          "Scribes de Kalkhu",
+          "Devins du palais"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Routes de l’armée vers la Syrie, forteresses frontières, canaux d’irrigation autour de Kalkhu (canal Patti-hegalli)."
+      },
+      "legacy": "Un petit royaume du Tigre devient une puissance régionale, avec une méthode de guerre et un art de cour que ses successeurs amplifieront."
+    },
+    {
+      "id": "sargonides",
+      "name": "L’apogée : de Teglath-Phalasar III aux Sargonides",
+      "start": -745,
+      "end": -627,
+      "population": {
+        "total": {
+          "value": 4000000,
+          "low": 2500000,
+          "high": 6000000,
+          "year": -680,
+          "note": "Ordre de grandeur reconstruit pour tout l’empire ; discuté.",
+          "source": {
+            "label": "Wikipédia : Empire néo-assyrien",
+            "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien"
+          }
+        },
+        "cities": [
+          {
+            "name": "Ninive",
+            "population": {
+              "value": 120000,
+              "low": 75000,
+              "high": 150000,
+              "year": -650,
+              "note": "Estimation de géographes historiques ; ville parmi les plus grandes du monde.",
+              "source": {
+                "label": "Wikipédia : Ninive",
+                "url": "https://fr.wikipedia.org/wiki/Ninive"
+              }
+            }
+          },
+          {
+            "name": "Babylone",
+            "population": {
+              "value": 100000,
+              "low": 60000,
+              "high": 200000,
+              "year": -650,
+              "note": "Estimation très incertaine.",
+              "source": {
+                "label": "Wikipédia : Babylone",
+                "url": "https://fr.wikipedia.org/wiki/Babylone"
+              }
+            }
+          },
+          {
+            "name": "Kalkhu",
+            "population": {
+              "value": 60000,
+              "low": 30000,
+              "high": 100000,
+              "year": -700,
+              "note": "Estimation d’après la surface bâtie.",
+              "source": {
+                "label": "Wikipédia : Nimrud",
+                "url": "https://fr.wikipedia.org/wiki/Nimrud"
+              }
+            }
+          },
+          {
+            "name": "Dur-Sharrukin",
+            "population": {
+              "value": 30000,
+              "low": 15000,
+              "high": 50000,
+              "year": -706,
+              "note": "Ville de courte durée, peut-être jamais pleinement peuplée.",
+              "source": {
+                "label": "Wikipédia : Khorsabad",
+                "url": "https://fr.wikipedia.org/wiki/Khorsabad"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Orge, blé et dattes de la Mésopotamie",
+          "Fer et cuivre du Taurus",
+          "Cèdre du Liban",
+          "Or et ivoire du butin égyptien",
+          "Chevaux de Médie et d’Anatolie"
+        ],
+        "currency": "Pas de monnaie frappée : argent pesé (mine, sicle) et orge, comme unités de compte.",
+        "taxation": "Impôts et corvées des provinces, tribut des vassaux, butin, domaines royaux.",
+        "trade": "Réseau d’échanges de Chypre à l’Iran ; Phéniciens et Araméens commerçants, soumis au tribut ou protégés."
+      },
+      "army": {
+        "size": {
+          "value": 100000,
+          "low": 50000,
+          "high": 150000,
+          "year": -690,
+          "note": "Estimation moderne ; les inscriptions donnent des chiffres bien plus élevés (propagande).",
+          "source": {
+            "label": "Wikipédia : Armée assyrienne",
+            "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+          }
+        },
+        "composition": "Armée permanente : fantassins, archers, cavaliers, chars, sapeurs et ingénieurs de siège, flottes phéniciennes.",
+        "recruitment": "Soldats du roi (kiṣir šarri), levées provinciales, contingents de déportés, mercenaires.",
+        "famousUnits": [
+          "Troupes du roi (kiṣir šarri)",
+          "Cavalerie assyrienne",
+          "Corps de sapeurs et de siège",
+          "Flotte phénicienne de Sennachérib"
+        ],
+        "innovations": [
+          "Cavalerie montée organisée",
+          "Béliers et rampes de siège",
+          "Corps d’ingénieurs, ponts et radeaux",
+          "Armes de fer généralisées"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie de droit divin : le roi est le représentant du dieu Assur.",
+        "head": "Le roi, à Kalkhu, Khorsabad puis Ninive ; la reine mère peut peser (Naqi’a).",
+        "succession": "Un prince héritier désigné ; serment de loyauté imposé à l’empire (672 av. J.-C.).",
+        "institutions": "Cour, turtanu, vizirs, gouverneurs ; service de renseignement et rapports des devins.",
+        "administration": "Provinces dirigées par des gouverneurs, relayés par un réseau de courriers ; vassaux aux frontières.",
+        "provinces": {
+          "value": 70,
+          "low": 50,
+          "high": 90,
+          "year": -670,
+          "unit": "provinces",
+          "note": "Décompte approximatif : les provinces sont découpées et redécoupées.",
+          "source": {
+            "label": "Wikipédia : Empire néo-assyrien",
+            "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien"
+          }
+        },
+        "law": "Droit mésopotamien ; traités de vassalité (adê) fondés sur des serments devant les dieux."
+      },
+      "society": {
+        "religions": [
+          "Assur, dieu national",
+          "Ishtar, Sîn, Nabû, Marduk",
+          "Cultes des peuples déportés"
+        ],
+        "languages": [
+          "Akkadien",
+          "Araméen (langue de l’administration)",
+          "Langues des peuples soumis"
+        ],
+        "structure": "Roi, dignitaires, prêtres, scribes, soldats, paysans ; masses de déportés installés comme colons.",
+        "women": "Reines et reines mères riches et influentes ; la plupart des femmes restent sous l’autorité d’un homme de leur famille."
+      },
+      "culture": {
+        "inventions": [
+          "Aqueduc de Jerwan",
+          "Bibliothèque d’Assurbanipal",
+          "Courrier royal",
+          "Fer à grande échelle"
+        ],
+        "works": [
+          "Épopée de Gilgamesh (copiée à Ninive)",
+          "Palais sans rival de Ninive",
+          "Reliefs de Lakish",
+          "Chasse au lion d’Assurbanipal"
+        ],
+        "scholars": [
+          "Scribes d’Assurbanipal",
+          "Astrologues d’Assarhaddon"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Routes royales avec relais, canaux et aqueduc de Ninive, capitales monumentales (Dur-Sharrukin, Ninive), ports sur la côte levantine."
+      },
+      "legacy": "Le premier empire du Proche-Orient fondé sur des provinces, une armée permanente et une capitale monumentale ; modèle de ses successeurs babyloniens et perses."
+    },
+    {
+      "id": "chute",
+      "name": "La chute",
+      "start": -627,
+      "end": -609,
+      "population": {
+        "total": {
+          "value": 3500000,
+          "low": 2000000,
+          "high": 5000000,
+          "year": -620,
+          "note": "Ordre de grandeur reconstruit ; l’empire a perdu la Babylonie.",
+          "source": {
+            "label": "Wikipédia : Empire néo-assyrien",
+            "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien"
+          }
+        },
+        "cities": [
+          {
+            "name": "Ninive",
+            "population": {
+              "value": 100000,
+              "low": 60000,
+              "high": 140000,
+              "year": -615,
+              "note": "Estimation d’avant le siège de 612.",
+              "source": {
+                "label": "Wikipédia : Ninive",
+                "url": "https://fr.wikipedia.org/wiki/Ninive"
+              }
+            }
+          },
+          {
+            "name": "Harran",
+            "population": {
+              "value": 15000,
+              "low": 5000,
+              "high": 30000,
+              "year": -610,
+              "note": "Estimation très incertaine.",
+              "source": {
+                "label": "Wikipédia : Harran",
+                "url": "https://fr.wikipedia.org/wiki/Harran"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Orge et blé du nord de la Mésopotamie",
+          "Fer et cuivre du Taurus",
+          "Bétail et chevaux",
+          "Butin et tributs de plus en plus rares"
+        ],
+        "currency": "Pas de monnaie frappée : argent pesé et orge.",
+        "taxation": "Impôts des provinces restantes ; la perte de la Babylonie et du Levant tarit les revenus.",
+        "trade": "Routes coupées par la guerre : Babylone, la côte levantine et le Zagros échappent à l’Assyrie."
+      },
+      "army": {
+        "size": {
+          "value": 60000,
+          "low": 30000,
+          "high": 100000,
+          "year": -615,
+          "note": "Estimation reconstruite ; l’armée est usée par vingt ans de guerres.",
+          "source": {
+            "label": "Wikipédia : Armée assyrienne",
+            "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+          }
+        },
+        "composition": "Armée réduite aux corps du roi et aux levées du nord, soutenue par des contingents égyptiens à la fin.",
+        "recruitment": "Levées en Assyrie propre, rappels de garnisons, alliés égyptiens.",
+        "famousUnits": [
+          "Défenseurs de Ninive",
+          "Troupes d’Assur-uballit II à Harran"
+        ],
+        "innovations": [
+          "Défense par les murailles et les réserves",
+          "Alliance avec l’Égypte de Psammétique Iᵉʳ"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie en crise : guerres de succession, puis siège de la capitale.",
+        "head": "Sîn-shar-ishkun (627-612), puis Assur-uballit II à Harran.",
+        "succession": "Contestée entre les fils d’Assurbanipal et un général.",
+        "institutions": "Cour de Ninive, puis cour itinérante de Harran.",
+        "administration": "Provinces du nord conservées ; le reste est perdu ou abandonné.",
+        "law": "Droit mésopotamien inchangé."
+      },
+      "society": {
+        "religions": [
+          "Assur, Ishtar, Sîn de Harran",
+          "Marduk (côté babylonien)"
+        ],
+        "languages": [
+          "Akkadien",
+          "Araméen"
+        ],
+        "structure": "Peuple frappé par la guerre : exode, déportés, villes pillées.",
+        "women": "La reine mère et la reine gardent un rôle ; les femmes vulnérables lors des sacs."
+      },
+      "culture": {
+        "inventions": [
+          "Bibliothèque de Ninive (sauvée par l’incendie)",
+          "Archives royales"
+        ],
+        "works": [
+          "Fin de l’Épopée de Gilgamesh à Ninive",
+          "Reliefs des palais de Ninive"
+        ],
+        "scholars": [
+          "Scribes de la bibliothèque d’Assurbanipal",
+          "Astrologues du roi"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Les routes, canaux et capitales sont détruits ou abandonnés : Assur (614), Ninive (612), Harran (610)."
+      },
+      "legacy": "L’empire s’effondre en quinze ans, mais ses archives, ses reliefs et ses méthodes de gouvernement survivent chez ses héritiers."
+    }
+  ]
+}

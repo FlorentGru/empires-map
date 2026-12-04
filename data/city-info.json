@@ -789,5 +789,47 @@
       "-525 : prise par les Perses de Cambyse"
     ],
     "wikipedia": "https://fr.wikipedia.org/wiki/Sa%C3%AFs"
+  },
+  {
+    "id": "assur",
+    "summary": "Bâtie sur une falaise au bord du Tigre, Assur est la ville sainte du dieu du même nom, qui a donné son nom à l'Assyrie. Première capitale du royaume, elle reste, même quand les rois s'installent ailleurs, le lieu de leur couronnement et de leur sépulture. Sa prise par les Mèdes en 614 av. J.-C. annonce la chute de l'empire.",
+    "facts": [
+      "-2000 : cité marchande, déjà centre du culte d’Assur",
+      "-911 : cœur du royaume quand Adad-nirari II relance l’Assyrie",
+      "-614 : prise et saccagée par les Mèdes de Cyaxare"
+    ],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Assur_(ville)"
+  },
+  {
+    "id": "kalkhu",
+    "summary": "Kalkhu, aujourd'hui Nimrud, au bord du Tigre, devient la capitale de l'Assyrie sous Assurnasirpal II, qui y bâtit un immense palais orné de bas-reliefs. Elle reste le siège du pouvoir pendant près de deux siècles, jusqu'à Sargon II. L'obélisque noir de Salmanazar III y a été découvert.",
+    "facts": [
+      "-879 : Assurnasirpal II inaugure sa nouvelle capitale par un grand banquet",
+      "-841 : l’obélisque noir y montre le tribut de Jéhu d’Israël",
+      "-612 : détruite lors de la chute de l’empire"
+    ],
+    "population": "peut-être 75 000 habitants vers 850 av. J.-C. (estimation incertaine)",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Nimrud"
+  },
+  {
+    "id": "dur-sharrukin",
+    "summary": "Dur-Sharrukin, « la forteresse de Sargon », aujourd'hui Khorsabad, est une capitale construite d'un seul coup par Sargon II au nord de Ninive. Inaugurée en 706 av. J.-C., elle est abandonnée dès l'année suivante, à la mort du roi au combat. Ses taureaux ailés, fouillés par Paul-Émile Botta, sont au Louvre.",
+    "facts": [
+      "-717 : Sargon II lance le chantier",
+      "-706 : inauguration de la ville et du palais",
+      "-705 : Sennachérib la délaisse pour Ninive"
+    ],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Khorsabad"
+  },
+  {
+    "id": "ninive",
+    "summary": "Ninive, sur la rive gauche du Tigre face à l'actuelle Mossoul, devient sous Sennachérib la capitale et la plus grande ville de l'empire, avec ses palais, ses jardins et l'aqueduc de Jerwan. Assurbanipal y réunit sa célèbre bibliothèque de tablettes. Sa destruction en 612 av. J.-C. par les Babyloniens et les Mèdes marque la fin de l'Assyrie.",
+    "facts": [
+      "-700 : Sennachérib en fait sa capitale et l’agrandit",
+      "-640 : bibliothèque d’Assurbanipal, des milliers de tablettes",
+      "-612 : prise et détruite par Babyloniens et Mèdes"
+    ],
+    "population": "peut-être 100 000 à 150 000 habitants vers 650 av. J.-C. (estimation incertaine)",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Ninive"
   }
 ]

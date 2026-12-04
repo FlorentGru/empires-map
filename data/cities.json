@@ -7553,7 +7553,8 @@
     "founded": -2000,
     "rank": 3,
     "empires": [
-      "perse-achemenide"
+      "perse-achemenide",
+      "assyrie"
     ]
   },
   {
@@ -7795,7 +7796,8 @@
     "founded": -2000,
     "rank": 2,
     "empires": [
-      "omeyyades"
+      "omeyyades",
+      "assyrie"
     ]
   },
   {
@@ -9511,7 +9513,8 @@
     "founded": -2500,
     "rank": 3,
     "empires": [
-      "egypte"
+      "egypte",
+      "assyrie"
     ]
   },
   {
@@ -9530,6 +9533,206 @@
     "rank": 3,
     "empires": [
       "egypte"
+    ]
+  },
+  {
+    "id": "assur",
+    "modern": "Assur (Qala’at Cherqat), Irak",
+    "names": [
+      {
+        "name": "Assur"
+      }
+    ],
+    "coords": [
+      43.26,
+      35.46
+    ],
+    "founded": -2600,
+    "rank": 2,
+    "capitalOf": [
+      {
+        "empire": "assyrie",
+        "from": -911,
+        "to": -879
+      }
+    ]
+  },
+  {
+    "id": "ninive",
+    "modern": "Ninive (Mossoul), Irak",
+    "names": [
+      {
+        "name": "Ninive"
+      }
+    ],
+    "coords": [
+      43.15,
+      36.36
+    ],
+    "founded": -6000,
+    "rank": 2,
+    "capitalOf": [
+      {
+        "empire": "assyrie",
+        "from": -705,
+        "to": -612
+      }
+    ]
+  },
+  {
+    "id": "kalkhu",
+    "modern": "Nimrud, Irak",
+    "names": [
+      {
+        "name": "Kalkhu"
+      }
+    ],
+    "coords": [
+      43.33,
+      36.1
+    ],
+    "founded": -1250,
+    "rank": 2,
+    "capitalOf": [
+      {
+        "empire": "assyrie",
+        "from": -879,
+        "to": -706
+      }
+    ]
+  },
+  {
+    "id": "dur-sharrukin",
+    "modern": "Khorsabad, Irak",
+    "names": [
+      {
+        "name": "Dur-Sharrukin"
+      }
+    ],
+    "coords": [
+      43.23,
+      36.51
+    ],
+    "founded": -717,
+    "rank": 3,
+    "destroyed": -612,
+    "capitalOf": [
+      {
+        "empire": "assyrie",
+        "from": -706,
+        "to": -705
+      }
+    ],
+    "empires": [
+      "assyrie"
+    ]
+  },
+  {
+    "id": "samarie",
+    "modern": "Samarie (Sébastée), Cisjordanie",
+    "names": [
+      {
+        "name": "Samarie"
+      }
+    ],
+    "coords": [
+      35.19,
+      32.28
+    ],
+    "founded": -880,
+    "rank": 3,
+    "empires": [
+      "assyrie"
+    ]
+  },
+  {
+    "id": "lakish",
+    "modern": "Tell ed-Duweir (Lakish), Israël",
+    "names": [
+      {
+        "name": "Lakish"
+      }
+    ],
+    "coords": [
+      34.85,
+      31.56
+    ],
+    "founded": -1500,
+    "rank": 3,
+    "empires": [
+      "assyrie"
+    ]
+  },
+  {
+    "id": "qarqar",
+    "modern": "Tell Qarqour, Syrie",
+    "names": [
+      {
+        "name": "Qarqar"
+      }
+    ],
+    "coords": [
+      36.35,
+      35.62
+    ],
+    "founded": -2000,
+    "rank": 3,
+    "empires": [
+      "assyrie"
+    ]
+  },
+  {
+    "id": "til-barsip",
+    "modern": "Tell Ahmar, Syrie",
+    "names": [
+      {
+        "name": "Til Barsip"
+      }
+    ],
+    "coords": [
+      38.1,
+      36.67
+    ],
+    "founded": -1500,
+    "rank": 3,
+    "empires": [
+      "assyrie"
+    ]
+  },
+  {
+    "id": "tushpa",
+    "modern": "Van (Tushpa), Turquie",
+    "names": [
+      {
+        "name": "Tushpa"
+      }
+    ],
+    "coords": [
+      43.38,
+      38.5
+    ],
+    "founded": -850,
+    "rank": 3,
+    "empires": [
+      "assyrie"
+    ]
+  },
+  {
+    "id": "eltege",
+    "modern": "Eltéqé (près d’Ekron), Israël",
+    "names": [
+      {
+        "name": "Eltéqé"
+      }
+    ],
+    "coords": [
+      34.8,
+      31.78
+    ],
+    "founded": -1000,
+    "rank": 3,
+    "empires": [
+      "assyrie"
     ]
   }
 ]

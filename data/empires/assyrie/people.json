@@ -1,0 +1,300 @@
+[
+  {
+    "id": "assurnasirpal-2",
+    "name": "Assurnasirpal II",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "died": -859,
+    "title": "Roi bâtisseur de Kalkhu (883-859)",
+    "bio": "Assurnasirpal II règne de 883 à 859 av. J.-C. Il hérite d’un royaume remis sur pied par ses prédécesseurs et en fait une puissance qui mène l’armée chaque année. Il atteint la Méditerranée en 877, où il lave ses armes dans la mer et reçoit le tribut des villes phéniciennes. Ses inscriptions décrivent avec complaisance les villes rasées, les prisonniers empalés ou écorchés. Ces récits servent à effrayer les adversaires : on ne sait pas dans quelle mesure ils disent la vérité, mais les déportations et les destructions sont attestées. Vers 879, il fait de Kalkhu (Nimrud) sa capitale. Son palais nord-ouest est orné de bas-reliefs, et ses portes sont gardées par des colosses à tête humaine. Pour l’inaugurer, il offre un banquet de dix jours à 69 574 invités, d’après sa stèle. Le chiffre est sans doute exagéré, mais il montre l’image qu’il voulait donner : un roi qui nourrit son peuple et terrorise ses ennemis. Son fils Salmanazar III hérite de son armée et de sa méthode.",
+    "keyFacts": [
+      "883 av. J.-C. : monte sur le trône d’Assyrie",
+      "Vers 879 : fonde la capitale Kalkhu (Nimrud)",
+      "877 : atteint la Méditerranée et reçoit le tribut des Phéniciens",
+      "Banquet d’inauguration de 69 574 invités, selon sa stèle"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Assurnasirpal II",
+        "url": "https://fr.wikipedia.org/wiki/Assurnasirpal_II"
+      },
+      {
+        "label": "Wikipédia — Nimrud",
+        "url": "https://fr.wikipedia.org/wiki/Nimrud"
+      }
+    ]
+  },
+  {
+    "id": "salmanazar-3",
+    "name": "Salmanazar III",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "died": -824,
+    "title": "Le roi de Qarqar et de l’obélisque noir (859-824)",
+    "bio": "Salmanazar III règne trente-cinq ans, de 859 à 824 av. J.-C. Il part en campagne presque chaque année, surtout vers la Syrie, riche en métaux et en routes commerciales. En 853, il affronte à Qarqar une coalition de douze rois, dont Hadadézer de Damas et Achab d’Israël. Il proclame sa victoire, mais n’avance pas : il doit refaire campagne plusieurs fois, sans résultat. En 841, il reçoit enfin le tribut de Jéhu, roi d’Israël, de Tyr et de Sidon. L’obélisque noir, découvert à Nimrud en 1846 et conservé au British Museum, raconte ces tributs. Il annexe aussi le royaume araméen de Bit-Adini, sur l’Euphrate. À la fin de son règne, une révolte de son fils Assur-danin-apli, soutenue par de nombreuses villes, déchire le royaume ; elle est écrasée par son second fils, Shamshi-Adad V. Les inscriptions de Salmanazar sont de la propagande : on les lit avec précaution.",
+    "keyFacts": [
+      "853 av. J.-C. : bataille de Qarqar contre la coalition syrienne",
+      "841 : reçoit le tribut de Jéhu et de Tyr",
+      "855 : annexe Bit-Adini et fonde Kar-Salmanazar (Til Barsip)",
+      "Obélisque noir, découvert à Nimrud en 1846"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Salmanazar III",
+        "url": "https://fr.wikipedia.org/wiki/Salmanazar_III"
+      },
+      {
+        "label": "Wikipédia — Obélisque noir",
+        "url": "https://fr.wikipedia.org/wiki/Ob%C3%A9lisque_noir"
+      }
+    ]
+  },
+  {
+    "id": "sammuramat",
+    "name": "Sammuramat",
+    "archetype": "imperatrice",
+    "faction": "assyriens",
+    "title": "Régente d’Assyrie, source de la légende de Sémiramis",
+    "bio": "Sammuramat est la mère du roi Adad-nirari III. Elle gouverne en son nom pendant sa minorité, vers 811-806 av. J.-C. C’est un fait presque unique : une reine assyrienne qui apparaît dans les inscriptions et dont le nom est cité à côté de celui du roi, sur une stèle de Kalkhu et sur celles de Pazarcik. On sait peu de chose de son action, sinon que l’Assyrie traverse alors une période de stabilité, avec des campagnes en Médie et en Syrie. Son souvenir va cependant plus loin que son règne. Les Grecs, notamment Ctésias, bâtissent sur son nom la légende de Sémiramis, reine fabuleuse de Babylone qui aurait conquis l’Asie et fondé la ville. Il s’agit d’une légende qui n’a presque rien à voir avec la vraie reine : Sammuramat n’est ni fondatrice de Babylone ni conquérante. Mais elle montre que les Assyriens ont pu accepter une femme au pouvoir pour un temps.",
+    "keyFacts": [
+      "Mère du roi Adad-nirari III (810-783)",
+      "Régente vers 811-806 av. J.-C.",
+      "Citée aux côtés du roi dans les inscriptions",
+      "Origine probable de la légende de Sémiramis"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Sammuramat",
+        "url": "https://fr.wikipedia.org/wiki/Sammuramat"
+      },
+      {
+        "label": "Wikipédia — Sémiramis",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9miramis"
+      }
+    ]
+  },
+  {
+    "id": "teglath-phalasar-3",
+    "name": "Teglath-Phalasar III",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "died": -727,
+    "title": "Le réformateur qui fit de l’Assyrie un empire (745-727)",
+    "bio": "Teglath-Phalasar III prend le trône en 745 av. J.-C. à la suite d’un coup d’État à Kalkhu. On ne sait pas de qui il est exactement le fils : il se dit héritier de la dynastie, mais il peut s’agir d’un usurpateur. Il réorganise l’État : les pays conquis deviennent des provinces gouvernées par des fonctionnaires, et non plus de simples tributaires. Les grandes provinces sont découpées pour qu’aucun gouverneur ne devienne trop puissant. Il crée une armée permanente, avec des soldats du roi, des cavaliers et des spécialistes du siège, et généralise la déportation de populations entières. Il bat l’Ourartou et prend Arpad en 740, puis soumet le Levant : Damas tombe en 732, Israël perd la Galilée. En 729, il prend le titre de roi de Babylone. La Bible l’appelle Poul. Ses réformes survivent un siècle à sa mort. Il a laissé à ses successeurs une administration et une armée prêtes à conquérir le monde connu.",
+    "keyFacts": [
+      "745 av. J.-C. : prend le pouvoir à Kalkhu",
+      "Crée les provinces, l’armée permanente et les déportations",
+      "740 : prise d’Arpad, défaite de l’Ourartou",
+      "732 : prise de Damas ; 729 : roi de Babylone"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Teglath-Phalasar III",
+        "url": "https://fr.wikipedia.org/wiki/Teglath-Phalasar_III"
+      },
+      {
+        "label": "Wikipédia — Armée assyrienne",
+        "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+      }
+    ]
+  },
+  {
+    "id": "sargon-2",
+    "name": "Sargon II",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "died": -705,
+    "title": "Le conquérant de Samarie et bâtisseur de Dur-Sharrukin (722-705)",
+    "bio": "Sargon II monte sur le trône en 722 av. J.-C., à la mort de Salmanazar V. Il n’est probablement pas son héritier légitime : il prend le nom de « Sargon », en souvenir du roi d’Akkad, fondateur du premier empire de Mésopotamie. Il se vante d’avoir pris Samarie et déporté plus de 27 000 habitants, mais les historiens débattent de la part de Salmanazar V dans ce siège. Il écrase les coalitions du Levant à Qarqar et à Gaza en 720, bat l’Ourartou en 714 (sa huitième campagne, racontée dans une lettre au dieu Assur) et devient roi de Babylone en 710 après avoir chassé Mérodach-Baladan. Entre 717 et 706, il fait bâtir Dur-Sharrukin (Khorsabad). En 705, il part combattre à Tabal, en Anatolie, y est tué et son corps n’est pas retrouvé, ce qui est vécu comme un signe de colère des dieux. Son fils Sennachérib quitte Khorsabad pour Ninive.",
+    "keyFacts": [
+      "722 av. J.-C. : monte sur le trône ; fin d’Israël vers 722-720",
+      "714 : huitième campagne contre l’Ourartou",
+      "710 : devient roi de Babylone",
+      "705 : meurt au combat à Tabal, sans sépulture"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Sargon II",
+        "url": "https://fr.wikipedia.org/wiki/Sargon_II"
+      },
+      {
+        "label": "Wikipédia — Khorsabad",
+        "url": "https://fr.wikipedia.org/wiki/Khorsabad"
+      }
+    ]
+  },
+  {
+    "id": "sennacherib",
+    "name": "Sennachérib",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "died": -681,
+    "title": "Le roi qui assiégea Jérusalem et détruisit Babylone (705-681)",
+    "bio": "Sennachérib succède à Sargon II en 705 av. J.-C., dans un empire en révolte. Il rétablit l’ordre à Babylone en 703, puis en 701 s’attaque au Levant : il prend Lakish, ravage Juda et assiège Jérusalem sans la prendre. Les reliefs de Lakish à Ninive, aujourd’hui au British Museum, sont l’un des grands récits en images de l’Antiquité. Sa campagne figure dans le prisme de Sennachérib et dans la Bible, avec des versions différentes de la fin. Il quitte Khorsabad pour Ninive, qu’il rebâtit avec un palais « sans rival », des jardins, des canaux et l’aqueduc de Jerwan. En Babylonie, la révolte, soutenue par l’Élam, lui coûte son fils aîné, capturé en 694. En 689, il détruit Babylone, ce qui choque tout l’Orient. Il est assassiné en 681, par l’un de ses fils, selon la Chronique babylonienne ; la Bible nomme Adrammélek et Sharezer. Son cadet Assarhaddon lui succède.",
+    "keyFacts": [
+      "701 av. J.-C. : Lakish, Juda et siège de Jérusalem",
+      "Vers 704-690 : rebâtit Ninive, aqueduc de Jerwan",
+      "689 : destruction de Babylone",
+      "681 : assassiné à Ninive"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Sennachérib",
+        "url": "https://fr.wikipedia.org/wiki/Sennach%C3%A9rib"
+      },
+      {
+        "label": "Wikipédia — Siège de Jérusalem (701 av. J.-C.)",
+        "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_J%C3%A9rusalem_(701_av._J.-C.)"
+      }
+    ]
+  },
+  {
+    "id": "assarhaddon",
+    "name": "Assarhaddon",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "died": -669,
+    "title": "Le roi qui conquit l’Égypte (681-669)",
+    "bio": "Assarhaddon est le plus jeune fils de Sennachérib, choisi comme héritier en 683. Après l’assassinat de son père en 681, il vainc ses frères meurtriers et monte sur le trône. Il rebâtit Babylone, rend la statue de Marduk et apaise la Babylonie. Il repousse les Cimmériens et les Mèdes, saccage Sidon en 677 et soumet les Arabes. En 671, il prend Memphis et chasse le pharaon kouchite Taharqa : c’est la plus grande extension de l’empire. Roi inquiet et malade, il consulte sans cesse devins et astrologues, dont les rapports nous sont parvenus. Il organise sa succession par un serment de loyauté imposé à tous les vassaux en 672 : l’aîné Assurbanipal sera roi d’Assyrie, son frère Shamash-shum-ukin roi de Babylone. Il meurt en 669, sur la route de l’Égypte. Sa mère Naqi’a joue un rôle politique de premier plan pendant son règne.",
+    "keyFacts": [
+      "681 av. J.-C. : monte sur le trône après l’assassinat de Sennachérib",
+      "Reconstruit Babylone et rend la statue de Marduk",
+      "671 : prise de Memphis, plus grande extension de l’empire",
+      "672 : serment de loyauté pour sa succession"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Assarhaddon",
+        "url": "https://fr.wikipedia.org/wiki/Assarhaddon"
+      },
+      {
+        "label": "Wikipédia — Taharqa",
+        "url": "https://fr.wikipedia.org/wiki/Taharqa"
+      }
+    ]
+  },
+  {
+    "id": "naqia",
+    "name": "Naqi’a (Zakûtu)",
+    "archetype": "imperatrice",
+    "faction": "assyriens",
+    "title": "Reine mère, régente d’influence sous trois règnes",
+    "bio": "Naqi’a, nom araméen de Zakûtu en akkadien, est l’épouse de Sennachérib et la mère d’Assarhaddon. Peut-être originaire du Levant, elle est une des femmes les plus puissantes de l’Assyrie. Elle soutient son fils, jeune cadet, contre ses frères après l’assassinat de Sennachérib en 681 av. J.-C. En 672, elle impose avec lui le serment de fidélité à son petit-fils Assurbanipal : elle apparaît dans le texte du traité, ce qui est exceptionnel pour une reine. Les rois la consultent, et elle reçoit des lettres des grands de l’empire. Elle correspond avec les savants et les devins de la cour, et sa maison dispose de ses propres administrateurs. Les sources ne disent pas tout de son rôle politique exact, mais elle apparaît à la fois comme mère et comme garante de la dynastie.",
+    "keyFacts": [
+      "Épouse de Sennachérib, mère d’Assarhaddon",
+      "Soutient son fils après l’assassinat de 681",
+      "Citée dans le serment de 672 pour Assurbanipal",
+      "Dispose d’une maison et d’administrateurs propres à Ninive"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Naqi’a",
+        "url": "https://fr.wikipedia.org/wiki/Naqi%27a"
+      },
+      {
+        "label": "Wikipédia — Nimrud",
+        "url": "https://fr.wikipedia.org/wiki/Nimrud"
+      }
+    ]
+  },
+  {
+    "id": "assurbanipal",
+    "name": "Assurbanipal",
+    "archetype": "roi-assyrien",
+    "faction": "assyriens",
+    "born": -685,
+    "died": -631,
+    "title": "Le roi lettré et conquérant (669-631)",
+    "bio": "Assurbanipal est le fils d’Assarhaddon, désigné héritier en 672 av. J.-C. et couronné en 669. Il est formé à la lecture et à l’écriture, et se vante de connaître l’art secret des scribes. Il constitue à Ninive la plus grande bibliothèque de son temps, avec plus de 30 000 tablettes. Il est aussi un roi de guerre : il bat le pharaon Tanoutamon et pille Thèbes en 663 ; il écrase l’Élam en 653 puis en 647, quand Suse est détruite ; il vainc son frère Shamash-shum-ukin, roi de Babylone révolté, en 648. Les reliefs de son palais, notamment les chasses au lion, comptent parmi les chefs-d’œuvre de l’art assyrien. Pourtant l’empire est épuisé par tant de guerres. La date de sa mort, 631 ou 627, reste discutée. Quelques années plus tard, ses fils se disputent le trône et Babylone se détache. Assurbanipal reste, pour la postérité, le dernier grand roi d’Assyrie.",
+    "keyFacts": [
+      "669 av. J.-C. : devient roi d’Assyrie",
+      "663 : pille Thèbes en Égypte",
+      "648 : écrase la révolte de son frère à Babylone",
+      "647 : détruit Suse ; bibliothèque de plus de 30 000 tablettes"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Assurbanipal",
+        "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+      },
+      {
+        "label": "Wikipédia — Bibliothèque d’Assurbanipal",
+        "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d%27Assurbanipal"
+      }
+    ]
+  },
+  {
+    "id": "nabopolassar",
+    "name": "Nabopolassar",
+    "archetype": "roi",
+    "faction": "mesopotamiens",
+    "died": -605,
+    "title": "Fondateur de l’Empire néo-babylonien (626-605)",
+    "bio": "Nabopolassar est un chef chaldéen, peut-être originaire de la région d’Uruk, dont on ne connaît pas bien les origines. Il se dit lui-même « fils de personne », c’est-à-dire d’origine modeste. Après la mort de Kandalanu, roi de Babylone, il profite de la guerre civile entre les fils d’Assurbanipal : en novembre 626 av. J.-C., il est proclamé roi de Babylone. Pendant dix ans, il lutte contre l’armée assyrienne, aidée par l’Égypte de Psammétique Iᵉʳ. Il s’allie avec les Mèdes de Cyaxare, après la chute d’Assur en 614. En 612, ils prennent Ninive ensemble, puis, en 610-609, Harran. Il confie à son fils Nabuchodonosor II le commandement de l’armée, qui bat les Égyptiens à Karkemish en 605. Nabopolassar meurt la même année et laisse un empire qui va dominer le Proche-Orient pendant plus d’un demi-siècle, jusqu’à l’arrivée de Cyrus. La Chronique babylonienne est la source principale sur sa vie.",
+    "keyFacts": [
+      "626 av. J.-C. : proclamé roi de Babylone",
+      "614 : alliance avec les Mèdes devant Assur",
+      "612 : prise de Ninive avec Cyaxare",
+      "605 : meurt, après la victoire de son fils à Karkemish"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Nabopolassar",
+        "url": "https://fr.wikipedia.org/wiki/Nabopolassar"
+      },
+      {
+        "label": "Wikipédia — Empire néo-babylonien",
+        "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-babylonien"
+      }
+    ]
+  },
+  {
+    "id": "ezechias",
+    "name": "Ézéchias",
+    "archetype": "roi",
+    "faction": "cananeens",
+    "title": "Roi de Juda au moment du siège de Jérusalem (vers 716-687)",
+    "bio": "Ézéchias règne sur Juda à la fin du VIIIᵉ siècle av. J.-C., dans les années où l’Assyrie détruit Israël, son royaume voisin. La Bible lui reconnaît des réformes religieuses : il centralise le culte à Jérusalem et supprime des lieux de culte locaux. À la mort de Sargon II, il se révolte contre l’Assyrie, s’allie aux Philistins et compte sur l’Égypte. Il fait creuser le tunnel de Siloé, long d’environ 530 mètres, pour amener l’eau de la source de Gihon dans la ville : une inscription l’atteste. En 701, Sennachérib ravage Juda et assiège Jérusalem. Les textes assyriens racontent qu’il a payé un lourd tribut ; la Bible raconte l’intervention d’un ange qui détruit l’armée. Jérusalem n’est pas prise. Ézéchias reste roi, mais vassal, et son royaume est ruiné. Les historiens ne s’accordent ni sur la date exacte de son règne ni sur le déroulement de la fin du siège.",
+    "keyFacts": [
+      "Vers 716 av. J.-C. : devient roi de Juda",
+      "Fait creuser le tunnel de Siloé pour alimenter Jérusalem en eau",
+      "701 : siège de Jérusalem par Sennachérib",
+      "Vassal de l’Assyrie après la crise, selon les textes assyriens"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Ézéchias",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89z%C3%A9chias"
+      },
+      {
+        "label": "Wikipédia — Siège de Jérusalem (701 av. J.-C.)",
+        "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_J%C3%A9rusalem_(701_av._J.-C.)"
+      }
+    ]
+  },
+  {
+    "id": "taharqa",
+    "name": "Taharqa",
+    "archetype": "pharaon",
+    "faction": "nubiens",
+    "died": -664,
+    "title": "Pharaon kouchite, adversaire d’Assarhaddon (690-664)",
+    "bio": "Taharqa est un roi de Napata, au Soudan actuel, devenu pharaon de la XXVᵉ dynastie. Il règne de 690 à 664 av. J.-C. et reste plus de vingt ans maître de l’Égypte et de la Nubie. Il bâtit à Karnak et à Napata, et soutient les petits États du Levant qui se soulèvent contre l’Assyrie. Il aurait participé, comme jeune prince, à la bataille d’Eltéqé contre Sennachérib en 701 ; la Bible le cite dans ce contexte. En 674, il repousse Assarhaddon à la frontière du Delta. En 671, il est vaincu à Memphis et doit fuir vers le sud, laissant sa famille aux mains des Assyriens. Il reprend la ville après le départ de l’armée, puis est de nouveau chassé en 667 par Assurbanipal. Il meurt en 664, et son neveu Tanoutamon lui succède. Il laisse l’image d’un grand bâtisseur et d’un adversaire acharné de l’Assyrie, même s’il perd finalement l’Égypte.",
+    "keyFacts": [
+      "690 av. J.-C. : devient pharaon",
+      "674 : repousse Assarhaddon à la frontière du Delta",
+      "671 : vaincu à Memphis, il fuit vers le sud",
+      "664 : meurt ; son neveu Tanoutamon lui succède"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Taharqa",
+        "url": "https://fr.wikipedia.org/wiki/Taharqa"
+      },
+      {
+        "label": "Wikipédia — XXVᵉ dynastie égyptienne",
+        "url": "https://fr.wikipedia.org/wiki/XXVe_dynastie_%C3%A9gyptienne"
+      }
+    ]
+  }
+]

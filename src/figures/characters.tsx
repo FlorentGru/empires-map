@@ -967,6 +967,33 @@ export const CHARACTER_SPECS = {
       line('M12.8 6.6Q18 5 23.2 6.6', GOLD, 0.8) +
       circ(18, 3.4, 0.8, GOLD, NS),
   },
+  'roi-assyrien': {
+    skin: '#c58f5c',
+    robe: WHITE,
+    body: WIDE,
+    deco:
+      path('M10 18.4Q5.2 24 4.6 34Q7.8 35 9.4 30Q10.6 25 12.4 21Z', WHITE, NS) +
+      path('M26 18.4Q30.8 24 31.4 34Q28.2 35 26.6 30Q25.4 25 23.6 21Z', WHITE, NS) +
+      line('M10 18.4Q5.2 24 4.6 34Q7.8 35 9.4 30Q10.6 25 12.4 21', RED, 0.9) +
+      line('M26 18.4Q30.8 24 31.4 34Q28.2 35 26.6 30Q25.4 25 23.6 21', RED, 0.9) +
+      rect(10.4, 24, 15.2, 2, RED, 0, NS) +
+      line('M10.2 19.4Q18 22 25.8 19.4', RED, 1.2) +
+      line('M18 22V46', GOLD, 0.8) +
+      line('M9.6 44V46.8M12.4 44V46.8M15.2 44V46.8M18 44V46.8M20.8 44V46.8M23.6 44V46.8M26.4 44V46.8', '#d8d0b8', 0.7),
+    head:
+      path('M12 8.8L13.6 2.2H22.4L24 8.8Q18 10 12 8.8Z', WHITE) +
+      line('M12.6 6.2Q18 7.6 23.4 6.2', RED, 1.2) +
+      line('M13.2 3.8Q18 4.9 22.8 3.8', RED, 0.9) +
+      path('M17.4 2.2L18 -0.6L18.6 2.2Z', RED) +
+      path('M13.2 12.8L13.4 20.4Q18 23.2 22.6 20.4L22.8 12.8Q18 15.6 13.2 12.8Z', '#1c1714') +
+      circ(15, 16.2, 0.8, '#2a2420', NS) +
+      circ(18, 18.4, 0.8, '#2a2420', NS) +
+      circ(21, 16.2, 0.8, '#2a2420', NS) +
+      circ(15.2, 19.6, 0.8, '#2a2420', NS) +
+      circ(20.8, 19.6, 0.8, '#2a2420', NS) +
+      moust('#1c1714'),
+    front: line('M25 20L30.6 40', GOLD, 1.1) + circ(25, 20, 1.2, GOLD, NS) + rect(28.6, 36.4, 3, 1.2, GOLD, 0, NS) + rect(4.4, 33, 3, 1.2, GOLD, 0, NS),
+  },
 } satisfies Record<Archetype, CharSpec>;
 
 export function characterSvg(archetype: Archetype, tint?: string): string {

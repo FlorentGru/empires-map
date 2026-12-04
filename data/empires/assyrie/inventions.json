@@ -1,0 +1,204 @@
+[
+  {
+    "id": "provinces-deportations",
+    "name": "Les provinces et les déportations",
+    "year": -745,
+    "place": "Kalkhu",
+    "at": [
+      43.33,
+      36.1
+    ],
+    "inventor": "Teglath-Phalasar III",
+    "category": "administration",
+    "description": "Dès 745 av. J.-C., Teglath-Phalasar III transforme les pays vaincus en provinces dirigées par des gouverneurs nommés, qui lèvent l’impôt et des soldats. Il généralise aussi les déportations : des peuples entiers sont déplacés pour casser les révoltes et repeupler des terres. Ce n’est pas une invention totale, car des rois plus anciens déplaçaient déjà des captifs, mais l’Assyrie en fait un système d’État.",
+    "impact": "Elle remplace le simple tribut par une administration directe : un empire peut enfin durer, et ses méthodes seront reprises par Babyloniens et Perses.",
+    "sources": [
+      {
+        "label": "Wikipédia — Teglath-Phalasar III",
+        "url": "https://fr.wikipedia.org/wiki/Teglath-Phalasar_III"
+      }
+    ]
+  },
+  {
+    "id": "courrier-royal",
+    "name": "Le courrier royal et ses relais",
+    "year": -710,
+    "approx": true,
+    "place": "Ninive",
+    "at": [
+      43.15,
+      36.36
+    ],
+    "category": "administration",
+    "description": "Les rois assyriens relient leurs provinces par des routes, avec des stations de relais où des messagers changent de monture. Des milliers de lettres, retrouvées à Kalkhu et à Ninive, montrent le roi informé de tout : récoltes, révoltes, mouvements ennemis. Ce service est parmi les premiers systèmes postaux d’État connus et sera repris par les Perses.",
+    "impact": "Il permet de gouverner depuis la capitale un territoire de plus de 1 500 kilomètres, en recevant les nouvelles en quelques jours.",
+    "sources": [
+      {
+        "label": "Wikipédia — Empire néo-assyrien",
+        "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien"
+      }
+    ]
+  },
+  {
+    "id": "bibliotheque",
+    "name": "La bibliothèque d’Assurbanipal",
+    "year": -640,
+    "approx": true,
+    "place": "Ninive",
+    "at": [
+      43.15,
+      36.36
+    ],
+    "inventor": "Assurbanipal",
+    "category": "ecriture",
+    "description": "À Ninive, Assurbanipal réunit plus de 30 000 tablettes et fragments d’argile : littérature, médecine, astronomie, présages, lettres. Ses scribes copient des textes anciens dans les temples de Babylonie. C’est l’une des plus grandes collections organisées de l’Antiquité et la première à nous être parvenue en grande partie, car l’incendie de 612 a cuit les tablettes.",
+    "impact": "Elle a sauvé l’Épopée de Gilgamesh et une grande partie du savoir mésopotamien : sans elle, nous ne saurions presque rien de ces textes.",
+    "sources": [
+      {
+        "label": "Wikipédia — Bibliothèque d’Assurbanipal",
+        "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d%27Assurbanipal"
+      }
+    ]
+  },
+  {
+    "id": "aqueduc-jerwan",
+    "name": "L’aqueduc de Jerwan",
+    "year": -690,
+    "approx": true,
+    "place": "Jerwan",
+    "at": [
+      43.3,
+      36.6
+    ],
+    "inventor": "Sennachérib",
+    "category": "architecture",
+    "description": "Pour alimenter Ninive, Sennachérib fait creuser des canaux et franchir une vallée par un aqueduc de pierre à Jerwan, long d’environ 280 mètres. Plus de deux millions de blocs de calcaire ont servi à le bâtir. Une inscription royale en revendique la construction. C’est l’un des plus anciens aqueducs de pierre connus, des siècles avant ceux de Rome.",
+    "impact": "Il prouve la maîtrise de l’hydraulique à grande échelle : une capitale de plus de 100 000 habitants, avec jardins et parcs, vivait de l’eau amenée de loin.",
+    "sources": [
+      {
+        "label": "Wikipédia — Jerwan",
+        "url": "https://fr.wikipedia.org/wiki/Jerwan"
+      }
+    ]
+  },
+  {
+    "id": "techniques-siege",
+    "name": "Béliers et machines de siège",
+    "year": -880,
+    "approx": true,
+    "place": "Kalkhu",
+    "at": [
+      43.33,
+      36.1
+    ],
+    "category": "militaire",
+    "description": "Dès le règne d’Assurnasirpal II, les reliefs montrent des béliers montés sur roues, abrités sous des toits, avancer contre les murailles, tandis que des archers protègent l’assaut. Des rampes de terre permettent d’atteindre les remparts, comme à Lakish en 701. L’Assyrie n’en est pas l’inventrice, mais elle est parmi les premières à les employer de façon systématique.",
+    "impact": "Les villes fortifiées, qui arrêtaient les armées, deviennent prenables : la forteresse cesse d’être un abri sûr.",
+    "sources": [
+      {
+        "label": "Wikipédia — Armée assyrienne",
+        "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+      }
+    ]
+  },
+  {
+    "id": "cavalerie",
+    "name": "La cavalerie organisée",
+    "year": -850,
+    "approx": true,
+    "place": "Kalkhu",
+    "at": [
+      43.33,
+      36.1
+    ],
+    "category": "militaire",
+    "description": "Au IXᵉ siècle av. J.-C., les Assyriens font monter des cavaliers par paires : un archer et un porte-bouclier qui tient les deux chevaux. Plus tard, les cavaliers montent seuls, avec une selle légère, et forment un corps de l’armée royale. Ils éclairent, poursuivent et remplacent peu à peu les chars. Ce n’est pas la première cavalerie, mais l’une des premières à être intégrée à une armée permanente.",
+    "impact": "Elle donne à l’armée une vitesse et une portée jamais vues : les poursuites et les raids de longue distance deviennent possibles.",
+    "sources": [
+      {
+        "label": "Wikipédia — Armée assyrienne",
+        "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+      }
+    ]
+  },
+  {
+    "id": "bas-reliefs",
+    "name": "Les bas-reliefs narratifs",
+    "year": -865,
+    "approx": true,
+    "place": "Kalkhu",
+    "at": [
+      43.33,
+      36.1
+    ],
+    "category": "architecture",
+    "description": "Dans le palais d’Assurnasirpal II, des plaques de gypse sculptées racontent des campagnes, des chasses et des cérémonies, en longues bandes qui se lisent comme une bande dessinée. Les rois suivants en couvrent des centaines de mètres : Lakish, Muçaçir, chasse au lion. Ce sont parmi les premiers récits en images continus de l’histoire, et une source de premier ordre.",
+    "impact": "Ils nous montrent, avec un luxe de détails, la guerre, la cour et la vie quotidienne de l’époque : une archive en pierre.",
+    "sources": [
+      {
+        "label": "Wikipédia — Nimrud",
+        "url": "https://fr.wikipedia.org/wiki/Nimrud"
+      }
+    ]
+  },
+  {
+    "id": "fer-grande-echelle",
+    "name": "Le fer à grande échelle",
+    "year": -706,
+    "approx": true,
+    "place": "Dur-Sharrukin",
+    "at": [
+      43.23,
+      36.51
+    ],
+    "category": "technique",
+    "description": "À Khorsabad, un magasin du palais de Sargon contenait environ 160 tonnes de barres de fer. Le fer, plus dur et plus abondant que le bronze, arme désormais les soldats et équipe les ouvriers. Les Assyriens n’ont pas inventé la métallurgie du fer, déjà connue plus tôt, mais ils sont parmi les premiers à l’employer en quantités aussi massives.",
+    "impact": "Il permet d’équiper des dizaines de milliers de soldats avec des armes solides : le fer devient le métal de la guerre.",
+    "sources": [
+      {
+        "label": "Wikipédia — Khorsabad",
+        "url": "https://fr.wikipedia.org/wiki/Khorsabad"
+      }
+    ]
+  },
+  {
+    "id": "rapports-astrologues",
+    "name": "Les rapports des astrologues du roi",
+    "year": -670,
+    "approx": true,
+    "place": "Ninive",
+    "at": [
+      43.15,
+      36.36
+    ],
+    "category": "science",
+    "description": "Sous Assarhaddon et Assurbanipal, des savants écrivent chaque semaine au roi : éclipses, positions de la planète Mars, comètes. Ils interprètent les signes du ciel pour guider ses décisions, et même, lors d’une éclipse menaçante, proposent un « roi substitut » qui prendra le danger à sa place. Ces rapports sont parmi les plus anciens documents d’observation astronomique systématique.",
+    "impact": "Ils posent les bases d’une astronomie d’observation suivie, que les Babyloniens perfectionneront ensuite pendant des siècles.",
+    "sources": [
+      {
+        "label": "Wikipédia — Astronomie babylonienne",
+        "url": "https://fr.wikipedia.org/wiki/Astronomie_babylonienne"
+      }
+    ]
+  },
+  {
+    "id": "traites-ade",
+    "name": "Les traités de loyauté (adê)",
+    "year": -672,
+    "place": "Kalkhu",
+    "at": [
+      43.33,
+      36.1
+    ],
+    "inventor": "Assarhaddon",
+    "category": "droit",
+    "description": "En 672, Assarhaddon impose à tous ses vassaux un serment écrit : jurer fidélité à son fils Assurbanipal, sous peine de malédictions terribles. Les tablettes ont été retrouvées à Kalkhu et à Tell Tayinat. Ces traités s’inspirent de formules bien plus anciennes, mais leur diffusion dans tout l’empire est nouvelle. Certains chercheurs les rapprochent de textes bibliques, comme le Deutéronome.",
+    "impact": "Ils transforment la loyauté politique en obligation écrite, juridique et religieuse : un modèle pour les alliances et les empires suivants.",
+    "sources": [
+      {
+        "label": "Wikipédia — Assarhaddon",
+        "url": "https://fr.wikipedia.org/wiki/Assarhaddon"
+      }
+    ]
+  }
+]

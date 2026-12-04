@@ -106,4 +106,6 @@ export const FACTION_COLORS = {
   cananeens: '#9b3b2f',
   nubiens: '#6b4a2a',
   'peuples-de-la-mer': '#7a6a4a',
+  assyriens: '#9a3b2a',
+  ourartiens: '#3b6b6a',
 } satisfies Record<Faction, string>;

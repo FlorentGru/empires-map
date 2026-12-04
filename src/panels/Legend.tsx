@@ -40,6 +40,7 @@ const EMPIRE_SPRITES: Record<string, { faction: Faction; archetype: Archetype }>
   carthage: { faction: 'carthaginois', archetype: 'general' },
   'perse-achemenide': { faction: 'parthes-perses', archetype: 'grand-roi' },
   egypte: { faction: 'egyptiens', archetype: 'pharaon' },
+  assyrie: { faction: 'assyriens', archetype: 'roi-assyrien' },
   omeyyades: { faction: 'arabes', archetype: 'calife' },
   abbassides: { faction: 'arabes', archetype: 'calife' },
   fatimides: { faction: 'arabes', archetype: 'calife' },

@@ -1781,6 +1781,48 @@ export const SOLDIER_SPECS = {
     shield: circ(8.2, 23, 5.4, '#a8281e') + circ(8.2, 23, 2.2, GOLD),
     weapon: path('M26.1 3L27.2 15H24.9Z', STEEL) + rect(23.6, 15, 4.8, 1.4, BRONZE) + rect(25.2, 16.4, 1.6, 4, WOOD),
   },
+  assyriens: {
+    skin: '#b98a5e',
+    tunic: '#9a3b2a',
+    legs: 'bare',
+    boots: '#4a2f1a',
+    skirt: '#9a3b2a',
+    deco:
+      stroke('M11 19.6Q16 22 21 19.6M10.6 23Q16 25.5 21.4 23M10.6 26.4Q16 28.9 21.4 26.4', BRONZE, 0.9) +
+      stroke('M9.4 33H22.6', GOLD, 0.9) +
+      stroke('M10.6 33V34.8M13.2 33V34.8M15.8 33V34.8M18.4 33V34.8M21 33V34.8', GOLD, 0.8),
+    head:
+      path('M11.6 8.4Q13 4 16 -0.6Q19 4 20.4 8.4Q16 6.6 11.6 8.4Z', '#8a8d90') +
+      stroke('M11.9 7.2Q16 5.6 20.1 7.2', STEEL, 0.8) +
+      path('M12.4 9.4Q11.4 17.6 16 20.4Q20.6 17.6 19.6 9.4Q16 12.8 12.4 9.4Z', '#1c1714') +
+      circ(12.8, 13.4, 0.9, '#1c1714', 'stroke="none"') +
+      circ(16, 16.8, 0.9, '#1c1714', 'stroke="none"') +
+      circ(19.2, 13.4, 0.9, '#1c1714', 'stroke="none"') +
+      circ(13.6, 18, 0.8, '#1c1714', 'stroke="none"') +
+      circ(18.4, 18, 0.8, '#1c1714', 'stroke="none"'),
+    shield:
+      circ(8.5, 23, 6.5, BRONZE, 'stroke="#7a5a2a" stroke-width="1"') +
+      circ(8.5, 23, 4, 'none', 'stroke="#7a5a2a" stroke-width="0.8"') +
+      circ(8.5, 23, 1.6, '#7a5a2a'),
+    weapon: rect(23.6, 4, 0.9, 28, WOOD) + path('M24.05 1.2L25.2 5.2L22.9 5.2Z', STEEL),
+  },
+  ourartiens: {
+    skin: '#c79a6e',
+    tunic: '#3b6b6a',
+    legs: 'pants',
+    legColor: '#3b6b6a',
+    boots: '#4a3626',
+    deco: stroke('M10.5 16Q16 19.5 21.5 16', '#d8c48a', 1.2, 'stroke-linecap="round"'),
+    head:
+      path('M11.4 8.8Q11.4 5.2 13.4 3.4Q16 4.6 18.6 3.4Q20.6 5.2 20.6 8.8Q16 7.4 11.4 8.8Z', '#b08a3a') +
+      path('M15.6 4.2Q14.2 1 16.6 -1.2Q18.6 0.4 18.2 3.8Z', '#b08a3a'),
+    shield:
+      circ(8.5, 23, 6.5, '#b08a3a', 'stroke="#7a5a2a" stroke-width="1"') +
+      circ(8.5, 23, 4.2, 'none', 'stroke="#7a5a2a" stroke-width="0.8"') +
+      circ(8.5, 23, 2, 'none', 'stroke="#7a5a2a" stroke-width="0.8"') +
+      circ(8.5, 23, 0.9, '#7a5a2a'),
+    weapon: spear(),
+  },
   daces: {
     tunic: '#e8dcc0',
     legs: 'pants',

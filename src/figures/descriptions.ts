@@ -74,6 +74,16 @@ export const FACTION_INFO: Record<Faction, FigureInfo> = {
     era: 'XIIIe – XIIe s. av. J.-C.',
     text: "Coalition de peuples venus de la Méditerranée, comme les Shardanes et les Peleset (probables Philistins), alliés aux Libyens. Ils attaquent l'Égypte, repoussés par Mérenptah puis par Ramsès III vers 1177 av. J.-C. Leurs origines restent débattues, et leur mouvement met fin à plusieurs royaumes de l'âge du bronze.",
   },
+  assyriens: {
+    label: 'Assyriens',
+    era: 'IXe – VIIe s. av. J.-C.',
+    text: "Armée permanente créée par Teglath-Phalasar III, la plus redoutée du Proche-Orient. Elle aligne d'abord des chars, puis une cavalerie, des archers et des lanciers, et ses ingénieurs de siège dressent béliers et rampes contre les villes. Les déportations massives de populations sont sa marque, et ses rois s'en vantent sur les bas-reliefs de Ninive.",
+  },
+  ourartiens: {
+    label: 'Ourartéens',
+    era: 'IXe – VIe s. av. J.-C.',
+    text: "Royaume des montagnes autour du lac de Van, avec pour capitale Tushpa. Ses forteresses et ses canaux jalonnent le plateau, et ses bronziers sont réputés. Grand rival de l'Assyrie au nord, il est ravagé par Sargon II en 714 av. J.-C.",
+  },
   daces: {
     label: 'Daces',
     era: 'Ier s. av. J.-C. – IIe s. apr. J.-C.',
@@ -766,6 +776,11 @@ export const ARCHETYPE_INFO: Record<Archetype, FigureInfo> = {
     label: "Reine d'Égypte",
     era: "Nouvel Empire – fin de l'Égypte lagide",
     text: 'Grandes épouses royales comme Néfertiti ou Néfertari, et reines régnantes comme Cléopâtre VII. Elles incarnent la fonction religieuse et politique de la royauté, portent perruque, collier ousekh et couronne, et leur image accompagne celle du roi dans les temples.',
+  },
+  'roi-assyrien': {
+    label: 'Roi d’Assyrie',
+    era: 'IXe – VIIe s. av. J.-C.',
+    text: "Il se dit « roi de l'univers, roi d'Assyrie ». Chef de guerre et grand prêtre du dieu Assur, il chasse le lion pour prouver son courage et fait bâtir des palais ornés de bas-reliefs, à Kalkhu, Khorsabad et Ninive.",
   },
   prelat: {
     label: 'Évêque ou abbé',

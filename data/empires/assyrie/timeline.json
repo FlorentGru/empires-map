@@ -1,0 +1,2279 @@
+{
+  "id": "assyrie",
+  "name": "Empire néo-assyrien",
+  "color": "#8c5a2b",
+  "start": -911,
+  "end": -609,
+  "description": "L’Empire néo-assyrien naît en 911 av. J.-C. quand Adad-nirari II relève l’Assyrie, petit royaume du haut Tigre. Ses rois lancent chaque année l’armée en campagne, déportent les peuples rebelles et, à partir de 745, gouvernent par des provinces. Il atteint l’Égypte en 671 et domine tout le Proche-Orient. Il s’effondre en quelques années, sous les coups des Babyloniens et des Mèdes, entre 626 et 609. Les chiffres des inscriptions royales assyriennes sont de la propagande : on les cite avec prudence.",
+  "view": {
+    "center": [
+      43,
+      34
+    ],
+    "zoom": 4
+  },
+  "bounds": [
+    [
+      24,
+      20
+    ],
+    [
+      62,
+      42
+    ]
+  ],
+  "apogee": {
+    "stepId": "assarhaddon-671",
+    "note": "En 671, Assarhaddon prend Memphis : l’empire va du Delta du Nil au Zagros, avec la Babylonie, la Syrie, le Levant, la Cilicie et Chypre. Assurbanipal pillera Thèbes en 663, mais ce raid ne s’accompagne d’aucune occupation durable, et l’Égypte est perdue dès 656."
+  },
+  "periods": [
+    {
+      "id": "renouveau",
+      "name": "Le renouveau assyrien",
+      "start": -911,
+      "end": -745,
+      "color": "#d8b98a",
+      "summary": "Adad-nirari II relève un royaume réduit à son cœur du haut Tigre. Ses successeurs, Assurnasirpal II et Salmanazar III, mènent des campagnes annuelles vers la Syrie et la Méditerranée, sans administrer ce qu’ils conquièrent. À partir de 783, des rois faibles laissent la place aux gouverneurs et à la menace de l’Ourartou."
+    },
+    {
+      "id": "sargonides",
+      "name": "L’apogée : de Teglath-Phalasar III aux Sargonides",
+      "start": -745,
+      "end": -627,
+      "color": "#c4703d",
+      "summary": "Teglath-Phalasar III crée provinces, armée permanente et déportations. Sargon II, Sennachérib, Assarhaddon et Assurbanipal portent l’empire de l’Élam à l’Égypte. Les capitales sont somptueuses, mais les guerres de Babylone et de l’Élam usent l’État."
+    },
+    {
+      "id": "chute",
+      "name": "La chute",
+      "start": -627,
+      "end": -609,
+      "color": "#7a8fa6",
+      "summary": "À la mort d’Assurbanipal, les fils se disputent le trône pendant que Nabopolassar rend Babylone indépendante. Alliés aux Mèdes, les Babyloniens prennent Assur (614), Ninive (612), puis Harran (609) : l’empire disparaît en quinze ans."
+    }
+  ],
+  "steps": [
+    {
+      "id": "adad-nirari-911",
+      "year": -911,
+      "title": "Adad-nirari II relance l’Assyrie",
+      "type": "politique",
+      "location": [
+        43.26,
+        35.46
+      ],
+      "zoom": 5,
+      "summary": "En 911 av. J.-C., Adad-nirari II monte sur le trône d’Assur. Il rebâtit autour de la ville un royaume que les invasions araméennes avaient réduit à presque rien : par convention, c’est le début de l’empire néo-assyrien.",
+      "details": "Vers 1100 av. J.-C., l’**Assyrie**, petit royaume du haut Tigre (dans le nord de l’actuel Irak), avait été grande : le roi **Teglath-Phalasar Iᵉʳ** avait même atteint la Méditerranée. Puis des vagues d’**Araméens**, peuples semi-nomades parlant une langue sémitique, avaient envahi la région. Vers 930, il ne restait plus à l’Assyrie qu’un triangle de terres autour d’**Assur** (la ville du dieu national), de **Ninive** et d’**Arbèles**.\n\n**Adad-nirari II** (911-891) change la donne. Chaque année, il part en campagne : l’armée se met en route au printemps, ravage les terres des rebelles et rentre à l’automne avec du butin et des tributs. Il reprend la vallée du Khabour, au nord-ouest, soumet les chefs araméens et bat le roi de Babylone, ce qui lui assure une frontière sûre au sud. Il fait aussi tenir la liste annuelle des « éponymes » (chaque année porte le nom d’un haut fonctionnaire), qui nous donne une chronologie très fiable à partir de cette date.\n\nLes historiens datent traditionnellement de son règne le début de la période « néo-assyrienne ». Il faut y voir une commodité : le redressement a commencé un peu avant lui, et ses résultats concrets restent modestes. Mais il fixe la méthode que ses successeurs amplifieront : campagnes annuelles, déportations de populations rebelles pour les installer ailleurs, et forteresses aux frontières. Les inscriptions royales de l’époque exagèrent systématiquement les succès : on les lit comme de la propagande.",
+      "consequences": [
+        "L’Assyrie récupère le haut Tigre et la vallée du Khabour, au nord-ouest de son cœur historique.",
+        "La frontière avec Babylone se stabilise après un traité de paix et un mariage diplomatique.",
+        "Le principe des campagnes annuelles, avec tributs et déportations, devient la méthode de l’État.",
+        "Les listes d’éponymes offrent à partir de 911 une chronologie précise de l’Orient ancien."
+      ],
+      "territory": "adad-nirari-911",
+      "territoryNote": "Vers -911, l’Assyrie se limite au triangle entre le Tigre et le Grand Zab (Assur, Ninive, Arbèles) avec les piémonts du Zagros au pied du Kurdistan, puis récupère le haut Tigre et le Khabour. Rivaux : Babylone (royaume voisin au sud, en paix), principautés araméennes de Haute-Mésopotamie (tributaires ou ennemies), Ourartou (peu actif, au nord-est du lac de Van).",
+      "sources": [
+        {
+          "label": "Wikipédia — Adad-nerari II",
+          "url": "https://fr.wikipedia.org/wiki/Adad-nerari_II"
+        },
+        {
+          "label": "Wikipédia — Assyrie",
+          "url": "https://fr.wikipedia.org/wiki/Assyrie"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Adad-nirari II",
+          "role": "Roi d’Assyrie (911-891)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Les campagnes annuelles et le tribut : méthode du roi (formule libre)",
+          "position": [
+            43.26,
+            35.46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assurnasirpal-879",
+      "year": -879,
+      "title": "Assurnasirpal II fonde Kalkhu (Nimrud)",
+      "type": "fondation",
+      "location": [
+        43.33,
+        36.1
+      ],
+      "zoom": 5,
+      "summary": "Vers 879 av. J.-C., Assurnasirpal II transforme Kalkhu en capitale et y donne un banquet pour des dizaines de milliers d’invités. Son règne est aussi une série de campagnes d’une grande brutalité, étalée sans pudeur sur ses inscriptions.",
+      "details": "**Assurnasirpal II** (883-859) hérite d’un royaume qui retrouve des forces. Vers **879**, il choisit **Kalkhu** (aujourd’hui Nimrud, au confluent du Tigre et du Grand Zab) pour y installer sa cour, loin d’Assur la vénérable. Il y fait bâtir un grand palais dont les murs sont couverts de **bas-reliefs** de gypse : rois chassant le lion, soldats donnant l’assaut, génies ailés. Des colosses de pierre, les **lamassu**, taureaux ou lions à tête humaine, gardent les portes.\n\nPour l’inauguration, une stèle de banquet affirme que **69 574 invités** ont festoyé dix jours, avec des milliers de moutons, de bœufs et de jarres de vin. Le chiffre est une fanfaronnade royale, mais il montre la volonté de présenter le roi comme maître de l’abondance.\n\nLe même roi est le premier à mener l’armée presque chaque année loin vers l’ouest. En 877, il atteint la Méditerranée, lave ses armes dans la mer et reçoit le tribut des villes phéniciennes de Tyr, Sidon et Byblos. Ses inscriptions décrivent avec complaisance des villes rasées, des prisonniers empalés ou écorchés. Ces récits cherchent à terrifier les ennemis : l’ampleur réelle des atrocités est difficile à établir, mais les déportations sont, elles, bien attestées.\n\nIl ne s’agit pas encore d’un empire administré : les pays conquis paient un tribut et sont repris en main quand ils se révoltent.",
+      "consequences": [
+        "Kalkhu devient la capitale royale pour plus de cent soixante-dix ans.",
+        "L’Assyrie touche la Méditerranée et reçoit le tribut de Tyr, Sidon et Byblos.",
+        "Les bas-reliefs du palais lancent un art de cour qui fait du roi le héros d’un récit en images.",
+        "Le Moyen-Euphrate et la Syrie du Nord entrent dans l’orbite assyrienne, par le tribut plus que par l’administration directe."
+      ],
+      "territory": "assurnasirpal-879",
+      "territoryNote": "Vers -879, l’empire couvre la Mésopotamie du Nord entre Tigre et Euphrate (Ninive, Assur, Kalkhu, Khabour, Moyen-Euphrate) et les piémonts du Zagros. Des tributaires atteignent la côte levantine (Tyr, Sidon, Byblos, Arwad) et la Syrie du Nord (Bit-Agusi, Karkemish, Bit-Adini). Rivaux : Babylone (au sud, indépendante), Ourartou (au nord, au-delà du Taurus oriental), Araméens de Damas (non soumis).",
+      "sources": [
+        {
+          "label": "Wikipédia — Assurnasirpal II",
+          "url": "https://fr.wikipedia.org/wiki/Assurnasirpal_II"
+        },
+        {
+          "label": "Wikipédia — Nimrud",
+          "url": "https://fr.wikipedia.org/wiki/Nimrud"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assurnasirpal II",
+          "role": "Roi d’Assyrie (883-859)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "69 574 invités à mon banquet pendant dix jours (selon sa stèle de Kalkhu)",
+          "position": [
+            43.33,
+            36.1
+          ],
+          "person": "assurnasirpal-2"
+        }
+      ]
+    },
+    {
+      "id": "qarqar-853",
+      "year": -853,
+      "title": "Qarqar : Salmanazar III contre la coalition syrienne",
+      "type": "bataille",
+      "location": [
+        36.35,
+        35.62
+      ],
+      "zoom": 5,
+      "summary": "En 853 av. J.-C., Salmanazar III affronte à Qarqar, sur l’Oronte, douze rois menés par Damas, Hamath et Israël. Il se proclame vainqueur, mais n’avance pas : la coalition tient.",
+      "details": "**Salmanazar III** (859-824), fils d’Assurnasirpal II, veut faire de la Syrie une réserve de tributs. Mais les petits royaumes de la région, longtemps rivaux, s’unissent : **Hadadézer** (Adad-idri) de **Damas**, **Irhouleni** de **Hamath**, et **Achab** d’**Israël**, ainsi que des contingents de Cilicie, de Phénicie, d’Égypte et d’Arabie. C’est la plus ancienne mention d’Israël dans une source extérieure à la Bible.\n\nLe choc a lieu à **Qarqar**, sur le fleuve **Oronte** (aujourd’hui en Syrie). La seule description vient de l’Assyrien. Le **monolithe de Kurkh** compte, pour la coalition, **2 000 chars et 10 000 soldats** d’Achab, et vante des dizaines de milliers de morts dans les rangs ennemis. Les chiffres changent d’une inscription à l’autre (14 000, 20 500, 25 000 morts selon les versions) : c’est de la propagande.\n\nCe qui est sûr, c’est que Salmanazar ne conquiert rien. Il refait campagne contre Damas et ses alliés en 849, 848 et 845, sans plus de succès. La Bible ne parle pas de Qarqar. La coalition se disloque ensuite : Israël et Damas redeviennent ennemis. Le « grand roi » doit patienter jusqu’en 841 pour obtenir un tribut.",
+      "consequences": [
+        "Salmanazar III ne conquiert pas la Syrie du Sud ni Damas : sa frontière reste sur l’Euphrate et l’Oronte.",
+        "Une coalition syro-levantine, rare en son genre, bloque l’Assyrie pendant près de douze ans.",
+        "Israël apparaît pour la première fois dans une inscription assyrienne.",
+        "Après 845, la coalition se défait, ce qui prépare la reprise des tributs en 841."
+      ],
+      "territory": "qarqar-853",
+      "territoryNote": "Vers -853, l’Assyrie tient la Mésopotamie du Nord, le Khabour et le Moyen-Euphrate, avec la Syrie du Nord (Bit-Adini conquis, Karkemish tributaire) ; la frontière occidentale reste l’Oronte. Au-delà : coalition de Damas (Hadadézer), Hamath (Irhouleni), Israël (Achab), Phéniciens et Arabes (Gindibu), indépendants. Ourartou au nord-est (non soumis) ; Babylone au sud (alliée de fait).",
+      "sources": [
+        {
+          "label": "Wikipédia — Bataille de Qarqar",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Qarqar"
+        },
+        {
+          "label": "Wikipédia — Salmanazar III",
+          "url": "https://fr.wikipedia.org/wiki/Salmanazar_III"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Salmanazar III",
+          "Coalition syro-levantine (Damas, Hamath, Israël)"
+        ],
+        "commanders": [
+          "Salmanazar III",
+          "Hadadézer de Damas",
+          "Irhouleni de Hamath",
+          "Achab d’Israël"
+        ],
+        "outcome": "Revendiquée comme victoire par l’Assyrie ; la coalition se maintient et l’Assyrie n’avance pas",
+        "forces": "Selon l’Assyrien : 2 000 chars et 10 000 fantassins d’Achab, douze rois alliés (chiffres de propagande)",
+        "losses": "Entre 14 000 et 29 000 morts dans les inscriptions assyriennes, selon les versions"
+      },
+      "armies": [
+        {
+          "side": "Armée de Salmanazar III",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              41.2,
+              36.8
+            ],
+            [
+              38.1,
+              36.67
+            ],
+            [
+              36.9,
+              36.2
+            ],
+            [
+              36.35,
+              35.62
+            ]
+          ],
+          "strength": 3
+        },
+        {
+          "side": "Coalition de Damas et Hamath",
+          "from": "Damas",
+          "faction": "cananeens",
+          "path": [
+            [
+              36.29,
+              33.51
+            ],
+            [
+              36.75,
+              35.13
+            ],
+            [
+              36.35,
+              35.62
+            ]
+          ],
+          "strength": 2
+        },
+        {
+          "side": "Contingent d’Israël",
+          "from": "Samarie",
+          "faction": "cananeens",
+          "path": [
+            [
+              35.19,
+              32.28
+            ],
+            [
+              36,
+              33.8
+            ],
+            [
+              36.6,
+              34.8
+            ],
+            [
+              36.35,
+              35.62
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Salmanazar III",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "2 000 chars et 10 000 soldats d’Achab l’Israélite (selon Salmanazar III)",
+          "position": [
+            36.9,
+            36.1
+          ],
+          "person": "salmanazar-3"
+        },
+        {
+          "name": "Achab",
+          "role": "Roi d’Israël",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "quote": "Roi d’Israël allié aux Syriens (formule libre)",
+          "position": [
+            36.2,
+            35.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obelisque-841",
+      "year": -841,
+      "title": "L’obélisque noir et le tribut de Jéhu",
+      "type": "politique",
+      "location": [
+        36.29,
+        33.51
+      ],
+      "zoom": 5,
+      "summary": "En 841 av. J.-C., Salmanazar III bat Hazaël de Damas sans prendre la ville, mais reçoit le tribut de Tyr, de Sidon et de Jéhu d’Israël. L’obélisque noir de Kalkhu, qui le raconte, montre peut-être le seul portrait d’un roi israélite.",
+      "details": "Quelques années après Qarqar, la situation a changé à Damas : le roi **Hazaël** a pris le pouvoir (selon la Bible, en assassinant son maître), et l’alliance syrienne est brisée. En **841**, **Salmanazar III** attaque avec une grande armée, bat Hazaël au mont **Senir** (l’Hermon, à la frontière du Liban actuel) et assiège **Damas**, sans parvenir à la prendre. Il saccage les vergers et se tourne vers la côte.\n\nLà, il reçoit le **tribut** de **Tyr**, de **Sidon** et d’un certain « **Jéhu, fils d’Omri** » : c’est le roi d’**Israël** (Jéhu n’est pas un descendant d’Omri, mais pour les Assyriens, le royaume d’Israël restait la « maison d’Omri »). Le **monolithe** de Kalkhu, plus tard sculpté sur l’**obélisque noir**, montre Jéhu prosterné devant le roi, devant des porteurs de tribut (argent, or, plomb, coupes d’or). C’est la seule image connue d’un roi d’Israël ou de Juda dans l’art de l’époque. La Bible n’évoque jamais ce tribut.\n\nL’obélisque, haut de deux mètres, a été découvert en 1846 par l’archéologue britannique **Layard** à Nimrud et se trouve au British Museum. Il illustre par cinq bandes de reliefs les tributs de cinq pays.\n\nSalmanazar ne s’installe pas durablement en Syrie du Sud. Mais son tribut place le roi d’Israël dans l’obligation de choisir entre Damas et l’Assyrie. Vers la fin de son règne, un fils révolté et un pays divisé freinent son action.",
+      "consequences": [
+        "Israël, Tyr et Sidon deviennent tributaires de l’Assyrie, sans administration directe.",
+        "Damas résiste : Hazaël garde sa capitale et domine ensuite Israël pendant des décennies.",
+        "La Syrie du Nord (Bit-Adini) est annexée, avec Til Barsip rebaptisée Kar-Salmanazar.",
+        "L’obélisque noir fixe une image, rare, des peuples tributaires vus par le pouvoir assyrien."
+      ],
+      "territory": "obelisque-841",
+      "territoryNote": "Vers -841, l’Assyrie directe couvre la Mésopotamie du Nord et la Syrie du Nord jusqu’à l’Euphrate (Til Barsip, ex-Bit-Adini), avec la Cilicie (Que) et Kummuh tributaires. Tributaires lointains : Israël (Jéhu), Tyr, Sidon. Rivaux : Damas (Hazaël, assiégée en vain), Babylone (alliée de fait de Marduk-zakir-shumi), Ourartou (non soumis).",
+      "sources": [
+        {
+          "label": "Wikipédia — Obélisque noir",
+          "url": "https://fr.wikipedia.org/wiki/Ob%C3%A9lisque_noir"
+        },
+        {
+          "label": "Wikipédia — Jéhu",
+          "url": "https://fr.wikipedia.org/wiki/J%C3%A9hu"
+        },
+        {
+          "label": "Wikipédia — Hazaël",
+          "url": "https://fr.wikipedia.org/wiki/Haza%C3%ABl"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Salmanazar III",
+          "role": "Roi d’Assyrie (859-824)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Tribut de Jéhu, fils d’Omri : argent, or, coupe d’or (obélisque noir)",
+          "position": [
+            36.29,
+            33.7
+          ],
+          "person": "salmanazar-3"
+        },
+        {
+          "name": "Jéhu",
+          "role": "Roi d’Israël, tributaire",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "quote": "Roi d’Israël qui se prosterne devant Salmanazar (formule libre)",
+          "position": [
+            35.6,
+            32.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gouverneurs-763",
+      "year": -763,
+      "title": "Le temps des gouverneurs et la menace de l’Ourartou",
+      "type": "politique",
+      "location": [
+        43.38,
+        38.5
+      ],
+      "zoom": 4.5,
+      "summary": "Entre 783 et 745 av. J.-C., des rois faibles laissent les grands gouverneurs diriger l’armée. L’Assyrie recule face à l’Ourartou, qui domine alors la Syrie du Nord. Une éclipse solaire, en 763, accompagne une révolte à Assur.",
+      "details": "Après **Adad-nirari III** (810-783), dont la mère **Sammuramat** avait assuré la régence, l’Assyrie perd son élan. Trois rois se succèdent, **Salmanazar IV**, **Assur-dan III** et **Assur-nirari V**, mais le pouvoir réel passe à de grands dignitaires. Le plus puissant est **Shamshi-ilu**, le « turtanu » (commandant en chef), qui dirige les expéditions en son nom propre et se fait même faire des monuments comme un roi.\n\nAu nord, un rival se renforce : l’**Ourartou** (ou Urartu), royaume de montagne autour du lac de Van, avec pour capitale **Tushpa**. Ses rois **Argishti Iᵉʳ** puis **Sarduri II** bâtissent des forteresses, irriguent la haute vallée et prennent pied en Syrie du Nord, où le roi d’**Arpad** devient leur allié. Les routes du cuivre, du fer et des chevaux échappent alors à l’Assyrie.\n\nLes sources manquent, car les inscriptions royales se font rares. La liste des éponymes mentionne en **763** une **éclipse de soleil** (datée avec précision par les astronomes au 15 juin) et une révolte à Assur ; d’autres dates indiquent des épidémies en 765 et 759. L’image d’un empire en crise est sans doute exagérée, car l’État tient, mais le fait est bien là : les territoires perdus ne sont plus tenus.\n\nC’est dans ce contexte, en 745, qu’un général prend le pouvoir à Kalkhu.",
+      "consequences": [
+        "L’Assyrie perd le contrôle de la Syrie du Nord et du Taurus au profit de l’Ourartou.",
+        "Les gouverneurs et le turtanu gouvernent presque seuls, ce qui affaiblit le roi.",
+        "Le tribut du Levant se tarit : Damas et Israël prospèrent sans contrainte.",
+        "La crise prépare le coup d’État de 745 et la grande réforme qui suivra."
+      ],
+      "territory": "gouverneurs-763",
+      "territoryNote": "Vers -763, l’Assyrie se réduit à la Mésopotamie du Nord (Tigre, Khabour, Moyen-Euphrate) et aux piémonts du Zagros, sans contrôle ferme au-delà de l’Euphrate. L’Ourartou de Sarduri II domine le Taurus oriental et la Syrie du Nord (Arpad alliée) ; Damas et Israël (Jéroboam II) sont libres ; Babylone indépendante, gouvernée par des tribus chaldéennes.",
+      "sources": [
+        {
+          "label": "Wikipédia — Ourartou",
+          "url": "https://fr.wikipedia.org/wiki/Ourartou"
+        },
+        {
+          "label": "Wikipédia — Sammuramat",
+          "url": "https://fr.wikipedia.org/wiki/Sammuramat"
+        },
+        {
+          "label": "Wikipédia — Assyrie",
+          "url": "https://fr.wikipedia.org/wiki/Assyrie"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Shamshi-ilu",
+          "role": "Turtanu (général en chef) d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "general",
+          "quote": "Le général qui commande à la place du roi (formule libre)",
+          "position": [
+            43.3,
+            36.4
+          ]
+        },
+        {
+          "name": "Sarduri II",
+          "role": "Roi d’Ourartou (764-735)",
+          "faction": "ourartiens",
+          "archetype": "roi",
+          "quote": "Le roi de Tushpa étend sa puissance vers la Syrie (formule libre)",
+          "position": [
+            43.38,
+            38.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teglath-phalasar-745",
+      "year": -745,
+      "title": "Teglath-Phalasar III : la réforme",
+      "type": "réforme",
+      "location": [
+        43.33,
+        36.1
+      ],
+      "zoom": 5,
+      "summary": "En 745 av. J.-C., un général s’empare du trône à Kalkhu et prend le nom de Teglath-Phalasar III. Il remplace les tributs par des provinces, crée une armée permanente et généralise les déportations : l’Assyrie devient un véritable empire.",
+      "details": "Au printemps 745, une révolte éclate à **Kalkhu**. Le roi **Assur-nirari V** disparaît et un homme, probablement un général de la famille royale, lui succède sous le nom de **Teglath-Phalasar III** (745-727). La Bible l’appelle **Poul** (Pulu, son nom babylonien). Ce coup d’État met fin à l’ère des gouverneurs trop puissants.\n\nSa réforme tient en trois idées. D’abord, les pays conquis ne paient plus seulement un tribut : ils deviennent des **provinces**, gouvernées par des fonctionnaires nommés par le roi, qui doivent fournir impôts et soldats. Les grandes provinces sont divisées pour qu’aucun gouverneur ne puisse se rebeller. Ensuite, il crée une **armée permanente** de soldats du roi, renforcée par des contingents des pays soumis, avec chars, cavalerie, archers et machines de siège. Enfin, il organise les **déportations** : on déplace des populations entières, parfois sur des centaines de kilomètres, pour casser les foyers de révolte et peupler les terres vides. Les spécialistes parlent de plusieurs centaines de milliers de personnes, sans pouvoir donner un chiffre sûr.\n\nDès 743-740, le roi bat l’Ourartou et ses alliés, puis prend **Arpad**, en Syrie du Nord, après trois ans de siège. Il a ainsi rétabli la situation en quelques années.\n\nLa réforme n’a rien d’indolore : elle repose sur la force et la terreur. Mais elle donne à l’Assyrie un outil durable, que ses successeurs utiliseront jusqu’à la fin.",
+      "consequences": [
+        "L’Assyrie passe du système du tribut à celui des provinces administrées directement par des gouverneurs.",
+        "La Syrie du Nord (Arpad et ses voisins) est annexée après la défaite de l’Ourartou.",
+        "Une armée permanente, la plus puissante de l’époque, remplace les levées saisonnières.",
+        "Les déportations deviennent une politique d’État pour contrôler les peuples conquis."
+      ],
+      "territory": "teglath-phalasar-745",
+      "territoryNote": "Vers -745, l’empire tient la Mésopotamie du Nord et les piémonts du Zagros, puis annexe en quelques années la Syrie du Nord (Arpad, Til Barsip, Hamath), repoussant l’Ourartou derrière le Taurus. Tribut ou provinces nouvelles à l’ouest ; vassaux : Damas, Israël, Tyr (encore indépendants). Babylonie indépendante (Nabonassar) mais sous pression.",
+      "sources": [
+        {
+          "label": "Wikipédia — Teglath-Phalasar III",
+          "url": "https://fr.wikipedia.org/wiki/Teglath-Phalasar_III"
+        },
+        {
+          "label": "Wikipédia — Armée assyrienne",
+          "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_assyrienne"
+        },
+        {
+          "label": "Wikipédia — Empire néo-assyrien",
+          "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Teglath-Phalasar III",
+          "role": "Roi d’Assyrie (745-727)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Provinces et armée permanente à la place du simple tribut (formule libre)",
+          "position": [
+            43.33,
+            36.1
+          ],
+          "person": "teglath-phalasar-3"
+        }
+      ]
+    },
+    {
+      "id": "damas-732",
+      "year": -732,
+      "title": "La prise de Damas",
+      "type": "bataille",
+      "location": [
+        36.29,
+        33.51
+      ],
+      "zoom": 5,
+      "summary": "En 732 av. J.-C., Teglath-Phalasar III prend Damas, exécute son roi Rezin et annexe le royaume araméen. Israël perd la Galilée et ne garde que la région de Samarie.",
+      "details": "Vers 735, **Damas** (roi **Rezin**) et **Israël** (roi **Péqah**) veulent former une coalition contre l’Assyrie. Le roi de **Juda**, **Achaz**, refuse d’y entrer ; ses voisins l’attaquent. Il demande alors l’aide de **Teglath-Phalasar III** et lui envoie des cadeaux, selon la Bible (2 Rois 16). Le roi assyrien saisit l’occasion.\n\nEn 734, son armée longe la côte de la Phénicie jusqu’à la frontière de l’Égypte, soumet les Philistins de **Gaza** et ferme les routes du commerce. En 733-732, elle s’abat sur Israël : la Galilée et une partie de la Transjordanie deviennent des provinces assyriennes, et leurs habitants sont déportés (2 Rois 15:29). Damas résiste par un long siège. Elle tombe en **732** ; Rezin est exécuté, ses sujets déportés, et le royaume d’Aram-Damas, grand rival de l’Assyrie depuis un siècle, disparaît de la carte, remplacé par plusieurs provinces.\n\nEn Israël, Péqah est assassiné par **Osée**, qui reçoit le trône de la main des Assyriens, ainsi que l’obligation de payer un lourd tribut. Les reliefs de Kalkhu, aujourd’hui en partie conservés au British Museum, montrent le roi dans ces campagnes.\n\nLes dates de la Bible et celles des textes assyriens divergent de quelques années : les historiens ajustent les unes aux autres, sans consensus total.",
+      "consequences": [
+        "Damas devient une province assyrienne ; le royaume araméen disparaît définitivement.",
+        "Israël est amputé de la Galilée, de la plaine côtière et de la Transjordanie : il ne reste que la région de Samarie.",
+        "Juda, Moab, Ammon, Édom, les Philistins et Tyr deviennent tributaires.",
+        "Les populations vaincues sont déportées vers l’Assyrie et remplacées par d’autres."
+      ],
+      "territory": "damas-732",
+      "territoryNote": "Vers -732, l’empire tient la Mésopotamie du Nord, la Syrie du Nord et centrale (provinces d’Arpad, Hamath, Damas) et la Galilée (province de Magidu), jusqu’à la côte nord de la Phénicie. Tributaires : Juda (Achaz), Israël réduit à Samarie (Osée), Tyr, Ammon, Moab, Édom, Gaza. Babylonie sous tutelle assyrienne (Teglath-Phalasar proclamé roi de Babylone en 729). Ourartou repoussé derrière le Taurus.",
+      "sources": [
+        {
+          "label": "Wikipédia — Achaz",
+          "url": "https://fr.wikipedia.org/wiki/Achaz"
+        },
+        {
+          "label": "Wikipédia — Teglath-Phalasar III",
+          "url": "https://fr.wikipedia.org/wiki/Teglath-Phalasar_III"
+        },
+        {
+          "label": "Wikipédia — Damas",
+          "url": "https://fr.wikipedia.org/wiki/Damas"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Teglath-Phalasar III",
+          "Aram-Damas de Rezin"
+        ],
+        "commanders": [
+          "Teglath-Phalasar III",
+          "Rezin"
+        ],
+        "outcome": "Prise de Damas, exécution de Rezin et annexion du royaume",
+        "forces": "Inconnues",
+        "losses": "Déportation de la population de Damas"
+      },
+      "armies": [
+        {
+          "side": "Armée assyrienne",
+          "from": "Kalkhu",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.33,
+              36.1
+            ],
+            [
+              38.1,
+              36.67
+            ],
+            [
+              36.75,
+              35.13
+            ],
+            [
+              36.29,
+              33.51
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Damas de Rezin",
+          "from": "Galilée",
+          "faction": "cananeens",
+          "path": [
+            [
+              35.6,
+              33
+            ],
+            [
+              36.29,
+              33.51
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Teglath-Phalasar III",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Rezin est exécuté, Damas devient province (formule libre)",
+          "position": [
+            36.6,
+            33.9
+          ],
+          "person": "teglath-phalasar-3"
+        },
+        {
+          "name": "Rezin",
+          "role": "Roi d’Aram-Damas",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "quote": "Le roi de Damas défend sa capitale (formule libre)",
+          "position": [
+            36.29,
+            33.45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samarie-722",
+      "year": -722,
+      "title": "Samarie tombe, Israël est déporté",
+      "type": "bataille",
+      "location": [
+        35.19,
+        32.28
+      ],
+      "zoom": 5,
+      "summary": "Vers 722-720 av. J.-C., Samarie, capitale d’Israël, tombe après un siège de trois ans. Salmanazar V la fait assiéger ; Sargon II prétend l’avoir prise. Des milliers d’Israélites sont déportés.",
+      "details": "Le roi **Osée** d’Israël cesse de payer le tribut et espère l’aide de l’Égypte (2 Rois 17). **Salmanazar V** (727-722) assiège **Samarie** à partir de 724. La ville résiste trois ans.\n\nLes sources divergent sur la suite. La **Chronique babylonienne** dit que Salmanazar V « a détruit Samarie ». La **Bible** attribue le siège à lui, puis la chute à un roi qu’elle ne nomme pas. **Sargon II**, qui monte sur le trône en 722 après la mort de Salmanazar V, déclare au contraire dans ses annales : « J’ai assiégé et pris Samarie, j’en ai déporté **27 290** habitants ». Beaucoup d’historiens pensent que la ville est tombée sous Salmanazar V à la fin de 722 et que Sargon, qui a pris la couronne par un probable coup de force, s’est attribué ensuite l’exploit. D’autres placent la chute en 720. Le chiffre de 27 290 est précis, mais il vient de la propagande royale.\n\nLes déportés d’Israël sont installés en Assyrie, vers **Halah** et le Khabour, et dans les villes des Mèdes. La Bible parle de colons venus d’autres régions, établis à Samarie en échange. Le royaume d’Israël disparaît et devient la province assyrienne de **Samerina**. De là naît, en partie, la légende des « dix tribus perdues » d’Israël.\n\nEn 720, Sargon écrase un nouvel essai de révolte à **Qarqar** et vainc à **Gaza** une armée égyptienne.",
+      "consequences": [
+        "Le royaume d’Israël disparaît ; Samarie devient une province assyrienne (Samerina).",
+        "Une partie de la population est déportée en Assyrie et en Médie, et remplacée par des colons étrangers.",
+        "Juda reste seul État hébreu, vassal de l’Assyrie, et reçoit des réfugiés du nord.",
+        "En 720, Sargon II écrase la révolte de Hamath et bat une armée égyptienne près de Gaza."
+      ],
+      "territory": "samarie-722",
+      "territoryNote": "Vers -722, l’Assyrie annexe tout le Levant intérieur jusqu’à la frontière égyptienne : Syrie du Nord et centrale, Damas, Galilée et désormais Samarie (province de Samerina). Tributaires : Juda (Achaz puis Ézéchias), Tyr et Sidon, Philistins (Gaza, Ashdod, Ashkelon), Moab, Ammon, Édom. Babylone aux mains de Marduk-apla-iddina II (Mérodach-Baladan), indépendant. Ourartou hors d’atteinte.",
+      "sources": [
+        {
+          "label": "Wikipédia — Samarie",
+          "url": "https://fr.wikipedia.org/wiki/Samarie"
+        },
+        {
+          "label": "Wikipédia — Sargon II",
+          "url": "https://fr.wikipedia.org/wiki/Sargon_II"
+        },
+        {
+          "label": "Wikipédia — Salmanazar V",
+          "url": "https://fr.wikipedia.org/wiki/Salmanazar_V"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Salmanazar V puis Sargon II",
+          "Royaume d’Israël d’Osée"
+        ],
+        "commanders": [
+          "Salmanazar V",
+          "Sargon II",
+          "Osée"
+        ],
+        "outcome": "Siège de Samarie ; prise de la ville et déportation d’Israël",
+        "forces": "Inconnues",
+        "losses": "27 290 déportés selon les annales de Sargon II (chiffre de propagande)"
+      },
+      "armies": [
+        {
+          "side": "Armée assyrienne",
+          "from": "Kalkhu",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.33,
+              36.1
+            ],
+            [
+              38.1,
+              36.67
+            ],
+            [
+              36.29,
+              33.51
+            ],
+            [
+              35.6,
+              32.7
+            ],
+            [
+              35.19,
+              32.28
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Garnison de Samarie",
+          "from": "Samarie",
+          "faction": "cananeens",
+          "path": [
+            [
+              35,
+              32.4
+            ],
+            [
+              35.19,
+              32.28
+            ]
+          ],
+          "strength": 1
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sargon II",
+          "role": "Roi d’Assyrie (722-705)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "J’ai assiégé et pris Samarie, 27 290 déportés (selon Sargon II)",
+          "position": [
+            35.4,
+            32.3
+          ],
+          "person": "sargon-2"
+        },
+        {
+          "name": "Osée",
+          "role": "Dernier roi d’Israël",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "quote": "Le roi d’Israël, qui refuse de payer le tribut (formule libre)",
+          "position": [
+            35.19,
+            32.25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ourartou-714",
+      "year": -714,
+      "title": "Sargon II contre l’Ourartou : la huitième campagne",
+      "type": "bataille",
+      "location": [
+        45.2,
+        37.4
+      ],
+      "zoom": 5,
+      "summary": "En 714 av. J.-C., Sargon II traverse le Zagros jusqu’au lac d’Ourmia, bat les Ourartéens, pille le temple de Muçaçir et ruine la puissance de son vieil ennemi. Sa lettre au dieu Assur décrit l’expédition.",
+      "details": "Depuis le règne de Teglath-Phalasar III, l’**Ourartou**, royaume de montagne aux frontières nord-est de l’Assyrie, reste le rival principal. Son roi **Rusa Iᵉʳ** cherche à rassembler les petits États du Zagros contre Sargon. En **714**, pour sa **huitième campagne**, Sargon quitte Kalkhu avec une armée entière, chars et cavalerie, et franchit le **Zagros** par des cols difficiles.\n\nNous le savons grâce à un document exceptionnel : la **« lettre à Assur »**, un long récit (plus de 400 lignes sur tablette) adressé au dieu national, qui décrit jour après jour la marche, avec des ravins et forêts, des déserts, les montagnes qui obligent à marcher en file. L’armée pénètre dans le pays de **Mannée**, longe le **lac d’Ourmia** et bat l’armée ourartéenne près du mont **Uauš**. Rusa s’enfuit.\n\nSargon fond ensuite sur **Muçaçir**, ville sainte du dieu ourartéen **Haldi**, la pille et emporte statues et trésors, ce que l’Ourartou ressent comme un sacrilège. D’après le récit assyrien, Rusa se serait tué de désespoir. Le roi a aussi pu être affaibli par une attaque des **Cimmériens**, cavaliers venus du nord, qui l’ont frappé au même moment ; cette hypothèse reste débattue.\n\nL’Ourartou ne disparaît pas, mais sa puissance est brisée. Les reliefs du palais de Khorsabad montrent le sac de Muçaçir.",
+      "consequences": [
+        "La puissance militaire de l’Ourartou est brisée et il cesse de menacer la Syrie du Nord.",
+        "Les Mannéens et plusieurs chefferies du Zagros passent sous influence assyrienne.",
+        "Le temple de Haldi à Muçaçir est pillé, humiliation majeure pour le royaume rival.",
+        "La lettre à Assur nous donne l’un des plus beaux récits de campagne de l’Antiquité."
+      ],
+      "territory": "ourartou-714",
+      "territoryNote": "Vers -714, l’empire contrôle la Mésopotamie, la Syrie, la Phénicie du Nord et la Galilée-Samarie, plus Chypre tributaire. À l’est, il tient les provinces du Zagros occidental (Parsuas, Bit-Hamban) et frappe le lac d’Ourmia sans l’annexer. Rivaux : Ourartou (Rusa Iᵉʳ, vaincu), Babylonie (Mérodach-Baladan, libre jusqu’en 710), Élam, Mannée (vassale), Mèdes (chefferies tributaires).",
+      "sources": [
+        {
+          "label": "Wikipédia — Sargon II",
+          "url": "https://fr.wikipedia.org/wiki/Sargon_II"
+        },
+        {
+          "label": "Wikipédia — Ourartou",
+          "url": "https://fr.wikipedia.org/wiki/Ourartou"
+        },
+        {
+          "label": "Wikipédia — Rusa Iᵉʳ",
+          "url": "https://fr.wikipedia.org/wiki/Rusa_Ier"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Sargon II",
+          "Ourartou de Rusa Iᵉʳ"
+        ],
+        "commanders": [
+          "Sargon II",
+          "Rusa Iᵉʳ"
+        ],
+        "outcome": "Victoire assyrienne ; sac de Muçaçir",
+        "forces": "Inconnues ; l’Assyrien parle de très nombreux chars et cavaliers",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée de Sargon II",
+          "from": "Kalkhu",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.33,
+              36.1
+            ],
+            [
+              44.5,
+              36.5
+            ],
+            [
+              45.6,
+              36.9
+            ],
+            [
+              45.4,
+              37.6
+            ],
+            [
+              45.2,
+              37.4
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée d’Ourartou",
+          "from": "Tushpa",
+          "faction": "ourartiens",
+          "path": [
+            [
+              43.38,
+              38.5
+            ],
+            [
+              44.5,
+              38.2
+            ],
+            [
+              45.2,
+              37.4
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sargon II",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Récit de la huitième campagne, adressé au dieu Assur (formule libre)",
+          "position": [
+            45.4,
+            37.5
+          ],
+          "person": "sargon-2"
+        },
+        {
+          "name": "Rusa Iᵉʳ",
+          "role": "Roi d’Ourartou",
+          "faction": "ourartiens",
+          "archetype": "roi",
+          "quote": "Le roi d’Ourartou fuit devant l’armée assyrienne (formule libre)",
+          "position": [
+            45,
+            37.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dur-sharrukin-706",
+      "year": -706,
+      "title": "Dur-Sharrukin, la ville de Sargon",
+      "type": "fondation",
+      "location": [
+        43.23,
+        36.51
+      ],
+      "zoom": 5,
+      "summary": "En 706 av. J.-C., Sargon II inaugure sa nouvelle capitale, Dur-Sharrukin (Khorsabad), une ville de plusieurs kilomètres de muraille. Un an plus tard, il meurt au combat et la ville est abandonnée.",
+      "details": "Vers 717, **Sargon II** décide de fonder une capitale à lui, à une vingtaine de kilomètres au nord-est de Ninive : **Dur-Sharrukin**, la « forteresse de Sargon » (aujourd’hui **Khorsabad**). Pourquoi ? Il avait pris le trône dans des circonstances troubles et voulait une ville qui lui soit propre. La ville est construite en une dizaine d’années. Elle est entourée d’une muraille de quelque seize mille coudées (près de huit kilomètres), percée de sept portes.\n\nAu centre se dresse une haute terrasse avec le **palais royal**, ses temples et un **ziggourat** (tour à étages). Les murs sont décorés de longs reliefs de gypse, dont le sac de Muçaçir, et les portes gardées par des colosses ailés. Dans un magasin, les archéologues ont trouvé des **barres de fer** pesant environ 160 tonnes : une réserve exceptionnelle pour l’époque.\n\nSargon inaugure la ville en 706, avec une grande fête. L’année suivante, **705**, il part combattre dans le pays de **Tabal**, en Anatolie, y est tué et son corps n’est pas retrouvé. Pour les Assyriens, c’est une catastrophe religieuse : un roi mort sans sépulture avait sans doute offensé les dieux. Son fils **Sennachérib** abandonne Khorsabad et s’installe à Ninive.\n\nKhorsabad fut l’un des premiers sites fouillés de Mésopotamie, dès 1843, par le consul français **Paul-Émile Botta**, et ses reliefs sont aujourd’hui au Louvre.",
+      "consequences": [
+        "Une capitale entièrement nouvelle est bâtie en dix ans, puis presque aussitôt abandonnée.",
+        "La mort de Sargon à Tabal en 705 déclenche des révoltes dans tout l’empire.",
+        "Sennachérib fait de Ninive la capitale définitive.",
+        "Les fouilles de Khorsabad (1843) ont révélé l’art assyrien à l’Europe et enrichi le Louvre."
+      ],
+      "territory": "dur-sharrukin-706",
+      "territoryNote": "Vers -706, l’empire atteint l’une de ses premières grandes extensions : Mésopotamie, Syrie, Phénicie, Galilée-Samarie, Philistie (Ashdod province), Cilicie (Que), Tabal en partie, avec Chypre tributaire. Babylonie annexée de fait (Sargon « roi de Babylone » depuis 710). Provinces du Zagros occidental. Vassaux : Juda (Ézéchias), Tyr. Rivaux : Ourartou affaibli, Élam indépendant, Mèdes (chefs tributaires), Phrygie (Midas).",
+      "sources": [
+        {
+          "label": "Wikipédia — Khorsabad",
+          "url": "https://fr.wikipedia.org/wiki/Khorsabad"
+        },
+        {
+          "label": "Wikipédia — Sargon II",
+          "url": "https://fr.wikipedia.org/wiki/Sargon_II"
+        },
+        {
+          "label": "Wikipédia — Paul-Émile Botta",
+          "url": "https://fr.wikipedia.org/wiki/Paul-%C3%89mile_Botta"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sargon II",
+          "role": "Roi d’Assyrie, fondateur de Dur-Sharrukin",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "J’ai bâti une ville et je l’ai appelée Dur-Sharrukin (formule libre)",
+          "position": [
+            43.23,
+            36.51
+          ],
+          "person": "sargon-2"
+        },
+        {
+          "name": "Scribe de Sargon",
+          "role": "Scribe et devin royal",
+          "faction": "assyriens",
+          "archetype": "sage",
+          "quote": "Les scribes consignent chaque campagne pour le dieu (formule libre)",
+          "position": [
+            43.2,
+            36.48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lakish-701",
+      "year": -701,
+      "title": "Sennachérib, Lakish et le siège de Jérusalem",
+      "type": "bataille",
+      "location": [
+        34.85,
+        31.56
+      ],
+      "zoom": 5,
+      "summary": "En 701 av. J.-C., Sennachérib écrase la révolte du Levant. Il prend Lakish, ravage Juda et assiège Jérusalem. Ézéchias paie un tribut ; la ville n’est pas prise.",
+      "details": "À la mort de Sargon, tout le monde se révolte. **Mérodach-Baladan** reprend Babylone (Sennachérib le chasse en 703). En Palestine, **Ézéchias**, roi de **Juda**, s’allie aux Philistins d’Ashkelon et d’Ekron et compte sur l’appui de l’Égypte et du roi kouchite **Shabataka**, tandis que le roi de Sidon, Luli, se révolte. Ézéchias fait creuser un tunnel pour amener l’eau de la source de Gihon dans Jérusalem.\n\nEn **701**, **Sennachérib** fond sur le Levant. Il chasse Luli, bat à **Eltéqé** l’armée égypto-kouchite et ravage Juda. Il prend **Lakish**, forteresse majeure dont les reliefs, au palais de Ninive (British Museum), montrent l’assaut avec rampe de siège et béliers, puis la déportation des habitants. Les fouilles de Lakish ont révélé la rampe, la plus ancienne connue.\n\nIl assiège **Jérusalem** sans la prendre. Le **prisme de Sennachérib** dit qu’il a enfermé Ézéchias « comme un oiseau en cage », détruit quarante-six villes et reçu un lourd tribut. La Bible (2 Rois 18-19) raconte la même crise, mais la fin est différente : « l’ange de Yahvé » frappe 185 000 Assyriens en une nuit. Hérodote parle de rats qui rongent les arcs de l’armée à Péluse. Peste, tractations ou révolte à Ninive : on ne sait pas.\n\nCe qui est sûr, c’est qu’Ézéchias reste roi, mais vassal, et que Sennachérib rentre à Ninive, ce qui n’est pas un échec complet : Juda est ruiné.",
+      "consequences": [
+        "Juda est ravagé et amputé de la plaine côtière, donnée aux Philistins loyaux ; Ézéchias reste vassal.",
+        "Jérusalem n’est pas prise, ce qui fonde la mémoire religieuse de la ville.",
+        "La révolte de la côte phénicienne et philistine est écrasée.",
+        "Les reliefs de Lakish à Ninive nous laissent le plus grand récit en images d’un siège antique."
+      ],
+      "territory": "lakish-701",
+      "territoryNote": "Vers -701, l’empire couvre la Mésopotamie, la Syrie, la Phénicie du Nord, Samarie, Philistie côtière (provinces et vassaux loyaux), Cilicie, avec Babylonie reprise en main (Bel-ibni vassal). Juda d’Ézéchias, ravagé, reste vassal. Tyr et Sidon soumises. Rivaux : Égypte et Kouch (Shabataka), vaincus à Eltéqé ; Élam ; Ourartou affaibli ; Mèdes tributaires.",
+      "sources": [
+        {
+          "label": "Wikipédia — Siège de Jérusalem (701 av. J.-C.)",
+          "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_J%C3%A9rusalem_(701_av._J.-C.)"
+        },
+        {
+          "label": "Wikipédia — Sennachérib",
+          "url": "https://fr.wikipedia.org/wiki/Sennach%C3%A9rib"
+        },
+        {
+          "label": "Wikipédia — Lakish",
+          "url": "https://fr.wikipedia.org/wiki/Lakish"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Sennachérib",
+          "Juda d’Ézéchias",
+          "Philistins et Égypto-Kouchites"
+        ],
+        "commanders": [
+          "Sennachérib",
+          "Ézéchias"
+        ],
+        "outcome": "Victoire assyrienne ; Lakish prise, Jérusalem assiégée sans être prise, tribut d’Ézéchias",
+        "forces": "Inconnues",
+        "losses": "200 150 déportés selon le prisme de Sennachérib (chiffre de propagande) ; 185 000 morts assyriens selon la Bible"
+      },
+      "armies": [
+        {
+          "side": "Armée de Sennachérib",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              38.1,
+              36.67
+            ],
+            [
+              36.3,
+              35
+            ],
+            [
+              35.2,
+              33.3
+            ],
+            [
+              34.85,
+              31.56
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Juda d’Ézéchias",
+          "from": "Jérusalem",
+          "faction": "cananeens",
+          "path": [
+            [
+              35.23,
+              31.78
+            ],
+            [
+              34.85,
+              31.56
+            ]
+          ],
+          "strength": 2
+        },
+        {
+          "side": "Secours kouchite et égyptien",
+          "from": "Péluse",
+          "faction": "nubiens",
+          "path": [
+            [
+              32.55,
+              31.04
+            ],
+            [
+              34,
+              31.2
+            ],
+            [
+              34.85,
+              31.56
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sennachérib",
+          "role": "Roi d’Assyrie (705-681)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Je l’ai enfermé dans Jérusalem comme un oiseau en cage (prisme de Sennachérib)",
+          "position": [
+            34.85,
+            31.6
+          ],
+          "person": "sennacherib"
+        },
+        {
+          "name": "Ézéchias",
+          "role": "Roi de Juda",
+          "faction": "cananeens",
+          "archetype": "roi",
+          "quote": "Le roi de Juda fait creuser un tunnel d’eau à Jérusalem (formule libre)",
+          "position": [
+            35.23,
+            31.78
+          ],
+          "person": "ezechias"
+        },
+        {
+          "name": "Rabshaqé",
+          "role": "Envoyé du roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "diplomate",
+          "quote": "Quelle est cette confiance sur laquelle tu t’appuies ? (2 Rois 18:19)",
+          "position": [
+            35.25,
+            31.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ninive-690",
+      "year": -690,
+      "title": "Ninive, capitale monumentale",
+      "type": "fondation",
+      "location": [
+        43.15,
+        36.36
+      ],
+      "zoom": 5,
+      "summary": "Vers 690 av. J.-C., Sennachérib fait de Ninive la plus grande ville du monde connu : murailles de douze kilomètres, « palais sans rival », jardins et un aqueduc de pierre à Jerwan.",
+      "details": "**Sennachérib** n’aime pas Khorsabad. Il s’installe à **Ninive**, sur la rive gauche du Tigre (en face de l’actuelle Mossoul), ville déjà ancienne, et la rebâtit entre 704 et 690 environ. La ville couvre près de 750 hectares : elle est ceinte de murailles longues d’environ douze kilomètres, percées de quinze portes.\n\nAu sud de la citadelle, il construit le **« palais sans rival »**, immense édifice aux salles ornées de reliefs, dont ceux de Lakish. Autour, il aménage des parcs et un jardin botanique où l’on acclimate des plantes rapportées de tout l’empire, notamment le coton et des arbres du Taurus.\n\nPour alimenter la ville en eau, il fait creuser un réseau de **canaux** long de plusieurs dizaines de kilomètres, depuis les monts du nord. À **Jerwan**, le canal franchit une vallée sur un **aqueduc de pierre** d’environ 280 mètres de long, bâti avec plus de deux millions de blocs, et l’inscription royale dit qu’il l’a fait « pour Ninive ». C’est l’un des plus anciens aqueducs de pierre connus. Certains chercheurs, dont l’assyriologue **Stephanie Dalley**, pensent que les célèbres **jardins suspendus** de Babylone étaient en réalité ceux de Ninive ; l’hypothèse reste très discutée.\n\nNinive reste la capitale jusqu’à la fin de l’empire. Elle abrite alors probablement plus de cent mille habitants, ce qui la place parmi les plus grandes villes du monde de son temps, même si les chiffres sont des estimations.",
+      "consequences": [
+        "Ninive devient la capitale définitive et l’une des plus grandes villes du monde antique.",
+        "Un réseau de canaux et un aqueduc de pierre, à Jerwan, alimentent la ville et ses jardins.",
+        "Le « palais sans rival » concentre l’art, l’administration et les archives de l’empire.",
+        "La concentration de richesses attire la convoitise des voisins, qui la pilleront en 612."
+      ],
+      "territory": "ninive-690",
+      "territoryNote": "Vers -690, l’empire couvre la Mésopotamie, la Syrie, le Levant jusqu’à la frontière égyptienne (provinces et vassaux : Juda, Philistins, Phéniciens), la Cilicie et le Zagros occidental. Babylonie sous tutelle assyrienne fragile (révolte soutenue par l’Élam depuis 694). Rivaux : Élam, Ourartou (affaibli), Mèdes tributaires, Égypte kouchite de Shabataka et Taharqa (hostile).",
+      "sources": [
+        {
+          "label": "Wikipédia — Ninive",
+          "url": "https://fr.wikipedia.org/wiki/Ninive"
+        },
+        {
+          "label": "Wikipédia — Sennachérib",
+          "url": "https://fr.wikipedia.org/wiki/Sennach%C3%A9rib"
+        },
+        {
+          "label": "Wikipédia — Jerwan",
+          "url": "https://fr.wikipedia.org/wiki/Jerwan"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sennachérib",
+          "role": "Roi d’Assyrie, bâtisseur de Ninive",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Le palais sans rival, bâti pour mon règne (formule libre)",
+          "position": [
+            43.15,
+            36.36
+          ],
+          "person": "sennacherib"
+        }
+      ]
+    },
+    {
+      "id": "babylone-689",
+      "year": -689,
+      "title": "Sennachérib détruit Babylone",
+      "type": "bataille",
+      "location": [
+        44.42,
+        32.54
+      ],
+      "zoom": 5,
+      "summary": "En 689 av. J.-C., après quinze mois de siège, Sennachérib prend Babylone, la pille et la rase. Un sacrilège pour tout l’Orient : la ville sainte de Marduk ne sera relevée que par son fils Assarhaddon.",
+      "details": "Babylone est le cœur religieux et culturel de la Mésopotamie, mais elle ne cesse de se révolter. En **694**, Sennachérib avait placé sur son trône son fils **Assur-nadin-shumi**, mais les Élamites le capturent et l’emmènent en captivité : on ne le reverra pas. Une bataille indécise à **Halule** (691) ne règle rien. **Mushezib-Marduk**, chef chaldéen, prend le pouvoir à Babylone avec l’aide de l’Élam.\n\nEn **689**, après un siège d’environ quinze mois, la ville tombe. Les inscriptions de Sennachérib, très crues, disent qu’il l’a détruite, brûlée, que les maisons ont été rasées jusqu’aux fondations et les canaux détournés pour noyer les ruines. La statue du dieu **Marduk** est emportée à Assur. Le choc est immense, car Babylone était sacrée. On ne sait pas exactement à quel point la ville a été détruite : les archéologues ne trouvent pas des ruines aussi dévastées que les inscriptions le disent.\n\nSennachérib est assassiné à Ninive en **681** par l’un de ses fils, selon la Chronique babylonienne ; la Bible nomme **Adrammélek** et **Sharezer**. Pour beaucoup de Babyloniens et d’Assyriens, c’est la vengeance de Marduk. Le fils cadet, **Assarhaddon**, écrase les assassins, monte sur le trône et reconstruit Babylone, en rendant la statue.",
+      "consequences": [
+        "Babylone est détruite et pillée ; sa statue de Marduk est emportée à Assur.",
+        "Sennachérib est assassiné en 681 par l’un de ses fils, ce qui est ressenti comme la vengeance du dieu.",
+        "Assarhaddon rebâtit Babylone et rend la statue de Marduk.",
+        "La Babylonie reste fragile, ce qui explique les révoltes jusqu’à la fin de l’empire."
+      ],
+      "territory": "babylone-689",
+      "territoryNote": "Vers -689, l’empire tient la Mésopotamie du Nord et du Sud (Babylone prise puis rasée, directement administrée), la Syrie, la Phénicie du Nord, Samarie et la Cilicie ; vassaux : Juda (Manassé), Tyr, Sidon, Philistins, Arabes. L’Élam (indépendant, hostile) soutient les Babyloniens ; Ourartou affaibli ; Égypte kouchite de Taharqa qui encourage la révolte du Levant.",
+      "sources": [
+        {
+          "label": "Wikipédia — Sennachérib",
+          "url": "https://fr.wikipedia.org/wiki/Sennach%C3%A9rib"
+        },
+        {
+          "label": "Wikipédia — Babylone",
+          "url": "https://fr.wikipedia.org/wiki/Babylone"
+        },
+        {
+          "label": "Wikipédia — Assarhaddon",
+          "url": "https://fr.wikipedia.org/wiki/Assarhaddon"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Sennachérib",
+          "Babylone de Mushezib-Marduk, alliée à l’Élam"
+        ],
+        "commanders": [
+          "Sennachérib",
+          "Mushezib-Marduk"
+        ],
+        "outcome": "Prise et destruction de Babylone après quinze mois de siège",
+        "forces": "Inconnues",
+        "losses": "Inconnues ; nombreuses déportations"
+      },
+      "armies": [
+        {
+          "side": "Armée de Sennachérib",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              43.26,
+              35.46
+            ],
+            [
+              44.4,
+              34.1
+            ],
+            [
+              44.42,
+              32.54
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Babylone de Mushezib-Marduk",
+          "from": "Suse",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              48.24,
+              32.19
+            ],
+            [
+              46.5,
+              32.4
+            ],
+            [
+              44.42,
+              32.54
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sennachérib",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Je l’ai détruite, dévastée, brûlée par le feu (selon Sennachérib, trad.)",
+          "position": [
+            44.42,
+            32.6
+          ],
+          "person": "sennacherib"
+        }
+      ]
+    },
+    {
+      "id": "assarhaddon-671",
+      "year": -671,
+      "title": "Assarhaddon conquiert l’Égypte",
+      "type": "bataille",
+      "location": [
+        31.25,
+        29.85
+      ],
+      "zoom": 4,
+      "summary": "En 671 av. J.-C., Assarhaddon bat le pharaon kouchite Taharqa et prend Memphis. C’est la plus grande extension de l’empire assyrien : de l’Égypte du Delta aux monts du Zagros.",
+      "details": "**Assarhaddon** (681-669) monte sur le trône après l’assassinat de son père. Il rebâtit Babylone, pacifie la Babylonie, bat les Cimmériens et mate la révolte de Sidon en 677. Sa mère **Naqi’a** (Zakûtu) a un rôle politique de premier plan et fera jurer à tout l’empire de défendre son petit-fils.\n\nReste l’Égypte. Le pharaon kouchite **Taharqa** soutient les révoltes des villes de Syrie-Palestine. Une première campagne, en 674, échoue à la frontière du Delta. En **671**, l’armée assyrienne traverse le Sinaï avec l’aide des Arabes, qui fournissent les chameaux, bat Taharqa et prend **Memphis**. La famille royale est capturée, mais le pharaon s’échappe vers le sud.\n\nAssarhaddon divise l’Égypte du Nord entre une vingtaine de princes locaux, dont **Néchao de Saïs**, qui gouvernent sous la tutelle d’un petit nombre d’agents assyriens. C’est un contrôle mince : dès que l’armée est partie, Taharqa revient. Assarhaddon meurt en 669 en marchant de nouveau vers l’Égypte.\n\nEn 672, il avait fait jurer à ses vassaux un **serment de loyauté** envers son fils Assurbanipal, dont des tablettes ont été retrouvées à Kalkhu et à Tell Tayinat. À l’intérieur de l’empire, il est d’un caractère inquiet : il fait consulter les devins avant chaque décision.\n\nCette date marque l’apogée territoriale de l’empire, mais l’Égypte ne sera tenue que quelques années.",
+      "consequences": [
+        "Memphis et le Delta passent sous tutelle assyrienne, par l’intermédiaire de princes égyptiens vassaux.",
+        "L’empire s’étend de l’Égypte du Nord au Zagros : sa plus grande extension.",
+        "Taharqa se replie en Haute-Égypte et tente de reprendre le Delta.",
+        "Le serment de 672 prépare la succession d’Assurbanipal."
+      ],
+      "territory": "assarhaddon-671",
+      "territoryNote": "Vers -671, l’empire s’étend du Delta et de Memphis (Égypte du Nord confiée à des princes vassaux dont Néchao de Saïs) à la Mésopotamie et au Zagros occidental, avec Babylonie, Syrie, côte levantine (Tyr, Sidon), Cilicie, Samarie et Philistie en provinces ; Juda (Manassé) et dix rois de Chypre tributaires. Rivaux : Égypte kouchite de Taharqa (repliée sur Thèbes), Élam, Mèdes, Cimmériens et Scythes au nord, Arabes.",
+      "sources": [
+        {
+          "label": "Wikipédia — Assarhaddon",
+          "url": "https://fr.wikipedia.org/wiki/Assarhaddon"
+        },
+        {
+          "label": "Wikipédia — Taharqa",
+          "url": "https://fr.wikipedia.org/wiki/Taharqa"
+        },
+        {
+          "label": "Wikipédia — Naqi’a",
+          "url": "https://fr.wikipedia.org/wiki/Naqi%27a"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie d’Assarhaddon",
+          "Égypte kouchite de Taharqa"
+        ],
+        "commanders": [
+          "Assarhaddon",
+          "Taharqa"
+        ],
+        "outcome": "Victoire assyrienne ; prise de Memphis",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Assarhaddon",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              38,
+              36.8
+            ],
+            [
+              36.3,
+              33.5
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              32.3,
+              30.85
+            ],
+            [
+              31.25,
+              29.85
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée de Taharqa",
+          "from": "Thèbes",
+          "faction": "nubiens",
+          "path": [
+            [
+              32.64,
+              25.72
+            ],
+            [
+              31.5,
+              28.3
+            ],
+            [
+              31.25,
+              29.85
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assarhaddon",
+          "role": "Roi d’Assyrie (681-669)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Je suis puissant, je suis tout-puissant, je suis un héros, sans égal (selon Assarhaddon)",
+          "position": [
+            32.3,
+            30.85
+          ],
+          "person": "assarhaddon"
+        },
+        {
+          "name": "Taharqa",
+          "role": "Pharaon kouchite de la XXVᵉ dynastie",
+          "faction": "nubiens",
+          "archetype": "pharaon",
+          "quote": "Le pharaon kouchite fuit vers le sud (formule libre)",
+          "position": [
+            31.25,
+            29.7
+          ],
+          "person": "taharqa"
+        }
+      ]
+    },
+    {
+      "id": "thebes-663",
+      "year": -663,
+      "title": "Assurbanipal saccage Thèbes",
+      "type": "bataille",
+      "location": [
+        32.64,
+        25.72
+      ],
+      "zoom": 4.5,
+      "summary": "En 663 av. J.-C., Assurbanipal remonte le Nil jusqu’à Thèbes, la ville sainte d’Amon, et la pille. L’empire n’a jamais été aussi loin, mais ne peut pas garder l’Égypte.",
+      "details": "Assurbanipal (669-631), fils d’Assarhaddon, hérite d’une Égypte à moitié conquise. **Taharqa** reprend Memphis, le roi d’Assyrie le rechasse en 667, puis le pharaon meurt en 664. Son neveu **Tanoutamon** descend du Soudan, prend Memphis et tue **Néchao de Saïs**, prince vassal des Assyriens.\n\nLa riposte est rapide. En **663**, l’armée assyrienne remonte la vallée du Nil jusqu’à **Thèbes**, ville sainte du dieu **Amon**. Elle la prend et la **pille** : on emporte deux obélisques, de l’or, de l’argent, des statues, et des milliers de prisonniers. Les inscriptions d’Assurbanipal s’en vantent. Dans la Bible, le prophète **Nahum** s’en souviendra encore, un demi-siècle plus tard, pour menacer Ninive (« Vaux-tu mieux que No-Amon ? »).\n\nMais l’Assyrie ne peut pas conserver une terre aussi éloignée. **Psammétique Iᵉʳ**, fils de Néchao, grandi à Ninive selon certaines sources et soutenu d’abord par l’Assyrie, réunifie l’Égypte et se libère dès 656, avec l’aide de mercenaires grecs et cariens, sans que l’Assyrie réagisse : elle est occupée en Élam et en Babylonie. L’Égypte devient alors, au contraire, l’allié de l’Assyrie contre ses ennemis, jusqu’au bout.\n\nLe sac de Thèbes marque l’apogée de la puissance militaire, avant le déclin.",
+      "consequences": [
+        "Thèbes, ville sainte d’Amon, est pillée ; son prestige et ses richesses sont durablement atteints.",
+        "La domination des rois kouchites sur l’Égypte prend fin ; ils se replient en Nubie.",
+        "Psammétique Iᵉʳ, vassal puis libre dès 656, fonde la XXVIᵉ dynastie.",
+        "L’Assyrie perd l’Égypte sans guerre, ce qui montre la limite de son effort militaire."
+      ],
+      "territory": "thebes-663",
+      "territoryNote": "Vers -663, l’empire tient la Mésopotamie, la Syrie-Levant jusqu’à la frontière égyptienne (Juda vassal), Babylonie (sous Shamash-shum-ukin) et le Zagros occidental. En Égypte : raid jusqu’à Thèbes (pillée mais non occupée), Delta et Memphis tenus par des princes vassaux (Psammétique de Saïs). Rivaux : Kouch (Tanoutamon, repoussé vers la Nubie), Élam, Lydie (Gygès, allié nominal), Cimmériens.",
+      "sources": [
+        {
+          "label": "Wikipédia — Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+        },
+        {
+          "label": "Wikipédia — Tanoutamon",
+          "url": "https://fr.wikipedia.org/wiki/Tanoutamon"
+        },
+        {
+          "label": "Wikipédia — Psammétique Iᵉʳ",
+          "url": "https://fr.wikipedia.org/wiki/Psamm%C3%A9tique_Ier"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie d’Assurbanipal",
+          "Égypte kouchite de Tanoutamon"
+        ],
+        "commanders": [
+          "Assurbanipal",
+          "Tanoutamon"
+        ],
+        "outcome": "Victoire assyrienne ; Thèbes est saccagée",
+        "forces": "Inconnues",
+        "losses": "Inconnues ; Thèbes pillée, butin considérable"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Assurbanipal",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              38.1,
+              36.67
+            ],
+            [
+              36.3,
+              33.5
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              31.25,
+              29.85
+            ],
+            [
+              32.64,
+              25.72
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée de Tanoutamon",
+          "from": "Napata",
+          "faction": "nubiens",
+          "path": [
+            [
+              31.82,
+              18.54
+            ],
+            [
+              32,
+              22
+            ],
+            [
+              32.64,
+              25.72
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assurbanipal",
+          "role": "Roi d’Assyrie (669-631)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "J’ai emporté de Thèbes un butin sans nombre (selon Assurbanipal)",
+          "position": [
+            32.5,
+            26
+          ],
+          "person": "assurbanipal"
+        },
+        {
+          "name": "Tanoutamon",
+          "role": "Pharaon kouchite",
+          "faction": "nubiens",
+          "archetype": "pharaon",
+          "quote": "Le pharaon repart vers la Nubie (formule libre)",
+          "position": [
+            32.64,
+            25.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shamash-shum-ukin-652",
+      "year": -652,
+      "title": "La guerre fratricide : Assurbanipal contre Shamash-shum-ukin",
+      "type": "bataille",
+      "location": [
+        44.42,
+        32.54
+      ],
+      "zoom": 5,
+      "summary": "En 652 av. J.-C., Shamash-shum-ukin, roi de Babylone, se révolte contre son frère Assurbanipal. La guerre dure quatre ans ; Babylone, assiégée, tombe en 648.",
+      "details": "Assarhaddon avait réglé sa succession : **Assurbanipal** reçoit l’Assyrie, son frère aîné **Shamash-shum-ukin** la Babylonie, avec le titre de roi de Babylone, mais en restant son vassal. Pendant seize ans, tout se passe bien. Puis les tensions montent : Shamash-shum-ukin voudrait l’égalité, et la Babylonie réclame de l’autonomie.\n\nEn **652**, il se révolte et réunit autour de lui les Chaldéens, les Arabes, les Élamites, ainsi que des États du Levant. Ce n’est pas une affaire de famille : c’est la plus grave crise de l’empire depuis 689. Assurbanipal met la Babylonie en état de siège : les villes de Sippar, Borsippa, Kutha résistent. **Babylone** elle-même est assiégée à partir de 650. Les textes parlent de famine, de gens qui mangent leurs enfants.\n\nLa ville tombe en **648**. Shamash-shum-ukin meurt dans l’incendie de son palais, selon les inscriptions assyriennes, qui ont peut-être arrangé le récit. Assurbanipal nomme à Babylone un roi nommé **Kandalanu**, souvent identifié à lui-même ou à un fonctionnaire (la question est discutée), et fait exécuter les meneurs.\n\nL’Assyrie gagne la guerre, mais elle sort épuisée : Elam, qui avait soutenu la révolte, est alors la cible suivante. Les Arabes aussi sont mis à mal, mais l’empire a gaspillé ses forces au moment où ses ennemis, Mèdes et Chaldéens, se renforcent.",
+      "consequences": [
+        "Babylone, assiégée près de deux ans, est prise en 648 ; son roi Shamash-shum-ukin meurt.",
+        "Assurbanipal contrôle de nouveau toute la Mésopotamie, mais l’empire est épuisé.",
+        "L’Élam, qui a soutenu la révolte, devient la cible de représailles.",
+        "Les rancœurs babyloniennes se transmettent à la dynastie chaldéenne qui renversera l’Assyrie."
+      ],
+      "territory": "shamash-shum-ukin-652",
+      "territoryNote": "Vers -652, l’empire contrôle la Mésopotamie du Nord et la Syrie-Levant (Juda de Manassé vassal, Tyr), mais la Babylonie est en révolte (Shamash-shum-ukin, avec Chaldéens et Élamites). L’Égypte est perdue depuis 656 (Psammétique Iᵉʳ). Rivaux : Élam (allié de Babylone), Arabes de Qedar, Lydie (Gygès), Mèdes et Scythes montants au nord-est.",
+      "sources": [
+        {
+          "label": "Wikipédia — Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+        },
+        {
+          "label": "Wikipédia — Shamash-shum-ukin",
+          "url": "https://fr.wikipedia.org/wiki/Shamash-shum-ukin"
+        },
+        {
+          "label": "Wikipédia — Babylone",
+          "url": "https://fr.wikipedia.org/wiki/Babylone"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie d’Assurbanipal",
+          "Babylone de Shamash-shum-ukin, alliée à l’Élam et aux Arabes"
+        ],
+        "commanders": [
+          "Assurbanipal",
+          "Shamash-shum-ukin"
+        ],
+        "outcome": "Victoire assyrienne ; prise de Babylone en 648",
+        "forces": "Inconnues",
+        "losses": "Famine et massacres selon les inscriptions assyriennes"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Assurbanipal",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              43.26,
+              35.46
+            ],
+            [
+              44.4,
+              34.1
+            ],
+            [
+              44.42,
+              32.54
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Babylone et alliés élamites",
+          "from": "Suse",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              48.24,
+              32.19
+            ],
+            [
+              46.5,
+              32.4
+            ],
+            [
+              44.42,
+              32.54
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assurbanipal",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "J’ai appris l’art d’Adapa le sage, tout le savoir secret des scribes (selon Assurbanipal)",
+          "position": [
+            44.4,
+            33.3
+          ],
+          "person": "assurbanipal"
+        },
+        {
+          "name": "Shamash-shum-ukin",
+          "role": "Roi de Babylone, frère d’Assurbanipal",
+          "faction": "mesopotamiens",
+          "archetype": "roi",
+          "quote": "Le roi de Babylone se révolte contre son frère (formule libre)",
+          "position": [
+            44.42,
+            32.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suse-647",
+      "year": -647,
+      "title": "Le sac de Suse : la fin de l’Élam",
+      "type": "bataille",
+      "location": [
+        48.24,
+        32.19
+      ],
+      "zoom": 5,
+      "summary": "En 647 av. J.-C., Assurbanipal prend Suse, capitale de l’Élam, la pille et déporte statues et tombeaux royaux. L’Élam, rival de l’Assyrie depuis des siècles, ne s’en relèvera pas.",
+      "details": "L’**Élam**, royaume du sud-ouest de l’Iran actuel (capitale **Suse**), est un adversaire presque aussi vieux que l’Assyrie. Il avait capturé le fils de Sennachérib en 694 et soutenu la révolte de Shamash-shum-ukin. Dès 653, **Assurbanipal** l’avait attaqué à la bataille de la rivière **Ulaï**, où le roi **Teumman** avait été tué ; sa tête était accrochée dans un arbre du jardin royal de Ninive, comme le montrent des reliefs.\n\nEn **647**, l’Élam, divisé par les guerres entre prétendants au trône, est de nouveau attaqué. **Suse** tombe. Les inscriptions d’Assurbanipal décrivent un pillage méthodique : temples vidés, statues divines emportées, trésors, mais aussi tombeaux royaux ouverts, dont les ossements sont rapportés en Assyrie pour que les morts n’aient plus de repos. Il dit avoir « semé du sel » à la place, expression de malédiction ; les fouilles n’ont pas confirmé une destruction totale de la ville.\n\nL’Élam cesse d’être une puissance politique. Mais la victoire se retourne contre l’Assyrie : le vide créé permet l’essor d’un petit royaume voisin, **Anshan**, dans le Fars, d’où sortiront les **Perses** de Cyrus. Sur les hauteurs du Zagros, les **Mèdes** s’unissent. En s’occupant de l’Élam, l’Assyrie a affaibli son verrou à l’est.\n\nLes chiffres de butin et de morts de ces textes sont de la propagande.",
+      "consequences": [
+        "Suse est pillée et l’Élam disparaît comme grande puissance ; le pays n’est pas annexé.",
+        "Le vide laissé profite aux Perses d’Anshan et aux Mèdes, futurs destructeurs de l’Assyrie.",
+        "Les statues et trésors élamites sont emportés en Assyrie.",
+        "L’Assyrie atteint son extension orientale maximale, mais sans l’administrer durablement."
+      ],
+      "territory": "suse-647",
+      "territoryNote": "Vers -647, l’empire contrôle la Mésopotamie, Babylonie (sous Kandalanu), Syrie-Levant, Cilicie et Zagros occidental, avec un raid victorieux jusqu’à Suse (Élam ravagé, non annexé). Égypte perdue depuis 656. Vassaux : Juda, Tyr, Phéniciens. Rivaux : Mèdes (unification en cours), Perses d’Anshan, Lydie, Arabes de Qedar, Scythes et Cimmériens au nord.",
+      "sources": [
+        {
+          "label": "Wikipédia — Élam",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lam"
+        },
+        {
+          "label": "Wikipédia — Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+        },
+        {
+          "label": "Wikipédia — Suse",
+          "url": "https://fr.wikipedia.org/wiki/Suse_(Iran)"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie d’Assurbanipal",
+          "Élam"
+        ],
+        "commanders": [
+          "Assurbanipal",
+          "Roi d’Élam (Ummanaldasi III, selon les textes)"
+        ],
+        "outcome": "Prise et pillage de Suse ; fin de l’Élam comme puissance",
+        "forces": "Inconnues",
+        "losses": "Inconnues ; butin et déportations selon les inscriptions assyriennes"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Assurbanipal",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              43.99,
+              36.19
+            ],
+            [
+              45.6,
+              34.6
+            ],
+            [
+              47.2,
+              33.4
+            ],
+            [
+              48.24,
+              32.19
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée d’Élam",
+          "from": "Suse",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              48.5,
+              32.5
+            ],
+            [
+              48.24,
+              32.19
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assurbanipal",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Suse, ville sainte d’Élam, je l’ai pillée (selon Assurbanipal, trad. libre)",
+          "position": [
+            47.5,
+            33
+          ],
+          "person": "assurbanipal"
+        }
+      ]
+    },
+    {
+      "id": "bibliotheque-640",
+      "year": -640,
+      "title": "La bibliothèque d’Assurbanipal",
+      "type": "fondation",
+      "location": [
+        43.15,
+        36.36
+      ],
+      "zoom": 5,
+      "summary": "Vers 640 av. J.-C., Assurbanipal réunit à Ninive des dizaines de milliers de tablettes d’argile : l’Épopée de Gilgamesh, des traités de médecine, d’astronomie, de magie. Ce trésor nous est parvenu.",
+      "details": "**Assurbanipal** n’est pas seulement un chef de guerre. Il se vante d’avoir appris à lire et à écrire, ce qui est rare chez un roi, et de connaître « l’art secret des scribes ». Il constitue à **Ninive** une immense **bibliothèque**, installée dans son palais et dans le temple de **Nabû**, dieu de l’écriture.\n\nPour la remplir, il envoie des scribes dans les temples de Babylonie copier les textes anciens, et fait saisir des collections entières, y compris, après 648, celles des villes rebelles. Les fouilles du XIXᵉ siècle (**Layard**, puis **Hormuzd Rassam**) en ont tiré plus de **30 000 tablettes et fragments**, aujourd’hui au British Museum. On y trouve l’**Épopée de Gilgamesh**, histoire d’un roi à la recherche de la vie éternelle, dont la tablette du déluge a été déchiffrée en 1872 par **George Smith**, ce qui a fait sensation : des récits proches de la Bible, bien plus anciens.\n\nIl y a aussi des traités de médecine, des listes de mots, des rapports d’astrologues, des prières, des présages et des lettres royales. L’ensemble n’est pas une « bibliothèque publique » moderne : c’est une collection de savants royaux, destinée à guider le roi.\n\nLa date est approximative : la collection s’est constituée sur tout le règne. L’incendie de Ninive en 612 a, paradoxalement, cuit et préservé les tablettes d’argile.",
+      "consequences": [
+        "Une grande partie de la littérature mésopotamienne est sauvée, dont l’Épopée de Gilgamesh.",
+        "La collection constitue pour nous la source principale sur la science et la religion mésopotamiennes.",
+        "Elle montre l’idéal d’un roi lettré, savant et chef de guerre.",
+        "Elle est découverte au XIXᵉ siècle, ce qui fonde l’assyriologie."
+      ],
+      "territory": "bibliotheque-640",
+      "territoryNote": "Vers -640, l’empire garde la Mésopotamie (Babylonie sous Kandalanu), la Syrie, la côte levantine jusqu’à Gaza (Juda vassal, Tyr), la Cilicie et le Zagros occidental ; l’Élam est ravagé mais non annexé. Égypte (Psammétique Iᵉʳ) et Lydie indépendantes et amicales. Rivaux montants : Mèdes, Perses d’Anshan, Scythes et Cimmériens, Arabes de Qedar (vaincus).",
+      "sources": [
+        {
+          "label": "Wikipédia — Bibliothèque d’Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d%27Assurbanipal"
+        },
+        {
+          "label": "Wikipédia — Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+        },
+        {
+          "label": "Wikipédia — Épopée de Gilgamesh",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89pop%C3%A9e_de_Gilgamesh"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assurbanipal",
+          "role": "Roi d’Assyrie, bibliophile",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "J’ai appris l’art d’Adapa le sage, tout le savoir secret des scribes (selon Assurbanipal)",
+          "position": [
+            43.15,
+            36.36
+          ],
+          "person": "assurbanipal"
+        },
+        {
+          "name": "Scribe de Ninive",
+          "role": "Copiste et savant royal",
+          "faction": "assyriens",
+          "archetype": "sage",
+          "quote": "Tablette copiée pour la bibliothèque du roi (formule libre)",
+          "position": [
+            43.1,
+            36.33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nabopolassar-626",
+      "year": -626,
+      "title": "Nabopolassar prend Babylone",
+      "type": "politique",
+      "location": [
+        44.42,
+        32.54
+      ],
+      "zoom": 5,
+      "summary": "Vers 631-627 av. J.-C., Assurbanipal meurt et ses fils se disputent le trône. En 626, le Chaldéen Nabopolassar chasse les Assyriens de Babylone et fonde une dynastie indépendante.",
+      "details": "La date de la mort d’**Assurbanipal** est discutée : **631** selon une chronologie, **627** selon une autre. Ce qui est certain, c’est que ses successeurs sont faibles. **Assur-etil-ilani** règne peu, puis son frère **Sîn-shar-ishkun** prend la couronne ; entre les deux, un général, **Sîn-shumu-lishir**, tente de s’emparer du trône. Pendant que les grands se disputent à Ninive, l’empire se défait par morceaux.\n\nEn Babylonie, **Kandalanu**, le roi installé par Assurbanipal, meurt en **627**. Un chef chaldéen, **Nabopolassar**, profite du désordre : en **novembre 626**, il se fait proclamer roi de Babylone, après avoir repoussé l’armée assyrienne dans la plaine d’Uruk et de Nippur. La Chronique babylonienne, le récit le plus fiable de ces années, raconte les combats en détail.\n\nPendant les années suivantes, Nabopolassar remonte lentement le fleuve et prend les villes, sans parvenir tout de suite à Assur. En Égypte, **Psammétique Iᵉʳ** a compris que son ancien maître est en danger : il se range de son côté, craignant d’avoir pour voisin un royaume babylonien trop puissant. Les provinces d’Occident, évacuées sans bruit, passent peu à peu à l’Égypte. Au nord-est, les **Mèdes** de **Cyaxare** s’unissent.\n\nLa date de 626 marque le point de non-retour : pour la première fois depuis 689, Babylone échappe à l’Assyrie, qui ne la reprendra plus.",
+      "consequences": [
+        "La Babylonie échappe définitivement à l’Assyrie : naissance de l’Empire néo-babylonien.",
+        "Les fils d’Assurbanipal se disputent le trône, ce qui paralyse la défense.",
+        "Les provinces d’Occident sont vidées de troupes assyriennes et passent sous contrôle égyptien.",
+        "Les Mèdes de Cyaxare se préparent à attaquer par l’est."
+      ],
+      "territory": "nabopolassar-626",
+      "territoryNote": "Vers -626, l’Assyrie garde la Mésopotamie du Nord (Ninive, Kalkhu, Assur, Arbèles), la Haute-Mésopotamie jusqu’à Harran et la Syrie, mais perd la Babylonie (Nabopolassar à Babylone, dynastie chaldéenne). La côte levantine passe peu à peu sous contrôle égyptien (Psammétique Iᵉʳ, allié de l’Assyrie) ; Juda de Josias se libère. Mèdes de Cyaxare en formation, Perses d’Anshan, Élam disparu.",
+      "sources": [
+        {
+          "label": "Wikipédia — Nabopolassar",
+          "url": "https://fr.wikipedia.org/wiki/Nabopolassar"
+        },
+        {
+          "label": "Wikipédia — Assurbanipal",
+          "url": "https://fr.wikipedia.org/wiki/Assurbanipal"
+        },
+        {
+          "label": "Wikipédia — Empire néo-babylonien",
+          "url": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-babylonien"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie des fils d’Assurbanipal",
+          "Chaldéens de Nabopolassar"
+        ],
+        "commanders": [
+          "Sîn-shumu-lishir",
+          "Sîn-shar-ishkun",
+          "Nabopolassar"
+        ],
+        "outcome": "Nabopolassar chasse les Assyriens et devient roi de Babylone",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée assyrienne",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.15,
+              36.36
+            ],
+            [
+              43.26,
+              35.46
+            ],
+            [
+              44.4,
+              34.1
+            ],
+            [
+              44.42,
+              32.54
+            ]
+          ],
+          "strength": 2
+        },
+        {
+          "side": "Chaldéens de Nabopolassar",
+          "from": "Uruk",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              45.64,
+              31.32
+            ],
+            [
+              45.2,
+              32.1
+            ],
+            [
+              44.42,
+              32.54
+            ]
+          ],
+          "strength": 2,
+          "winner": true
+        }
+      ],
+      "figures": [
+        {
+          "name": "Nabopolassar",
+          "role": "Roi de Babylone (626-605)",
+          "faction": "mesopotamiens",
+          "archetype": "roi",
+          "quote": "Le Chaldéen chasse les Assyriens de Babylone (formule libre)",
+          "position": [
+            44.42,
+            32.5
+          ],
+          "person": "nabopolassar"
+        },
+        {
+          "name": "Sîn-shar-ishkun",
+          "role": "Dernier grand roi d’Assyrie (627-612)",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Le roi défend Ninive contre ses ennemis (formule libre)",
+          "position": [
+            43.15,
+            36.36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assur-614",
+      "year": -614,
+      "title": "Les Mèdes prennent Assur",
+      "type": "bataille",
+      "location": [
+        43.26,
+        35.46
+      ],
+      "zoom": 5,
+      "summary": "En 614 av. J.-C., Cyaxare et ses Mèdes prennent Assur, la ville sainte, avant même l’arrivée des Babyloniens. Les deux armées scellent leur alliance dans les ruines.",
+      "details": "En 616, Nabopolassar bat l’armée assyrienne et avance sur le Tigre, mais ne prend pas la ville d’**Assur**. En 615, il échoue de nouveau. Pendant ce temps, les **Mèdes** de **Cyaxare**, venus des montagnes du Zagros, ont pris **Arrapha** (Kirkouk) puis **Kalkhu**.\n\nEn **614**, ils attaquent **Assur**, la ville du dieu et du premier roi d’Assyrie, centre religieux depuis plus de mille ans, où l’on enterre les rois. Elle tombe et subit un pillage terrible : les archéologues ont trouvé des squelettes de défenseurs, des armes et des traces d’incendie dans les temples. Les Babyloniens arrivent trop tard, selon la Chronique babylonienne, mais ils rencontrent Cyaxare dans la ville détruite, et c’est là que les deux rois **concluent une alliance**, ensuite scellée, d’après certains récits, par un mariage entre leurs familles (Nabuchodonosor et la princesse mède Amytis). Ce détail, rapporté tard, est discuté.\n\nLa chute d’Assur prive l’Assyrie de son âme et de ses archives. Elle ne reprendra plus l’initiative. Dans les années qui suivent, les troupes mèdes et babyloniennes, aidées d’autres peuples (selon Hérodote, des Scythes, mais c’est incertain), préparent l’attaque contre Ninive.\n\nL’alliance est ce qui change tout : seule, aucune des deux puissances n’aurait pu vaincre l’empire.",
+      "consequences": [
+        "Assur, ville sainte et nécropole des rois, est pillée ; son rôle religieux disparaît.",
+        "Mèdes et Babyloniens concluent une alliance contre Ninive.",
+        "L’Assyrie perd le Tigre moyen ; il ne lui reste que Ninive, Kalkhu et la Haute-Mésopotamie.",
+        "L’armée assyrienne ne reprend plus l’offensive."
+      ],
+      "territory": "assur-614",
+      "territoryNote": "Vers -614, l’Assyrie se réduit au nord du Tigre (Ninive, Dur-Sharrukin, Arbèles, Kalkhu), à Harran et à la Haute-Mésopotamie ; Assur et le Tigre moyen sont perdus. Babylonie libre (Nabopolassar) ; Mèdes de Cyaxare maîtres du Zagros (Arrapha, Kirkouk) ; Syrie et Levant sous contrôle égyptien (Psammétique Iᵉʳ, allié de l’Assyrie). Élam disparu.",
+      "sources": [
+        {
+          "label": "Wikipédia — Chute de l’empire assyrien",
+          "url": "https://fr.wikipedia.org/wiki/Chute_de_l%27empire_assyrien"
+        },
+        {
+          "label": "Wikipédia — Cyaxare",
+          "url": "https://fr.wikipedia.org/wiki/Cyaxare"
+        },
+        {
+          "label": "Wikipédia — Assur",
+          "url": "https://fr.wikipedia.org/wiki/Assur_(ville)"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Sîn-shar-ishkun",
+          "Mèdes de Cyaxare, bientôt alliés aux Babyloniens"
+        ],
+        "commanders": [
+          "Cyaxare",
+          "Nabopolassar"
+        ],
+        "outcome": "Prise et pillage d’Assur par les Mèdes",
+        "forces": "Inconnues",
+        "losses": "Pillage, massacre de défenseurs attesté par les fouilles"
+      },
+      "armies": [
+        {
+          "side": "Mèdes de Cyaxare",
+          "from": "Ecbatane",
+          "faction": "parthes-perses",
+          "path": [
+            [
+              48.51,
+              34.8
+            ],
+            [
+              46,
+              35.5
+            ],
+            [
+              44.4,
+              35.5
+            ],
+            [
+              43.26,
+              35.46
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée de Nabopolassar",
+          "from": "Babylone",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              44.42,
+              32.54
+            ],
+            [
+              44,
+              34
+            ],
+            [
+              43.26,
+              35.46
+            ]
+          ],
+          "strength": 2
+        },
+        {
+          "side": "Défenseurs d’Assur",
+          "from": "Assur",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.2,
+              35.6
+            ],
+            [
+              43.26,
+              35.46
+            ]
+          ],
+          "strength": 1
+        }
+      ],
+      "figures": [
+        {
+          "name": "Cyaxare",
+          "role": "Roi des Mèdes",
+          "faction": "parthes-perses",
+          "archetype": "roi",
+          "quote": "Le roi des Mèdes prend Assur et s’allie à Babylone (formule libre)",
+          "position": [
+            43.4,
+            35.5
+          ]
+        },
+        {
+          "name": "Nabopolassar",
+          "role": "Roi de Babylone",
+          "faction": "mesopotamiens",
+          "archetype": "roi",
+          "quote": "Les deux rois concluent l’alliance dans la ville ruinée (formule libre)",
+          "position": [
+            43.3,
+            35.4
+          ],
+          "person": "nabopolassar"
+        }
+      ]
+    },
+    {
+      "id": "ninive-612",
+      "year": -612,
+      "title": "La chute de Ninive",
+      "type": "chute",
+      "location": [
+        43.15,
+        36.36
+      ],
+      "zoom": 5,
+      "summary": "En août 612 av. J.-C., après trois mois de siège, Mèdes et Babyloniens prennent Ninive et la brûlent. Sîn-shar-ishkun meurt dans la ville. Le roi Assur-uballit II se replie à Harran.",
+      "details": "Au printemps 612, l’armée mède et l’armée babylonienne se rejoignent devant **Ninive**, la capitale. Les murailles sont puissantes, mais les assiégeants sont nombreux et l’armée assyrienne, usée par dix ans de guerres, ne peut plus rien. La Chronique babylonienne indique que le siège dure trois mois, du mois de **Sivan** à celui d’**Ab**, puis que la ville est prise en août et qu’on y fait un énorme butin. Des écrits postérieurs (**Diodore de Sicile**, bien plus tard) racontent une crue du Tigre qui aurait ouvert une brèche dans les murs ; la tradition est discutée.\n\nLes archéologues ont retrouvé des traces d’incendie dans le palais, des pointes de flèches et des restes de victimes à plusieurs portes. Le roi **Sîn-shar-ishkun** meurt dans la ville, probablement dans l’incendie du palais, selon les sources postérieures. Les temples et les palais sont brûlés, et les sculptures défigurées. Par ironie, cet incendie a cuit les tablettes de la bibliothèque d’Assurbanipal et permis qu’elles nous parviennent.\n\nLe prophète **Nahum** célèbre la chute avec une violence jubilatoire dans la Bible : « Ninive est dévastée ! Qui la plaindra ? » La ville ne sera jamais rebâtie.\n\nUn général, **Assur-uballit II**, s’échappe avec une partie de l’armée et se fait proclamer roi à **Harran**, en Haute-Mésopotamie. La résistance continue encore trois ans.",
+      "consequences": [
+        "Ninive, capitale de l’empire depuis près d’un siècle, est brûlée et jamais rebâtie.",
+        "Sîn-shar-ishkun meurt ; Assur-uballit II organise la résistance à Harran.",
+        "Les vainqueurs se partagent les dépouilles : les Mèdes au nord et à l’est, les Babyloniens au sud et à l’ouest.",
+        "L’Égypte de Psammétique Iᵉʳ et de Néchao II envoie des troupes pour soutenir les Assyriens contre la Babylonie."
+      ],
+      "territory": "ninive-612",
+      "territoryNote": "Vers -612, l’Assyrie perd Ninive et le Tigre du nord (Mèdes maîtres de la région au nord-est, des monts du Zagros jusqu’au Tigre), tandis que les Babyloniens tiennent la Mésopotamie du Sud. Il ne reste que l’État résiduel d’Assur-uballit II autour de Harran et du Khabour, avec la Syrie intérieure ; la côte levantine passe à l’Égypte. Rivaux : Mèdes (Cyaxare), Babylone (Nabopolassar), Égypte (alliée), Scythes (rôle incertain).",
+      "sources": [
+        {
+          "label": "Wikipédia — Chute de Ninive",
+          "url": "https://fr.wikipedia.org/wiki/Chute_de_Ninive"
+        },
+        {
+          "label": "Wikipédia — Nabopolassar",
+          "url": "https://fr.wikipedia.org/wiki/Nabopolassar"
+        },
+        {
+          "label": "Wikipédia — Nahum",
+          "url": "https://fr.wikipedia.org/wiki/Nahum"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyrie de Sîn-shar-ishkun",
+          "Mèdes de Cyaxare et Babyloniens de Nabopolassar"
+        ],
+        "commanders": [
+          "Sîn-shar-ishkun",
+          "Cyaxare",
+          "Nabopolassar"
+        ],
+        "outcome": "Prise et incendie de Ninive ; mort de Sîn-shar-ishkun",
+        "forces": "Inconnues",
+        "losses": "Inconnues ; traces d’incendie et de massacre aux portes de la ville"
+      },
+      "armies": [
+        {
+          "side": "Mèdes de Cyaxare",
+          "from": "Ecbatane",
+          "faction": "parthes-perses",
+          "path": [
+            [
+              48.51,
+              34.8
+            ],
+            [
+              45.5,
+              35.6
+            ],
+            [
+              43.99,
+              36.19
+            ],
+            [
+              43.15,
+              36.36
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Babyloniens de Nabopolassar",
+          "from": "Babylone",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              44.42,
+              32.54
+            ],
+            [
+              43.26,
+              35.46
+            ],
+            [
+              43.15,
+              36.36
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Défenseurs de Ninive",
+          "from": "Ninive",
+          "faction": "assyriens",
+          "path": [
+            [
+              43.1,
+              36.45
+            ],
+            [
+              43.15,
+              36.36
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Sîn-shar-ishkun",
+          "role": "Roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Le roi meurt dans Ninive en flammes (formule libre)",
+          "position": [
+            43.15,
+            36.36
+          ]
+        },
+        {
+          "name": "Cyaxare",
+          "role": "Roi des Mèdes",
+          "faction": "parthes-perses",
+          "archetype": "roi",
+          "quote": "Les Mèdes et les Babyloniens donnent l’assaut final (formule libre)",
+          "position": [
+            43.3,
+            36.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harran-609",
+      "year": -609,
+      "title": "Harran : la fin de l’Assyrie",
+      "type": "chute",
+      "location": [
+        39.03,
+        36.87
+      ],
+      "zoom": 5,
+      "summary": "En 609 av. J.-C., Assur-uballit II et ses alliés égyptiens échouent à reprendre Harran. L’empire néo-assyrien disparaît. En 605, Nabuchodonosor II achèvera la victoire à Karkemish.",
+      "details": "Après la chute de Ninive, **Assur-uballit II** se fait couronner à **Harran**, au nord de la Mésopotamie, ville du dieu-lune **Sîn**. En **610**, Babyloniens et Mèdes se présentent devant la ville ; Assur-uballit l’abandonne avant leur arrivée et s’enfuit au-delà de l’Euphrate.\n\nEn **609**, il tente de la reprendre avec l’aide de l’armée égyptienne du pharaon **Néchao II**. Sur la route, Néchao traverse la Palestine, où le roi de Juda **Josias**, qui s’était libéré de l’Assyrie, tente de lui barrer le passage à **Megiddo** et est tué (2 Rois 23:29). L’armée égyptienne arrive en Syrie du Nord, et assiège Harran pendant plusieurs semaines, sans succès. À l’automne, les alliés se replient. Le nom d’Assur-uballit disparaît des sources : c’est la fin du royaume d’Assyrie.\n\nUne dernière bataille a lieu en **605** à **Karkemish**, sur l’Euphrate : le prince babylonien **Nabuchodonosor II** y écrase l’armée égyptienne. L’Égypte renonce à l’Asie, et le Levant passe à la Babylonie. Hors de leur pays, les Assyriens survivent comme peuple : l’Assyrie reste une région, et des villes comme Assur seront peu à peu repeuplées. La langue akkadienne, elle, s’éteint peu à peu au profit de l’araméen.\n\nIl est difficile de dire à quelle date exacte finit l’empire ; 609 est la convention retenue, mais certains historiens placent la fin dès 612.",
+      "consequences": [
+        "L’empire néo-assyrien disparaît ; ses terres sont partagées entre Babylone et les Mèdes.",
+        "Josias de Juda est tué à Megiddo en voulant arrêter l’armée égyptienne.",
+        "Nabuchodonosor II vainc l’Égypte à Karkemish en 605 et reçoit la Syrie-Palestine.",
+        "Les Assyriens subsistent comme peuple et région ; leur langue cède peu à peu devant l’araméen."
+      ],
+      "territory": "harran-609",
+      "territoryNote": "Vers -609, l’empire d’Assur-uballit II a disparu : Harran, dernière place assyrienne, est reprise par Babylone. Les Babyloniens de Nabopolassar tiennent la Mésopotamie du Sud et du Nord-Ouest (Ninive, Assur, Harran), les Mèdes de Cyaxare le Zagros et la Haute-Mésopotamie orientale. L’Égypte de Néchao II tient la côte levantine, jusqu’à Karkemish. Juda (Josias) est tombé sous contrôle égyptien après Megiddo.",
+      "sources": [
+        {
+          "label": "Wikipédia — Assur-uballit II",
+          "url": "https://fr.wikipedia.org/wiki/Assur-uballit_II"
+        },
+        {
+          "label": "Wikipédia — Néchao II",
+          "url": "https://fr.wikipedia.org/wiki/N%C3%A9chao_II"
+        },
+        {
+          "label": "Wikipédia — Bataille de Karkemish",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Karkemish"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Assyriens d’Assur-uballit II et Égyptiens de Néchao II",
+          "Babyloniens de Nabopolassar"
+        ],
+        "commanders": [
+          "Assur-uballit II",
+          "Néchao II",
+          "Nabopolassar"
+        ],
+        "outcome": "Échec de la contre-attaque assyro-égyptienne ; fin de l’Assyrie",
+        "forces": "Inconnues",
+        "losses": "Inconnues"
+      },
+      "armies": [
+        {
+          "side": "Armée égyptienne de Néchao II",
+          "from": "Memphis",
+          "faction": "egyptiens",
+          "path": [
+            [
+              31.25,
+              29.85
+            ],
+            [
+              34.47,
+              31.5
+            ],
+            [
+              35.18,
+              32.58
+            ],
+            [
+              36.3,
+              34.3
+            ],
+            [
+              38,
+              36.83
+            ],
+            [
+              39.03,
+              36.87
+            ]
+          ],
+          "strength": 3
+        },
+        {
+          "side": "Assyriens d’Assur-uballit II",
+          "from": "Karkemish",
+          "faction": "assyriens",
+          "path": [
+            [
+              38,
+              36.83
+            ],
+            [
+              39.03,
+              36.87
+            ]
+          ],
+          "strength": 1
+        },
+        {
+          "side": "Babyloniens de Nabopolassar",
+          "from": "Babylone",
+          "faction": "mesopotamiens",
+          "path": [
+            [
+              44.42,
+              32.54
+            ],
+            [
+              43.26,
+              35.46
+            ],
+            [
+              41.2,
+              36.8
+            ],
+            [
+              39.03,
+              36.87
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        }
+      ],
+      "figures": [
+        {
+          "name": "Assur-uballit II",
+          "role": "Dernier roi d’Assyrie",
+          "faction": "assyriens",
+          "archetype": "roi-assyrien",
+          "quote": "Le dernier roi assyrien tente de reprendre Harran (formule libre)",
+          "position": [
+            39.03,
+            36.87
+          ]
+        },
+        {
+          "name": "Néchao II",
+          "role": "Pharaon de la XXVIᵉ dynastie",
+          "faction": "egyptiens",
+          "archetype": "pharaon",
+          "quote": "Le pharaon marche au secours de l’Assyrie (formule libre)",
+          "position": [
+            38,
+            36.8
+          ]
+        }
+      ]
+    }
+  ]
+}
