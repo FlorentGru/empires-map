@@ -1,0 +1,30 @@
+{
+ "areas": {
+  "phnom-kulen-802": 162002,
+  "roluos-877": 162002,
+  "yashodharapura-889": 220007,
+  "koh-ker-928": 246339,
+  "angkor-retour-944": 246339,
+  "banteay-srei-967": 246339,
+  "suryavarman-i-1002": 466676,
+  "baphuon-1060": 466676,
+  "suryavarman-ii-1113": 523131,
+  "dai-viet-1128": 523131,
+  "vijaya-1145": 523131,
+  "angkor-vat-1150": 523131,
+  "tonle-sap-1177": 423963,
+  "jayavarman-vii-1181": 405073,
+  "vijaya-1190": 523131,
+  "bayon-1200": 601213,
+  "champa-1203": 601213,
+  "retrait-champa-1220": 601213,
+  "sukhothai-1238": 523131,
+  "jayavarman-viii-1243": 523131,
+  "mongols-1283": 462815,
+  "zhou-daguan-1296": 326001,
+  "theravada-1308": 237836,
+  "ayutthaya-1351": 264143,
+  "phnom-penh-1431": 186198
+ },
+ "apogee": "bayon-1200"
+}

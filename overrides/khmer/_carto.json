@@ -1,0 +1,1678 @@
+{
+ "empire": "khmer",
+ "basemapNote": "Empire composé (fromCarto) : pays Natural Earth 1:50m (Cambodge, Thaïlande, Laos, Vietnam) découpés par des régions nommées (_regions.geojson) qui suivent le Mékong, le Tonlé Sap, la Mun et la Chi, les Dangrek, le Ménam et la côte de l’Annam. Les instantanés historical-basemaps ne sont pas utilisés. Frontières approximatives, souvent débattues.",
+ "steps": [
+  {
+   "id": "phnom-kulen-802",
+   "year": 802,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "roluos-877",
+   "year": 877,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Laos du Sud (tutelle)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "yashodharapura-889",
+   "year": 889,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Khorat (tutelle)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Marge sud du Khorat (Surin, Buriram)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "koh-ker-928",
+   "year": 928,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Marge sud du Khorat (Surin, Buriram)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "angkor-retour-944",
+   "year": 944,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Marge sud du Khorat (Surin, Buriram)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "banteay-srei-967",
+   "year": 967,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Marge sud du Khorat (Surin, Buriram)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "suryavarman-i-1002",
+   "year": 1002,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "baphuon-1060",
+   "year": 1060,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "suryavarman-ii-1113",
+   "year": 1113,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dai-viet-1128",
+   "year": 1128,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "vijaya-1145",
+   "year": 1145,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Champa vassal",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Vietnam)$",
+        "region": "Vijaya (Binh Dinh)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Isthme malais (Grahi)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Isthme (Grahi, Chaiya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "angkor-vat-1150",
+   "year": 1150,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Isthme malais (Grahi)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Isthme (Grahi, Chaiya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tonle-sap-1177",
+   "year": 1177,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Champa (occupation d’Angkor)",
+     "status": "allied",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "jayavarman-vii-1181",
+   "year": 1181,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Marges orientales",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "vijaya-1190",
+   "year": 1190,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Champa vassal",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Vietnam)$",
+        "region": "Vijaya (Binh Dinh)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bayon-1200",
+   "year": 1200,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam supérieur (Sukhothaï, Phitsanulok)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Phetchaburi et Ratchaburi"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Champa vassal",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Vietnam)$",
+        "region": "Vijaya (Binh Dinh)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Isthme malais (Grahi)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Isthme (Grahi, Chaiya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "champa-1203",
+   "year": 1203,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam supérieur (Sukhothaï, Phitsanulok)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Phetchaburi et Ratchaburi"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Champa vassal",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Vietnam)$",
+        "region": "Champa du Nord (Amaravati, Quang Nam)"
+       },
+       {
+        "country": "^(Vietnam)$",
+        "region": "Vijaya (Binh Dinh)"
+       },
+       {
+        "country": "^(Vietnam)$",
+        "region": "Kauthara et Panduranga (Nha Trang, Phan Rang)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Isthme malais (Grahi)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Isthme (Grahi, Chaiya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "retrait-champa-1220",
+   "year": 1220,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam supérieur (Sukhothaï, Phitsanulok)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Phetchaburi et Ratchaburi"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Isthme malais (Grahi)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Isthme (Grahi, Chaiya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sukhothai-1238",
+   "year": 1238,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "jayavarman-viii-1243",
+   "year": 1243,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "mongols-1283",
+   "year": 1283,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Nord (vallée de la Chi, Sakon Nakhon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Principautés du Ménam",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "zhou-daguan-1296",
+   "year": 1296,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Laos du Sud (tutelle)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Principautés du Ménam",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Ménam inférieur (Lopburi, Ayutthaya)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "theravada-1308",
+   "year": 1308,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Khorat (tutelle)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Thailand)$",
+        "region": "Khorat du Sud (Phimai, vallée de la Mun)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Laos du Sud (tutelle)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ayutthaya-1351",
+   "year": 1351,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge central (Tonlé Sap, Angkor)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Nord (Koh Ker, Preah Vihear)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Thailand)$",
+        "region": "Marge sud du Khorat (Surin, Buriram)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Laos du Sud (tutelle)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Laos)$",
+        "region": "Laos du Sud (Wat Phou, Champassak)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "phnom-penh-1431",
+   "year": 1431,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire khmer",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge oriental (Kratié, Stung Treng)"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Cambodge du Sud (Phnom Penh, Takeo, Kampot)"
+       },
+       {
+        "country": "^(Vietnam|Cambodia)$",
+        "region": "Delta du Mékong"
+       },
+       {
+        "country": "^(Cambodia)$",
+        "region": "Tonlé Sap méridional (Kompong Chhnang, Kompong Thom)"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "name": "Phnom Penh",
+   "pt": [
+    104.92,
+    11.56
+   ],
+   "where": "core"
+  },
+  {
+   "name": "Angkor",
+   "pt": [
+    103.87,
+    13.41
+   ],
+   "where": "core",
+   "from": "phnom-kulen-802",
+   "to": "angkor-vat-1150"
+  },
+  {
+   "name": "Angkor",
+   "pt": [
+    103.87,
+    13.41
+   ],
+   "where": "any",
+   "from": "tonle-sap-1177",
+   "to": "tonle-sap-1177"
+  },
+  {
+   "name": "Angkor",
+   "pt": [
+    103.87,
+    13.41
+   ],
+   "where": "core",
+   "from": "jayavarman-vii-1181",
+   "to": "ayutthaya-1351"
+  },
+  {
+   "name": "Angkor",
+   "pt": [
+    103.87,
+    13.41
+   ],
+   "where": "not-core",
+   "from": "phnom-penh-1431"
+  },
+  {
+   "name": "Roluos",
+   "pt": [
+    103.97,
+    13.35
+   ],
+   "where": "core",
+   "from": "phnom-kulen-802",
+   "to": "angkor-vat-1150"
+  },
+  {
+   "name": "Roluos",
+   "pt": [
+    103.97,
+    13.35
+   ],
+   "where": "core",
+   "from": "jayavarman-vii-1181",
+   "to": "ayutthaya-1351"
+  },
+  {
+   "name": "Battambang",
+   "pt": [
+    103.2,
+    13.1
+   ],
+   "where": "core",
+   "from": "phnom-kulen-802",
+   "to": "angkor-vat-1150"
+  },
+  {
+   "name": "Battambang",
+   "pt": [
+    103.2,
+    13.1
+   ],
+   "where": "core",
+   "from": "jayavarman-vii-1181",
+   "to": "ayutthaya-1351"
+  },
+  {
+   "name": "Koh Ker",
+   "pt": [
+    104.54,
+    13.78
+   ],
+   "where": "core",
+   "from": "koh-ker-928",
+   "to": "ayutthaya-1351"
+  },
+  {
+   "name": "Kratié",
+   "pt": [
+    106.02,
+    12.49
+   ],
+   "where": "core",
+   "from": "phnom-kulen-802",
+   "to": "tonle-sap-1177"
+  },
+  {
+   "name": "Kratié",
+   "pt": [
+    106.02,
+    12.49
+   ],
+   "where": "core",
+   "from": "vijaya-1190"
+  },
+  {
+   "name": "Wat Phou",
+   "pt": [
+    105.82,
+    14.85
+   ],
+   "where": "core",
+   "from": "yashodharapura-889",
+   "to": "mongols-1283"
+  },
+  {
+   "name": "Wat Phou",
+   "pt": [
+    105.82,
+    14.85
+   ],
+   "where": "not-core",
+   "from": "phnom-penh-1431"
+  },
+  {
+   "name": "Prei Nokor (Saïgon)",
+   "pt": [
+    106.7,
+    10.78
+   ],
+   "where": "core",
+   "from": "suryavarman-ii-1113",
+   "to": "angkor-vat-1150"
+  },
+  {
+   "name": "Prei Nokor (Saïgon)",
+   "pt": [
+    106.7,
+    10.78
+   ],
+   "where": "core",
+   "from": "vijaya-1190"
+  },
+  {
+   "name": "Phimai",
+   "pt": [
+    102.5,
+    15.22
+   ],
+   "where": "core",
+   "from": "suryavarman-i-1002",
+   "to": "zhou-daguan-1296"
+  },
+  {
+   "name": "Phimai",
+   "pt": [
+    102.5,
+    15.22
+   ],
+   "where": "any",
+   "from": "theravada-1308",
+   "to": "theravada-1308"
+  },
+  {
+   "name": "Phimai",
+   "pt": [
+    102.5,
+    15.22
+   ],
+   "where": "not-core",
+   "from": "ayutthaya-1351"
+  },
+  {
+   "name": "Lopburi",
+   "pt": [
+    100.65,
+    14.8
+   ],
+   "where": "core",
+   "from": "suryavarman-i-1002",
+   "to": "jayavarman-viii-1243"
+  },
+  {
+   "name": "Lopburi",
+   "pt": [
+    100.65,
+    14.8
+   ],
+   "where": "not-core",
+   "from": "ayutthaya-1351"
+  },
+  {
+   "name": "Sukhothaï",
+   "pt": [
+    99.82,
+    17.01
+   ],
+   "where": "not-core",
+   "from": "phnom-kulen-802",
+   "to": "vijaya-1190"
+  },
+  {
+   "name": "Sukhothaï",
+   "pt": [
+    99.82,
+    17.01
+   ],
+   "where": "any",
+   "from": "bayon-1200",
+   "to": "retrait-champa-1220"
+  },
+  {
+   "name": "Sukhothaï",
+   "pt": [
+    99.82,
+    17.01
+   ],
+   "where": "not-core",
+   "from": "sukhothai-1238"
+  },
+  {
+   "name": "Phetchaburi",
+   "pt": [
+    99.94,
+    13.11
+   ],
+   "where": "core",
+   "from": "bayon-1200",
+   "to": "champa-1203"
+  },
+  {
+   "name": "Ayutthaya",
+   "pt": [
+    100.57,
+    14.36
+   ],
+   "where": "not-core",
+   "from": "phnom-penh-1431"
+  },
+  {
+   "name": "Vijaya",
+   "pt": [
+    109.05,
+    13.9
+   ],
+   "where": "not-core",
+   "from": "phnom-kulen-802",
+   "to": "dai-viet-1128"
+  },
+  {
+   "name": "Vijaya",
+   "pt": [
+    109.05,
+    13.9
+   ],
+   "where": "any",
+   "from": "vijaya-1145",
+   "to": "vijaya-1145"
+  },
+  {
+   "name": "Vijaya",
+   "pt": [
+    109.05,
+    13.9
+   ],
+   "where": "not-core",
+   "from": "angkor-vat-1150",
+   "to": "jayavarman-vii-1181"
+  },
+  {
+   "name": "Vijaya",
+   "pt": [
+    109.05,
+    13.9
+   ],
+   "where": "any",
+   "from": "vijaya-1190",
+   "to": "champa-1203"
+  },
+  {
+   "name": "Vijaya",
+   "pt": [
+    109.05,
+    13.9
+   ],
+   "where": "not-core",
+   "from": "retrait-champa-1220"
+  },
+  {
+   "name": "Nha Trang",
+   "pt": [
+    109.19,
+    12.24
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Hanoï",
+   "pt": [
+    105.85,
+    21.03
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Chiang Mai",
+   "pt": [
+    98.99,
+    18.79
+   ],
+   "where": "not-core"
+  }
+ ]
+}
