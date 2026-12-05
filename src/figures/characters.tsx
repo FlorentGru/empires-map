@@ -994,6 +994,25 @@ export const CHARACTER_SPECS = {
       moust('#1c1714'),
     front: line('M25 20L30.6 40', GOLD, 1.1) + circ(25, 20, 1.2, GOLD, NS) + rect(28.6, 36.4, 3, 1.2, GOLD, 0, NS) + rect(4.4, 33, 3, 1.2, GOLD, 0, NS),
   },
+  'roi-khmer': {
+    skin: '#b8683f',
+    robe: '#c9a24a',
+    deco:
+      line('M11 18Q18 23 25 18', GOLD, 1.2) +
+      circ(14, 21.4, 0.9, GOLD, NS) +
+      circ(18, 22.6, 1.1, GOLD, NS) +
+      circ(22, 21.4, 0.9, GOLD, NS) +
+      line('M12 30H24M12 34H24', '#8a5a1a', 0.8) +
+      rect(9.2, 25, 2, 2, GOLD, 0, NS) +
+      rect(24.8, 25, 2, 2, GOLD, 0, NS),
+    head:
+      path('M12.4 8.4L14.2 4.6H21.8L23.6 8.4Z', GOLD) +
+      rect(14.4, 1.6, 7.2, 3.2, GOLD, 0.6) +
+      path('M16.6 1.6L18 -1.4L19.4 1.6Z', GOLD) +
+      line('M15.2 16.4Q16.4 17 17.4 16.4', '#2a2420', 0.7) +
+      line('M18.6 16.4Q19.6 17 20.8 16.4', '#2a2420', 0.7) +
+      line('M16.4 19.6Q18 20.4 19.6 19.6', '#2a2420', 0.7),
+  },
 } satisfies Record<Archetype, CharSpec>;
 
 export function characterSvg(archetype: Archetype, tint?: string): string {

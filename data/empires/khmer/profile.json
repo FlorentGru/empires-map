@@ -1,0 +1,476 @@
+{
+  "empire": "khmer",
+  "periods": [
+    {
+      "id": "fondation",
+      "name": "La fondation : du Phnom Kulen à Roluos",
+      "start": 802,
+      "end": 889,
+      "population": {
+        "total": {
+          "value": 700000,
+          "low": 300000,
+          "high": 1500000,
+          "year": 850,
+          "note": "Ordre de grandeur reconstruit ; aucun recensement conservé.",
+          "source": {
+            "label": "Wikipédia : Empire khmer",
+            "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+          }
+        },
+        "cities": [
+          {
+            "name": "Hariharalaya (Roluos)",
+            "population": {
+              "value": 15000,
+              "low": 5000,
+              "high": 40000,
+              "year": 880,
+              "note": "Estimation très incertaine, d’après la surface bâtie.",
+              "source": {
+                "label": "Wikipédia : Roluos",
+                "url": "https://fr.wikipedia.org/wiki/Roluos"
+              }
+            }
+          },
+          {
+            "name": "Mahendraparvata (Phnom Kulen)",
+            "population": {
+              "value": 10000,
+              "low": 3000,
+              "high": 30000,
+              "year": 820,
+              "note": "Les relevés laser montrent une ville dense ; les effectifs restent inconnus.",
+              "source": {
+                "label": "Wikipédia : Phnom Kulen",
+                "url": "https://fr.wikipedia.org/wiki/Phnom_Kulen"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Riz des plaines inondées du Tonlé Sap",
+          "Poisson du grand lac",
+          "Grès du Phnom Kulen",
+          "Produits de la forêt (résines, bois, ivoire)"
+        ],
+        "currency": "Pas de monnaie frappée : on paie en riz, en tissu et en métaux pesés.",
+        "taxation": "Redevances en nature versées aux temples et au roi, corvées pour les chantiers et l’armée.",
+        "trade": "Échanges le long du Mékong et du Tonlé Sap ; produits de la forêt contre céramiques et textiles venus de Chine et d’Inde."
+      },
+      "army": {
+        "composition": "Fantassins armés de lances, d’arcs et de boucliers ; chefs sur éléphants ; barques de guerre sur les fleuves.",
+        "recruitment": "Levée des paysans et des clients des grands, sous l’autorité de chefs locaux.",
+        "famousUnits": [
+          "Gardes du roi",
+          "Éléphants de guerre"
+        ],
+        "innovations": [
+          "Éléphants de guerre portant des archers",
+          "Barques de guerre sur le Tonlé Sap"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie sacrée : le roi est lié au dieu Shiva par le culte du devaraja.",
+        "head": "Le roi, qui porte le suffixe « varman » (« protégé par »).",
+        "succession": "Pas de règle fixe : fils, frère, gendre ou rival s’imposent parfois par la force.",
+        "institutions": "Cour de brahmanes, gouverneurs de domaines, serments de fidélité.",
+        "administration": "Domaines royaux, principautés alliées et grands temples comme centres de pouvoir.",
+        "law": "Droit royal et coutumes, justice rendue sous serment ; textes en sanskrit et en khmer."
+      },
+      "society": {
+        "religions": [
+          "Shivaïsme (culte du devaraja)",
+          "Vishnouisme",
+          "Culte des ancêtres et des esprits locaux",
+          "Bouddhisme présent mais discret"
+        ],
+        "languages": [
+          "Vieux khmer",
+          "Sanskrit (langue de culte)"
+        ],
+        "structure": "Roi, brahmanes, grands dignitaires, paysans libres, serviteurs et esclaves rattachés aux temples.",
+        "women": "Les femmes jouent un rôle de transmission du rang : la parenté par la mère compte dans la légitimité royale."
+      },
+      "culture": {
+        "inventions": [
+          "Le culte du devaraja",
+          "Les barays",
+          "Le temple-montagne en grès"
+        ],
+        "works": [
+          "Bakong (881)",
+          "Preah Ko (879)",
+          "Indratataka, premier grand baray"
+        ],
+        "scholars": [
+          "Hiranyadama, brahmane du rite de 802",
+          "Brahmanes de la cour"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Premiers grands réservoirs (Indratataka), digues et canaux autour de Hariharalaya ; routes de terre entre les domaines."
+      },
+      "legacy": "Un royaume unifié et un modèle durable : le roi-dieu, le temple-montagne et le grand réservoir, qui structureront Angkor pendant des siècles."
+    },
+    {
+      "id": "yashodharapura",
+      "name": "Yashodharapura et Koh Ker",
+      "start": 889,
+      "end": 1002,
+      "population": {
+        "total": {
+          "value": 1000000,
+          "low": 500000,
+          "high": 2000000,
+          "year": 950,
+          "note": "Ordre de grandeur reconstruit ; aucun recensement conservé.",
+          "source": {
+            "label": "Wikipédia : Empire khmer",
+            "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+          }
+        },
+        "cities": [
+          {
+            "name": "Yashodharapura (Angkor)",
+            "population": {
+              "value": 50000,
+              "low": 20000,
+              "high": 100000,
+              "year": 950,
+              "note": "Estimation très incertaine, d’après les surfaces bâties.",
+              "source": {
+                "label": "Wikipédia : Angkor",
+                "url": "https://fr.wikipedia.org/wiki/Angkor"
+              }
+            }
+          },
+          {
+            "name": "Koh Ker",
+            "population": {
+              "value": 20000,
+              "low": 8000,
+              "high": 40000,
+              "year": 935,
+              "note": "Capitale éphémère de Jayavarman IV ; estimation très incertaine.",
+              "source": {
+                "label": "Wikipédia : Koh Ker",
+                "url": "https://fr.wikipedia.org/wiki/Koh_Ker"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Riz irrigué grâce aux barays",
+          "Grès rose et latérite des carrières",
+          "Poisson et produits de la forêt",
+          "Sel et fer"
+        ],
+        "currency": "Pas de monnaie frappée : riz, tissu et métaux au poids servent d’étalon.",
+        "taxation": "Redevances en nature, travail des domaines royaux et des temples, corvées de chantier.",
+        "trade": "Commerce fluvial avec le Champa, le Ménam et la Chine ; produits de la forêt échangés contre céramiques, soie et sel."
+      },
+      "army": {
+        "composition": "Fantassins, archers, éléphants de guerre et barques ; raid maritime et terrestre jusqu’à Nha Trang vers 950.",
+        "recruitment": "Levée de paysans et de clients des grands, sous l’autorité du roi.",
+        "famousUnits": [
+          "Armée de Rajendravarman II",
+          "Éléphants du roi"
+        ],
+        "innovations": [
+          "Expéditions lointaines par voie de terre et par la mer",
+          "Éléphants de guerre portant des archers"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie sacrée à capitale mobile : Angkor, Koh Ker, puis de nouveau Angkor.",
+        "head": "Le roi (Jayavarman IV, Rajendravarman II, Jayavarman V…).",
+        "succession": "Contestée : usurpations (Jayavarman IV en 928) et guerres entre branches de la famille.",
+        "institutions": "Brahmanes conseillers du roi, grands dignitaires, serments de fidélité.",
+        "administration": "Domaines royaux, gouverneurs et temples ; la capitale est un centre de redistribution.",
+        "law": "Droit royal sanskrit et khmer ; justice du roi et des brahmanes ; serments."
+      },
+      "society": {
+        "religions": [
+          "Shivaïsme",
+          "Vishnouisme",
+          "Bouddhisme mahayana (minoritaire)",
+          "Culte des ancêtres et des esprits"
+        ],
+        "languages": [
+          "Vieux khmer",
+          "Sanskrit"
+        ],
+        "structure": "Roi, brahmanes, dignitaires, paysans libres, artisans, serviteurs et esclaves des temples.",
+        "women": "Des femmes de la famille royale transmettent le rang ; les inscriptions de Banteay Srei montrent des élites lettrées."
+      },
+      "culture": {
+        "inventions": [
+          "Grès et latérite assemblés sans mortier",
+          "Le vieux khmer dans les inscriptions",
+          "Les pyramides à gradins (Koh Ker, Pre Rup)"
+        ],
+        "works": [
+          "Prasat Thom de Koh Ker",
+          "Est Mébon (952)",
+          "Banteay Srei (967)"
+        ],
+        "scholars": [
+          "Yajnavaraha, précepteur de Jayavarman V",
+          "Brahmanes de la cour"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Baray oriental de 7,5 km, canaux, chaussées ; réservoir Rahal à Koh Ker ; routes entre les domaines royaux."
+      },
+      "legacy": "Angkor devient définitivement la capitale, avec des temples-montagnes et un art du grès rose d’une finesse inégalée."
+    },
+    {
+      "id": "apogee",
+      "name": "L’apogée : de Suryavarman Ier à Jayavarman VII",
+      "start": 1002,
+      "end": 1220,
+      "population": {
+        "total": {
+          "value": 2000000,
+          "low": 1000000,
+          "high": 3000000,
+          "year": 1150,
+          "note": "Ordre de grandeur reconstruit ; aucun recensement conservé.",
+          "source": {
+            "label": "Wikipédia : Empire khmer",
+            "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+          }
+        },
+        "cities": [
+          {
+            "name": "Angkor (agglomération)",
+            "population": {
+              "value": 750000,
+              "low": 500000,
+              "high": 1000000,
+              "year": 1150,
+              "note": "Estimation de l’agglomération entière (environ 1 000 km²), d’après les relevés laser ; très incertaine.",
+              "source": {
+                "label": "Wikipédia : Angkor",
+                "url": "https://fr.wikipedia.org/wiki/Angkor"
+              }
+            }
+          },
+          {
+            "name": "Phimai",
+            "population": {
+              "value": 10000,
+              "low": 3000,
+              "high": 25000,
+              "year": 1150,
+              "note": "Estimation très incertaine, d’après la surface de la ville.",
+              "source": {
+                "label": "Wikipédia : Prasat Phimai",
+                "url": "https://fr.wikipedia.org/wiki/Prasat_Hin_Phimai"
+              }
+            }
+          },
+          {
+            "name": "Banteay Chhmar",
+            "population": {
+              "value": 10000,
+              "low": 3000,
+              "high": 25000,
+              "year": 1200,
+              "note": "Estimation très incertaine.",
+              "source": {
+                "label": "Wikipédia : Banteay Chhmar",
+                "url": "https://fr.wikipedia.org/wiki/Banteay_Chhmar"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Riz irrigué à grande échelle",
+          "Poisson du Tonlé Sap",
+          "Grès et latérite",
+          "Produits de la forêt (cardamome, résines, plumes, ivoire)"
+        ],
+        "currency": "Pas de monnaie frappée : riz, tissu, or et argent au poids servent d’étalon.",
+        "taxation": "Redevances et corvées ; les grands temples possèdent des terres et des milliers de serviteurs.",
+        "trade": "Commerce avec la Chine des Song, l’Inde et le Champa ; exportation de produits de la forêt, d’ivoire et de bois."
+      },
+      "army": {
+        "composition": "Fantassins, archers, éléphants de guerre, flottes de barques sur le Mékong et le Tonlé Sap.",
+        "recruitment": "Levée de paysans, clients des grands et contingents de provinces ou de vassaux.",
+        "famousUnits": [
+          "Armée de Suryavarman II (Dai Viet, Champa)",
+          "Flotte de 1177 (chame)",
+          "Armée de Jayavarman VII au Champa"
+        ],
+        "innovations": [
+          "Éléphants de guerre portant des archers",
+          "Combats navals sur le Tonlé Sap (reliefs du Bayon)"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie sacrée, vishnouite sous Suryavarman II, bouddhiste mahayana sous Jayavarman VII.",
+        "head": "Le roi (Suryavarman Ier et II, Jayavarman VII).",
+        "succession": "Disputée : guerre civile en 1002-1010, usurpations en 1165, rétablissement en 1181.",
+        "institutions": "Conseil de brahmanes, dignitaires, serments de fidélité, ambassades en Chine.",
+        "administration": "Provinces et vassaux (Lopburi, Wat Phou, Champa) ; gouverneurs, réseau d’hôpitaux et de gîtes sous Jayavarman VII.",
+        "law": "Droit royal ; stèles de fondations ; serments devant les dieux."
+      },
+      "society": {
+        "religions": [
+          "Shivaïsme",
+          "Vishnouisme (Suryavarman II)",
+          "Bouddhisme mahayana (Jayavarman VII)",
+          "Culte des ancêtres"
+        ],
+        "languages": [
+          "Vieux khmer",
+          "Sanskrit",
+          "Cham (au Champa conquis)"
+        ],
+        "structure": "Roi, brahmanes, moines, dignitaires, paysans libres, artisans, esclaves et serviteurs des temples.",
+        "women": "Reines lettrées comme Indradevi, qui enseigne le bouddhisme ; les femmes tiennent les marchés, selon Zhou Daguan (1296)."
+      },
+      "culture": {
+        "inventions": [
+          "Angkor Vat et ses bas-reliefs narratifs",
+          "Les hôpitaux de Jayavarman VII",
+          "Les gîtes d’étape royaux"
+        ],
+        "works": [
+          "Angkor Vat",
+          "Bayon et Angkor Thom",
+          "Ta Prohm, Preah Khan, Banteay Chhmar"
+        ],
+        "scholars": [
+          "Indradevi, enseignante bouddhiste",
+          "Brahmanes et scribes de la cour"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Baray occidental de 8 km, routes vers Phimai et d’autres provinces, ponts de pierre, 121 gîtes d’étape selon les inscriptions."
+      },
+      "legacy": "Le plus grand empire d’Asie du Sud-Est du Moyen Âge, avec des monuments qui sont aujourd’hui l’emblème du Cambodge."
+    },
+    {
+      "id": "declin",
+      "name": "Le déclin et l’abandon d’Angkor",
+      "start": 1220,
+      "end": 1431,
+      "population": {
+        "total": {
+          "value": 1200000,
+          "low": 600000,
+          "high": 2000000,
+          "year": 1300,
+          "note": "Ordre de grandeur reconstruit ; le recul est discuté.",
+          "source": {
+            "label": "Wikipédia : Empire khmer",
+            "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+          }
+        },
+        "cities": [
+          {
+            "name": "Angkor",
+            "population": {
+              "value": 100000,
+              "low": 40000,
+              "high": 300000,
+              "year": 1296,
+              "note": "Estimation très incertaine : Zhou Daguan décrit une ville vivante, mais sans chiffres.",
+              "source": {
+                "label": "Wikipédia : Angkor",
+                "url": "https://fr.wikipedia.org/wiki/Angkor"
+              }
+            }
+          },
+          {
+            "name": "Phnom Penh",
+            "population": {
+              "value": 10000,
+              "low": 3000,
+              "high": 20000,
+              "year": 1434,
+              "note": "Nouvelle capitale à date traditionnelle ; estimation très incertaine.",
+              "source": {
+                "label": "Wikipédia : Phnom Penh",
+                "url": "https://fr.wikipedia.org/wiki/Phnom_Penh"
+              }
+            }
+          }
+        ]
+      },
+      "economy": {
+        "resources": [
+          "Riz du Tonlé Sap et du Mékong",
+          "Poisson",
+          "Produits de la forêt",
+          "Commerce maritime en essor"
+        ],
+        "currency": "Pas de monnaie frappée : riz, tissu, métaux au poids ; Zhou Daguan décrit le troc.",
+        "taxation": "Redevances en nature, travail des domaines, tribut des campagnes.",
+        "trade": "Commerce avec la Chine des Yuan (tributs, ambassades), produits de la forêt et du Mékong ; le commerce se déplace vers le sud."
+      },
+      "army": {
+        "composition": "Fantassins, éléphants de guerre et barques ; armée moins nombreuse qu’au XIIe siècle.",
+        "recruitment": "Levée de paysans et de clients des grands.",
+        "famousUnits": [
+          "Défenseurs d’Angkor en 1431",
+          "Armées d’Ayutthaya (adversaire)"
+        ],
+        "innovations": [
+          "Éléphants de guerre",
+          "Défense de sièges autour d’Angkor"
+        ]
+      },
+      "politics": {
+        "regime": "Monarchie qui passe du devaraja au roi protecteur du bouddhisme theravada.",
+        "head": "Le roi (Jayavarman VIII, Indravarman III, Ponhea Yat…).",
+        "succession": "Instable : coup d’État de 1295 par un gendre, rivalités avec Ayutthaya.",
+        "institutions": "Cour, monastères, dignitaires ; tributs et ambassades en Chine des Yuan.",
+        "administration": "Provinces de plus en plus lâches face aux États thaïs.",
+        "law": "Droit royal ; justice par ordalies décrite par Zhou Daguan."
+      },
+      "society": {
+        "religions": [
+          "Bouddhisme theravada (de plus en plus dominant)",
+          "Shivaïsme (réaction de Jayavarman VIII)",
+          "Culte des ancêtres et des esprits",
+          "Brahmanisme de cour"
+        ],
+        "languages": [
+          "Khmer moyen",
+          "Sanskrit (jusqu’en 1327)",
+          "Pali"
+        ],
+        "structure": "Roi, moines, dignitaires, paysans libres, artisans, esclaves (dont des captifs des montagnes).",
+        "women": "Zhou Daguan note que les femmes tiennent les marchés et gèrent le commerce de détail."
+      },
+      "culture": {
+        "inventions": [
+          "Le riz à plusieurs récoltes (décrit en 1296)",
+          "La transition du sanskrit au pali"
+        ],
+        "works": [
+          "Mémoire de Zhou Daguan",
+          "Dernière inscription en sanskrit (1327)"
+        ],
+        "scholars": [
+          "Zhou Daguan, témoin chinois",
+          "Moines theravada pali"
+        ]
+      },
+      "infrastructure": {
+        "summary": "Réseau hydraulique d’Angkor fragilisé par sécheresses et crues ; routes et haltes de l’époque précédente toujours utilisées."
+      },
+      "legacy": "Le royaume quitte Angkor mais ne disparaît pas : il se recentre sur Phnom Penh, et le bouddhisme theravada devient la religion nationale."
+    }
+  ]
+}

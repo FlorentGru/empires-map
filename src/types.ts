@@ -286,7 +286,10 @@ export type Faction =
   | 'nubiens'
   | 'peuples-de-la-mer'
   | 'assyriens'
-  | 'ourartiens';
+  | 'ourartiens'
+  | 'khmers'
+  | 'chams'
+  | 'siamois';
 
 export const FACTIONS: Faction[] = [
   'romains',
@@ -394,6 +397,9 @@ export const FACTIONS: Faction[] = [
   'peuples-de-la-mer',
   'assyriens',
   'ourartiens',
+  'khmers',
+  'chams',
+  'siamois',
 ];
 
 export type Archetype =
@@ -459,7 +465,8 @@ export type Archetype =
   // Égypte pharaonique
   | 'pharaon'
   | 'reine-egyptienne'
-  | 'roi-assyrien';
+  | 'roi-assyrien'
+  | 'roi-khmer';
 
 export const ARCHETYPES: Archetype[] = [
   'senateur',
@@ -512,6 +519,7 @@ export const ARCHETYPES: Archetype[] = [
   'pharaon',
   'reine-egyptienne',
   'roi-assyrien',
+  'roi-khmer',
 ];
 
 export interface ArmyMove {

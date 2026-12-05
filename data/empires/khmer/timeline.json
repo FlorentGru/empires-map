@@ -1,0 +1,1641 @@
+{
+  "id": "khmer",
+  "name": "Empire khmer",
+  "color": "#7a8f2a",
+  "start": 802,
+  "end": 1431,
+  "description": "L’Empire khmer naît vers 802, quand Jayavarman II se fait proclamer roi universel sur le Phnom Kulen, au Cambodge. Ses rois bâtissent Angkor, avec ses grands réservoirs d’eau et ses temples-montagnes, dont Angkor Vat. Il atteint son sommet vers 1200 sous Jayavarman VII, qui domine le bassin du Ménam et même le Champa. Il décline ensuite face aux royaumes thaïs, et Angkor est abandonnée comme capitale vers 1431. La chronologie repose sur des inscriptions et reste discutée : les dates sont souvent traditionnelles.",
+  "view": {
+    "center": [
+      104,
+      13.5
+    ],
+    "zoom": 4.5
+  },
+  "bounds": [
+    [
+      92,
+      2
+    ],
+    [
+      118,
+      26
+    ]
+  ],
+  "apogee": {
+    "stepId": "champa-1203",
+    "note": "Vers 1203, après la conquête du Champa, Jayavarman VII domine le Cambodge, le bassin du Ménam, le Laos du Sud et la côte de l’Annam, du delta du Mékong à Vijaya. Le contrôle de la péninsule malaise est discuté, et la tutelle du Champa reste militaire et fragile : elle s’achève en 1220."
+  },
+  "periods": [
+    {
+      "id": "fondation",
+      "name": "La fondation : du Phnom Kulen à Roluos",
+      "start": 802,
+      "end": 889,
+      "color": "#c5d38a",
+      "summary": "Jayavarman II se fait consacrer roi universel sur le Phnom Kulen vers 802. Ses successeurs, dont Indravarman Ier, fixent la capitale à Roluos et inventent le modèle khmer : un temple-montagne en grès et un grand réservoir d’eau."
+    },
+    {
+      "id": "yashodharapura",
+      "name": "Yashodharapura et Koh Ker",
+      "start": 889,
+      "end": 1002,
+      "color": "#e3cf8f",
+      "summary": "Yashovarman Ier fonde Yashodharapura, la première Angkor. Une parenthèse à Koh Ker sous Jayavarman IV précède le retour de la capitale sous Rajendravarman II, puis un règne calme, celui de Jayavarman V, et la guerre civile de 1002."
+    },
+    {
+      "id": "apogee",
+      "name": "L’apogée : de Suryavarman Ier à Jayavarman VII",
+      "start": 1002,
+      "end": 1220,
+      "color": "#8fb36a",
+      "summary": "Suryavarman Ier étend le royaume vers le Ménam. Suryavarman II bâtit Angkor Vat. Après le sac d’Angkor par les Chams en 1177, Jayavarman VII libère le pays, reconstruit tout et conquiert le Champa."
+    },
+    {
+      "id": "declin",
+      "name": "Le déclin et l’abandon d’Angkor",
+      "start": 1220,
+      "end": 1431,
+      "color": "#b9a58c",
+      "summary": "Le Champa se libère et les Thaïs de Sukhothaï puis d’Ayutthaya prennent le bassin du Ménam. Le bouddhisme theravada s’impose. Après la prise d’Angkor par Ayutthaya vers 1431, le roi se replie sur Phnom Penh."
+    }
+  ],
+  "steps": [
+    {
+      "id": "phnom-kulen-802",
+      "year": 802,
+      "title": "Jayavarman II se proclame souverain universel au Phnom Kulen",
+      "type": "fondation",
+      "location": [
+        104.19,
+        13.58
+      ],
+      "zoom": 6,
+      "summary": "Vers 802, Jayavarman II se fait consacrer « roi universel » sur le Phnom Kulen, colline sacrée au nord d’Angkor. Selon une inscription tardive, il rompt alors toute dépendance envers « Java ».",
+      "details": "Avant 802, le pays khmer est morcelé en petites principautés héritées du **Chenla**, nom chinois des anciens États khmers. Un prince, **Jayavarman II**, revient d’un séjour « à Java », mot que les historiens lisent comme les îles de la Sonde, ou peut-être le Champa : on en débat toujours. Il rallie ou soumet ses voisins l’un après l’autre.\n\nVers **802**, il se fait consacrer sur le **Phnom Kulen**, plateau de grès sacré au nord-est de la future Angkor, où il établit **Mahendraparvata**, « la montagne du grand Indra ». Un brahmane, **Hiranyadama**, y célèbre un rite qui fait de lui un **chakravartin** (souverain universel) et proclame le pays indépendant de « Java ». Le culte du **devaraja**, que l’on traduit par « dieu-roi » (le sens exact est discuté), lie désormais le roi au dieu Shiva.\n\nTout cela nous est connu par une seule source, l’**inscription de Sdok Kak Thom**, gravée en 1052, plus de deux siècles après les faits. La date de 802 est donc **traditionnelle**. Des relevés laser par avion (lidar, 2012) ont révélé une vraie ville sur le Kulen, mais Jayavarman II a séjourné en plusieurs lieux avant de mourir en 835 à **Hariharalaya**.",
+      "consequences": [
+        "Un royaume khmer unifié et indépendant émerge autour du Tonlé Sap, le grand lac du Cambodge.",
+        "Le culte du devaraja fonde la légitimité des rois khmers pour six siècles.",
+        "Le Phnom Kulen devient une montagne sacrée et la carrière de grès des futurs temples.",
+        "La capitale descend ensuite vers Hariharalaya, au sud-est d’Angkor."
+      ],
+      "territory": "phnom-kulen-802",
+      "territoryNote": "Vers 802, le royaume se limite à une partie du Cambodge actuel : le pourtour du Tonlé Sap (Siem Reap, Kompong Thom, Battambang) autour du Phnom Kulen, avec le Mékong moyen (Kratié, Stung Treng) ; ses limites exactes sont incertaines. Le Laos du Sud (Wat Phou) et le delta du Mékong (ancien Funan) ne sont pas encore réellement tenus. Voisins : Champa à l’est (côte de l’Annam, indépendant), principautés mônes de Dvaravati à l’ouest (bassin du Ménam, indépendantes), Srivijaya et Java au sud par la mer, royaume de Nanzhao au nord (Yunnan).",
+      "sources": [
+        {
+          "label": "Wikipédia — Jayavarman II",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_II"
+        },
+        {
+          "label": "Wikipédia — Phnom Kulen",
+          "url": "https://fr.wikipedia.org/wiki/Phnom_Kulen"
+        },
+        {
+          "label": "Wikipédia — Empire khmer",
+          "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jayavarman II",
+          "role": "Fondateur du royaume d’Angkor (vers 802-835)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Roi universel, libéré de toute dépendance envers Java (selon l’inscription de Sdok Kak Thom)",
+          "person": "jayavarman-ii"
+        },
+        {
+          "name": "Hiranyadama",
+          "role": "Brahmane qui célèbre le rite",
+          "faction": "khmers",
+          "archetype": "sage",
+          "quote": "Le rite qui fait un roi universel (formule libre)",
+          "position": [
+            104.17,
+            13.56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roluos-877",
+      "year": 877,
+      "title": "Indravarman Ier à Hariharalaya : le Bakong et le premier grand baray",
+      "type": "fondation",
+      "location": [
+        103.97,
+        13.34
+      ],
+      "zoom": 6,
+      "summary": "De 877 à 889, Indravarman Ier fait de Hariharalaya (Roluos) une capitale. Il creuse l’Indratataka, un immense réservoir, et bâtit le Bakong, premier grand temple de grès.",
+      "details": "**Indravarman Ier** monte sur le trône en **877**, sans lien clair avec Jayavarman II (peut-être par sa mère). Il s’installe à **Hariharalaya**, aujourd’hui **Roluos**, à une quinzaine de kilomètres au sud-est de Siem Reap.\n\nSon premier chantier est l’**Indratataka**, un **baray**, c’est-à-dire un grand bassin de retenue d’eau, de **3,8 km sur 0,8 km**, alimenté par la rivière de Roluos. Sert-il à irriguer les rizières, à marquer le pouvoir du roi, ou aux deux ? Les historiens ne tranchent pas. Une inscription du roi se vante en tout cas d’avoir fait creuser et bâtir plus que ses prédécesseurs.\n\nVient ensuite la pierre. En **879**, il consacre **Preah Ko**, six tours de brique dédiées à ses ancêtres. En **881**, il inaugure le **Bakong**, pyramide à cinq gradins en grès, entourée de huit tours et d’un fossé. Ce « temple-montagne » représente le mont Meru, séjour des dieux dans la tradition hindoue, et abrite le linga (symbole de Shiva) du roi. Des éléphants de pierre gardent les angles.\n\nIndravarman Ier meurt vers 889. Le modèle est posé : un roi, une montagne de pierre, un réservoir.",
+      "consequences": [
+        "Le royaume tient le Cambodge central et nord-ouest, avec une capitale stable à Hariharalaya.",
+        "L’eau devient l’outil du pouvoir : le baray lie le roi aux paysans et aux rizières.",
+        "Le temple-montagne en grès devient le modèle de tous les grands temples d’Angkor.",
+        "Le roi s’affirme à la tête d’un système fondé sur le devaraja."
+      ],
+      "territory": "roluos-877",
+      "territoryNote": "Vers 877-889, le royaume couvre le Cambodge central et nord-ouest (Siem Reap, Kompong Thom, Battambang), le Mékong moyen (Kratié) et sans doute le Laos du Sud (Wat Phou) en simple tutelle. Le delta du Mékong et le sud du Cambodge (Takeo) restent mal tenus. Voisins : Champa à l’est (côte de l’Annam, dynastie d’Indrapura depuis 875, indépendant), principautés mônes de Dvaravati et de Lavo à l’ouest (bassin du Ménam, indépendantes), Srivijaya et Java au sud et en mer.",
+      "sources": [
+        {
+          "label": "Wikipédia — Roluos",
+          "url": "https://fr.wikipedia.org/wiki/Roluos"
+        },
+        {
+          "label": "Wikipédia — Bakong",
+          "url": "https://fr.wikipedia.org/wiki/Bakong"
+        },
+        {
+          "label": "Wikipédia — Indravarman Ier",
+          "url": "https://fr.wikipedia.org/wiki/Indravarman_Ier"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Indravarman Ier",
+          "role": "Roi d’Angkor (877-vers 889)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Un roi, une montagne de pierre, un réservoir (formule libre)",
+          "person": "indravarman-i"
+        }
+      ]
+    },
+    {
+      "id": "yashodharapura-889",
+      "year": 889,
+      "title": "Yashovarman Ier fonde Yashodharapura et le Phnom Bakheng",
+      "type": "fondation",
+      "location": [
+        103.86,
+        13.433
+      ],
+      "zoom": 6,
+      "summary": "En 889, Yashovarman Ier fonde Yashodharapura, la première cité d’Angkor, centrée sur le Phnom Bakheng. Il creuse un baray de 7,5 km de long, le Yashodharatataka.",
+      "details": "À la mort d’Indravarman Ier, son fils **Yashovarman Ier** (889-vers 910) quitte Hariharalaya. Il fonde **Yashodharapura**, « la ville qui porte la gloire », au nord du Roluos : c’est le premier site de ce que l’on appelle aujourd’hui **Angkor**, du sanskrit *nagara*, « la ville ».\n\nAu centre, il fait élever le **Phnom Bakheng** sur une colline naturelle : un temple-montagne de cinq gradins et de **108 tours** en grès et en latérite (une pierre rougeâtre et poreuse), qui domine la plaine. Il y place son linga royal. À l’est, il fait creuser le **Yashodharatataka**, ou baray oriental, de **7,5 km sur 1,8 km**, bien plus grand que celui de son père.\n\nIl fonde aussi une centaine d’**ashrams** (ermitages) dans le royaume, selon ses inscriptions, gravées en sanskrit et en khmer. Cet aménagement du pays est aussi une façon d’asseoir son autorité.\n\nLa chronologie précise de ses travaux n’est pas établie : on les date de **889 à 900** environ.",
+      "consequences": [
+        "Angkor devient le centre du pays pour plus de cinq siècles (avec une interruption à Koh Ker).",
+        "Le baray oriental fixe le plan d’une ville organisée autour d’un temple-montagne et d’un grand réservoir.",
+        "Des ashrams et des fondations maillent le royaume et diffusent le pouvoir royal.",
+        "À sa mort, ses fils sont trop faibles pour garder l’unité du pays."
+      ],
+      "territory": "yashodharapura-889",
+      "territoryNote": "Vers 889-910, le royaume couvre le Cambodge central et occidental (Siem Reap, Battambang, Kompong Thom), le Mékong moyen et, selon certaines inscriptions, le Laos du Sud (Wat Phou) ; une présence sur la marge sud du plateau de Khorat est possible mais incertaine. Voisins : Champa (Indrapura, côte de l’Annam, indépendant), principautés mônes de Lavo et de Dvaravati (bassin du Ménam, indépendantes), Haripunjaya (royaume môn de Lamphun, au nord), Srivijaya (Sumatra) et Java.",
+      "sources": [
+        {
+          "label": "Wikipédia — Yasovarman Ier",
+          "url": "https://fr.wikipedia.org/wiki/Yasovarman_Ier"
+        },
+        {
+          "label": "Wikipédia — Phnom Bakheng",
+          "url": "https://fr.wikipedia.org/wiki/Phnom_Bakheng"
+        },
+        {
+          "label": "Wikipédia — Angkor",
+          "url": "https://fr.wikipedia.org/wiki/Angkor"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Yashovarman Ier",
+          "role": "Fondateur de Yashodharapura (889-vers 910)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "La ville qui porte la gloire (sens de Yashodharapura)",
+          "person": "yashovarman-i"
+        }
+      ]
+    },
+    {
+      "id": "koh-ker-928",
+      "year": 928,
+      "title": "Jayavarman IV fonde une capitale rivale à Koh Ker",
+      "type": "fondation",
+      "location": [
+        104.54,
+        13.78
+      ],
+      "zoom": 6,
+      "summary": "En 928, Jayavarman IV s’empare du pouvoir et installe sa cour à Koh Ker, à 100 km d’Angkor. Pendant une quinzaine d’années, le royaume est gouverné depuis cette cité de pierre.",
+      "details": "Après la mort de Yashovarman Ier, ses deux fils, **Harshavarman Ier** puis **Ishanavarman II**, règnent brièvement. En **928**, un prince apparenté par alliance à la famille royale, **Jayavarman IV**, prend le trône. Il ne s’installe pas à Yashodharapura, mais à **Chok Gargyar**, aujourd’hui **Koh Ker**, à une centaine de kilomètres au nord-est, dans une plaine boisée.\n\nPourquoi ce déménagement ? Les historiens avancent une volonté de rompre avec la lignée rivale, le désir de contrôler une région de carrières de grès, ou un projet religieux : aucune de ces explications n’est prouvée. Le fait est que, en moins de vingt ans, des dizaines de temples y sortent de terre.\n\nLe plus spectaculaire est **Prasat Thom**, une pyramide à sept gradins d’environ **36 mètres**, la plus haute construite par les Khmers avant Angkor Vat. Elle abritait un immense linga, le **Tribhuvaneshvara**. Un grand baray, le Rahal, complétait la ville. On y a retrouvé de grandes statues de lutteurs en grès.\n\nJayavarman IV règne jusqu’en 941. Son fils **Harshavarman II** lui succède, mais ne tient que trois ans.",
+      "consequences": [
+        "Le centre du pouvoir quitte Angkor pour le nord-est, loin du Tonlé Sap, pendant près de vingt ans.",
+        "Koh Ker devient un chantier colossal, avec la pyramide Prasat Thom.",
+        "L’unité du royaume tient, mais la famille régnante reste contestée.",
+        "Le retour à Yashodharapura après 944 est facilité par ce court épisode."
+      ],
+      "territory": "koh-ker-928",
+      "territoryNote": "Vers 928-941, le royaume couvre le Cambodge central et nord (Siem Reap, Preah Vihear, Kompong Thom, Battambang), le Mékong moyen et, selon les inscriptions, la marge sud du plateau de Khorat (Surin, Buriram) ainsi que le Laos du Sud (Wat Phou). Les limites exactes restent débattues. Voisins : Champa (Indrapura, côte de l’Annam, indépendant), principautés mônes de Lavo (Lopburi) et de Dvaravati (bassin du Ménam, indépendantes), Haripunjaya (royaume môn de Lamphun, au nord), Srivijaya au sud.",
+      "sources": [
+        {
+          "label": "Wikipédia — Koh Ker",
+          "url": "https://fr.wikipedia.org/wiki/Koh_Ker"
+        },
+        {
+          "label": "Wikipédia — Jayavarman IV",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_IV"
+        },
+        {
+          "label": "Wikipédia — Empire khmer",
+          "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jayavarman IV",
+          "role": "Roi de Koh Ker (928-941)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Le roi bâtit sa montagne ailleurs (formule libre)"
+        }
+      ]
+    },
+    {
+      "id": "angkor-retour-944",
+      "year": 944,
+      "title": "Rajendravarman ramène la capitale à Angkor, guerre contre le Champa",
+      "type": "politique",
+      "location": [
+        103.9,
+        13.43
+      ],
+      "zoom": 6,
+      "summary": "Vers 944, Rajendravarman II rétablit la capitale à Yashodharapura. Il y bâtit l’Est Mébon et le Pre Rup, et lance une expédition contre le Champa en 950.",
+      "details": "**Harshavarman II**, fils de Jayavarman IV, meurt en 944. Un prince de la lignée royale, **Rajendravarman II**, prend le pouvoir et ramène la capitale à **Yashodharapura** : c’est la fin de Koh Ker.\n\nOn lui doit deux grands temples-montagnes. L’**Est Mébon** (952) se dresse sur une île artificielle au milieu du baray oriental, avec des éléphants de pierre à chaque angle. Le **Pre Rup** (961) est une pyramide de grès et de latérite dédiée à ses ancêtres. Son nom moderne signifie « tourner le corps » et vient d’un rite de crémation qu’on ne retrouve pas dans les textes anciens : le sens d’origine reste incertain.\n\nLe roi mène aussi la guerre. Vers **950**, une armée khmère atteint le Champa, royaume des Chams, peuple de langue austronésienne qui tenait la côte du Vietnam actuel. Les Khmers pillent le sanctuaire de **Po Nagar**, près de Nha Trang, et emportent une statue d’or de la déesse. Les Chams la remplacent en **965** par une statue de pierre. L’expédition est un raid, pas une conquête.\n\nRajendravarman II règne jusqu’en 968. Son règne marque le retour au calme.",
+      "consequences": [
+        "Angkor redevient définitivement la capitale, jusqu’à la fin du royaume.",
+        "L’Est Mébon et le Pre Rup font de la zone d’Angkor un ensemble de temples sur un plan monumental.",
+        "La guerre contre le Champa ouvre un conflit qui durera trois siècles.",
+        "Le royaume garde son étendue ; aucune conquête durable n’est faite sur le Champa."
+      ],
+      "territory": "angkor-retour-944",
+      "territoryNote": "Vers 944-968, le royaume couvre le Cambodge (Siem Reap, Battambang, Kompong Thom, Preah Vihear, Mékong moyen), le Laos du Sud (Wat Phou) et la marge sud du plateau de Khorat (Surin, Buriram). Le raid de 950 sur le Champa (Nha Trang) ne laisse aucune occupation. Voisins : Champa (Indrapura puis Vijaya, côte de l’Annam, indépendant), Lavo (Lopburi, principauté mône, indépendante mais proche des Khmers), Dvaravati (bassin du Ménam), Haripunjaya (Lamphun, au nord), Dai Co Viet (premier État vietnamien indépendant, en 968).",
+      "sources": [
+        {
+          "label": "Wikipédia — Rajendravarman II",
+          "url": "https://fr.wikipedia.org/wiki/Rajendravarman_II"
+        },
+        {
+          "label": "Wikipédia — Pre Rup",
+          "url": "https://fr.wikipedia.org/wiki/Pre_Rup"
+        },
+        {
+          "label": "Wikipédia — Champā",
+          "url": "https://fr.wikipedia.org/wiki/Champa"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Rajendravarman II",
+          "role": "Roi d’Angkor (944-968)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Revenir à la ville qui porte la gloire (formule libre)",
+          "person": "rajendravarman-ii"
+        }
+      ]
+    },
+    {
+      "id": "banteay-srei-967",
+      "year": 967,
+      "title": "Banteay Srei, le temple rose d’un brahmane",
+      "type": "fondation",
+      "location": [
+        103.96,
+        13.6
+      ],
+      "zoom": 6,
+      "summary": "En 967, le brahmane Yajnavaraha, conseiller du roi, consacre le Banteay Srei, petit temple de grès rose couvert de sculptures. C’est l’un des rares grands temples bâtis par un non-roi.",
+      "details": "Au Xe siècle, le pouvoir des rois khmers repose sur les brahmanes, prêtres qui célèbrent les rites hindous. L’un d’eux, **Yajnavaraha**, petit-fils d’un roi (Harshavarman Ier) et précepteur du futur **Jayavarman V**, obtient le droit de bâtir un temple à une vingtaine de kilomètres au nord d’Angkor : **Isvarapura**, aujourd’hui **Banteay Srei**, « la citadelle des femmes » ou « de la beauté ».\n\nLe site est consacré en **967**, sous Rajendravarman II. Il est tout en **grès rose**, une pierre fine qui permet une sculpture exceptionnelle : linteaux couverts de feuillages, frontons qui racontent l’*Râmâyana* (l’épopée indienne) et des gardiens à tête d’animal. Il est minuscule à côté des temples royaux, mais d’une délicatesse inégalée.\n\nEn 968, **Jayavarman V**, encore enfant, devient roi. Il règne jusqu’en 1001, dans une relative paix, et son entourage de brahmanes pèse sur la politique. Le site est redécouvert par les Français en 1914. En 1923, l’écrivain **André Malraux** y prélève des blocs sculptés ; l’affaire, jugée en 1924, le rendra célèbre.",
+      "consequences": [
+        "Banteay Srei prouve que des dignitaires non royaux peuvent bâtir de grands temples.",
+        "La sculpture khmère atteint un sommet de finesse, avec le grès rose.",
+        "Jayavarman V succède dans un pays calme à partir de 968.",
+        "À sa mort en 1001, une guerre de succession s’ouvre : elle prépare l’arrivée de Suryavarman Ier."
+      ],
+      "territory": "banteay-srei-967",
+      "territoryNote": "Vers 967-1001, le royaume couvre le Cambodge (Siem Reap, Preah Vihear, Battambang, Kompong Thom), le Laos du Sud (Wat Phou) et la marge sud du plateau de Khorat (Surin, Buriram) ; ces limites ne changent guère sous Jayavarman V. Voisins : Champa (Indrapura, côte de l’Annam, indépendant), Dai Co Viet (premier État vietnamien indépendant, depuis 968), Lavo (Lopburi, principauté mône, indépendante), Haripunjaya (Lamphun, au nord), Pagan (petit État de Birmanie centrale, en formation).",
+      "sources": [
+        {
+          "label": "Wikipédia — Banteay Srei",
+          "url": "https://fr.wikipedia.org/wiki/Banteay_Srei"
+        },
+        {
+          "label": "Wikipédia — Jayavarman V",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_V"
+        },
+        {
+          "label": "UNESCO — Angkor",
+          "url": "https://whc.unesco.org/fr/list/668"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Yajnavaraha",
+          "role": "Brahmane, précepteur du roi et fondateur de Banteay Srei",
+          "faction": "khmers",
+          "archetype": "sage",
+          "quote": "La beauté dans le grès rose (formule libre)",
+          "person": "yajnavaraha"
+        }
+      ]
+    },
+    {
+      "id": "suryavarman-i-1002",
+      "year": 1002,
+      "title": "Suryavarman Ier prend le trône et s’étend vers le bassin du Ménam",
+      "type": "politique",
+      "location": [
+        100.91,
+        14.8
+      ],
+      "zoom": 5,
+      "summary": "De 1002 à 1010, Suryavarman Ier s’impose par la guerre civile, puis étend le royaume vers l’ouest. Lopburi, dans le bassin du Ménam, passe sous contrôle khmer.",
+      "details": "À la mort de **Jayavarman V** en 1001, deux rois se disputent Angkor. **Suryavarman Ier** se proclame roi en **1002**, à l’ouest du pays. L’origine de ce prince est discutée : certains historiens y voient un étranger venu de la péninsule malaise, d’autres un prince khmer d’une branche éloignée. Il ne l’emporte qu’en **1010**, après huit ans de guerre contre son rival **Jayaviravarman**.\n\nUne fois vainqueur, il consolide son pouvoir. Il exige des dignitaires un serment de fidélité, gravé dans la pierre. Il s’appuie sur des brahmanes comme sur des bouddhistes : il est lui-même d’inspiration bouddhique. Et il agrandit le royaume vers l’ouest. Des inscriptions et des temples (dont **Phimai**, dans le nord-est de la Thaïlande actuelle) attestent sa mainmise sur le plateau de Khorat et sur **Lopburi** (Lavo), place forte des Mônes, un peuple de langue môn-khmère établi dans le bassin du Ménam. La date exacte de ces conquêtes reste incertaine.\n\nUne inscription chola indique qu’il envoie un char en cadeau au roi chola de l’Inde du Sud, **Rajendra Ier**, mais la date (vers 1012-1020) est débattue. Il règne jusqu’en 1050.",
+      "consequences": [
+        "Les Khmers s’étendent vers l’ouest : Khorat, puis le bassin du Ménam central (Lopburi).",
+        "Le royaume sort de huit ans de guerre civile et se réorganise autour d’un serment royal.",
+        "Le bouddhisme et l’hindouisme coexistent à la cour sous Suryavarman Ier.",
+        "Angkor entre dans l’âge de la grande expansion territoriale."
+      ],
+      "territory": "suryavarman-i-1002",
+      "territoryNote": "Vers 1010-1050, le royaume couvre le Cambodge entier, le Laos du Sud (Wat Phou, Champassak), le plateau de Khorat (Phimai, Buriram, Surin) et, par conquête, le bassin du Ménam central autour de Lopburi (Lavo, anciens Mônes de Dvaravati). Sa suzeraineté sur la péninsule malaise (Tambralinga) est possible mais discutée. Voisins : Champa (Vijaya, côte de l’Annam, indépendant), Dai Viet (Thang Long, capitale depuis 1010, indépendant), Haripunjaya (royaume môn de Lamphun, au nord, indépendant), Pagan (Birmanie centrale, en expansion, à l’ouest).",
+      "sources": [
+        {
+          "label": "Wikipédia — Suryavarman Ier",
+          "url": "https://fr.wikipedia.org/wiki/Suryavarman_Ier"
+        },
+        {
+          "label": "Wikipédia — Lopburi",
+          "url": "https://fr.wikipedia.org/wiki/Lopburi"
+        },
+        {
+          "label": "Wikipédia — Empire khmer",
+          "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Suryavarman Ier",
+          "role": "Roi d’Angkor (1002-1050)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Le serment de fidélité du royaume (formule libre)",
+          "person": "suryavarman-i"
+        }
+      ]
+    },
+    {
+      "id": "baphuon-1060",
+      "year": 1060,
+      "title": "Le Baphuon et le baray occidental",
+      "type": "fondation",
+      "location": [
+        103.86,
+        13.443
+      ],
+      "zoom": 6,
+      "summary": "Vers 1060, Udayadityavarman II fait bâtir le Baphuon, pyramide de 35 m au cœur d’Angkor. Le baray occidental, long de 8 km, est creusé à la même époque.",
+      "details": "**Udayadityavarman II** (1050-1066) succède à son père Suryavarman Ier. Son règne est marqué par des révoltes, en particulier celle d’un chef nommé **Kamvau** (1065-1066), écrasée par le général **Sangrama**. Il laisse deux grands ouvrages.\n\nLe **Baphuon** (vers 1060) est un temple-montagne à cinq niveaux de **35 mètres** de haut, bâti pour le roi au centre de la ville de Yashodharapura. Au XVe ou XVIe siècle, on y ajoutera un immense Bouddha couché sur la façade ouest. Sa restauration est devenue célèbre : dans les années 1960, l’**École française d’Extrême-Orient** démonte pierre à pierre 300 000 blocs pour consolider l’édifice, mais les plans sont détruits pendant la guerre civile. Il faut près de quinze ans de travail à partir de 1995 pour le remonter. Il rouvre en 2011.\n\nLe **baray occidental** mesure **8 km sur 2,1 km** : c’est le plus grand réservoir d’Angkor. Les historiens datent sa construction du XIe siècle sans fixer son auteur (Suryavarman Ier ou son fils). En son centre, le **Mébon occidental** a livré les fragments d’un Vishnu couché en bronze de plusieurs mètres de long.",
+      "consequences": [
+        "Le centre d’Angkor se dote de son plus grand temple-montagne en grès, le Baphuon.",
+        "Le baray occidental fait de la ville un réservoir d’eau capable de nourrir une population immense.",
+        "Les révoltes contre le roi montrent que la dynastie reste fragile.",
+        "La restauration moderne du Baphuon devient un modèle de reconstruction patrimoniale."
+      ],
+      "territory": "baphuon-1060",
+      "territoryNote": "Vers 1060, l’empire garde l’extension de Suryavarman Ier : Cambodge entier, Laos du Sud (Wat Phou), plateau de Khorat (Phimai, Buriram) et bassin du Ménam central (Lopburi), avec une domination sur la péninsule malaise (Tambralinga) incertaine. Quelques régions se révoltent (Kamvau, 1065). Voisins : Champa (Vijaya, côte de l’Annam, indépendant), Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, à l’ouest, a pris Thaton en 1057 et la côte de Tenasserim), Haripunjaya (Lamphun, royaume môn au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Baphuon",
+          "url": "https://fr.wikipedia.org/wiki/Baphuon"
+        },
+        {
+          "label": "Wikipédia — Baray occidental",
+          "url": "https://fr.wikipedia.org/wiki/Baray_occidental"
+        },
+        {
+          "label": "UNESCO — Angkor",
+          "url": "https://whc.unesco.org/fr/list/668"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Udayadityavarman II",
+          "role": "Roi d’Angkor (1050-1066)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Une montagne d’or au centre de la ville (formule libre)"
+        },
+        {
+          "name": "Sangrama",
+          "role": "Général qui écrase la révolte de Kamvau",
+          "faction": "khmers",
+          "archetype": "general",
+          "quote": "Un général fidèle au roi (formule libre)",
+          "position": [
+            103.9,
+            13.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suryavarman-ii-1113",
+      "year": 1113,
+      "title": "Suryavarman II monte sur le trône",
+      "type": "politique",
+      "location": [
+        103.87,
+        13.44
+      ],
+      "zoom": 6,
+      "summary": "En 1113, Suryavarman II s’empare du trône d’Angkor après une lutte contre un rival. Il reprend la politique d’expansion et envoie des ambassades en Chine.",
+      "details": "En **1113**, **Suryavarman II** monte sur le trône. Selon les inscriptions et la tradition qu’illustre un bas-relief d’**Angkor Vat**, il aurait affronté en combat singulier un autre prétendant, probablement **Dharanindravarman Ier** ou son héritier, et lui aurait sauté sur son éléphant « comme Garuda sur un serpent », l’oiseau-monture du dieu Vishnu. Le récit est celui d’un panégyrique royal : on ne sait pas exactement ce qui s’est passé.\n\nLe nouveau roi est un fervent de **Vishnu**, dieu que l’hindouisme place parmi ses divinités principales, et non de Shiva comme ses prédécesseurs. Il lance le chantier qui deviendra **Angkor Vat**, vers 1113.\n\nSa politique extérieure est offensive. Il envoie en **1116** une ambassade à la cour des Song, en Chine, qui reconnaît son rang. D’autres missions suivent en 1120 et en 1129. Il lance aussi plusieurs campagnes contre l’est : contre le **Dai Viet** (le royaume des Viêts, au nord de l’actuel Vietnam) et contre le **Champa**.\n\nSon règne dure environ trente-sept ans, jusqu’en 1150. On ne connaît pas sa mort avec certitude.",
+      "consequences": [
+        "Un roi vishnouite s’impose et lance la construction d’Angkor Vat.",
+        "Le royaume est reconnu par la Chine des Song, par des ambassades régulières.",
+        "L’effort de guerre se tourne vers l’est, contre le Dai Viet et le Champa.",
+        "La dynastie de Mahidharapura prend le contrôle du pays pour plusieurs décennies."
+      ],
+      "territory": "suryavarman-ii-1113",
+      "territoryNote": "Vers 1113, le royaume couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou, Champassak), le plateau de Khorat (Phimai) et le bassin du Ménam central (Lopburi) ; sa domination sur la péninsule malaise est discutée. Voisins : Champa (Vijaya, côte de l’Annam, indépendant), Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, royaume d’Alaungsithu, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord), Song du Sud (Chine, relations diplomatiques).",
+      "sources": [
+        {
+          "label": "Wikipédia — Suryavarman II",
+          "url": "https://fr.wikipedia.org/wiki/Suryavarman_II"
+        },
+        {
+          "label": "Wikipédia — Angkor Vat",
+          "url": "https://fr.wikipedia.org/wiki/Angkor_Vat"
+        },
+        {
+          "label": "Wikipédia — Histoire du Cambodge",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_du_Cambodge"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Suryavarman II",
+          "role": "Roi d’Angkor (1113-vers 1150)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Comme Garuda sur un serpent (selon les inscriptions du règne)",
+          "person": "suryavarman-ii"
+        }
+      ]
+    },
+    {
+      "id": "dai-viet-1128",
+      "year": 1128,
+      "title": "Suryavarman II attaque le Dai Viet à Nghe An",
+      "type": "bataille",
+      "location": [
+        105.7,
+        18.68
+      ],
+      "zoom": 5.5,
+      "summary": "En 1128, une armée khmère envahit la province de Nghe An, au Dai Viet. Les annales vietnamiennes disent qu’elle est repoussée ; des offensives suivent en 1132, avec l’aide du Champa.",
+      "details": "Le **Dai Viet** (littéralement « grand pays des Viêts ») est alors gouverné par la dynastie des **Ly**, depuis **Thang Long**, l’actuelle Hanoï. Sa province méridionale, **Nghe An**, est la zone la plus facile à atteindre pour une armée venue du Mékong : les Khmers y arrivent par le Laos actuel, en traversant les montagnes de la chaîne annamitique.\n\nEn **1128**, selon les annales vietnamiennes (*Dai Viet su ky toan thu*, écrites bien plus tard), **20 000** soldats khmers envahissent Nghe An. Les chiffres des chroniques médiévales sont à prendre avec prudence. L’armée est repoussée par les forces du roi **Ly Than Ton**. En **1132**, Suryavarman II revient, cette fois avec l’appui du roi du **Champa**. Nghe An est pillée mais les Khmers ne gardent rien.\n\nLes attaques reprennent en **1138**, sans résultat. Suryavarman II tente aussi de se faire reconnaître comme suzerain par le Dai Viet : sans succès. Le conflit se déplace alors vers le sud, contre le Champa.",
+      "consequences": [
+        "La frontière du Dai Viet reste inchangée : les Khmers n’obtiennent ni territoire ni tribut.",
+        "Une alliance khmère et chame contre le Dai Viet apparaît en 1132, avant de se retourner.",
+        "Les armées khmères pillent les provinces du centre du Vietnam actuel mais ne les occupent pas.",
+        "Suryavarman II se tourne ensuite contre le Champa, plus faible."
+      ],
+      "territory": "dai-viet-1128",
+      "territoryNote": "Vers 1128-1138, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat et le bassin du Ménam central (Lopburi) ; les raids vers le Dai Viet ne laissent aucune occupation. Voisins : Dai Viet (Thang Long, indépendant, sous les Ly, repousse les attaques), Champa (Vijaya, côte de l’Annam, allié des Khmers en 1132), Pagan (Birmanie, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Dai Viet",
+          "url": "https://fr.wikipedia.org/wiki/Dai_Viet"
+        },
+        {
+          "label": "Wikipédia — Suryavarman II",
+          "url": "https://fr.wikipedia.org/wiki/Suryavarman_II"
+        },
+        {
+          "label": "Wikipédia — Lý Thần Tông",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%BD_Th%E1%BA%A7n_T%C3%B4ng"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Royaume d’Angkor de Suryavarman II",
+          "Dai Viet des Ly"
+        ],
+        "commanders": [
+          "Suryavarman II",
+          "Ly Than Ton (roi du Dai Viet)"
+        ],
+        "outcome": "Offensive khmère repoussée à Nghe An ; les raids de 1132 et 1138 n’apportent aucune conquête",
+        "forces": "Selon les annales vietnamiennes, 20 000 Khmers en 1128 (chiffre à prendre avec prudence)",
+        "losses": "Non connues ; les annales parlent de lourdes pertes khmères"
+      },
+      "armies": [
+        {
+          "side": "Armée de Suryavarman II",
+          "from": "Angkor",
+          "faction": "khmers",
+          "path": [
+            [
+              103.86,
+              13.41
+            ],
+            [
+              104.9,
+              14.3
+            ],
+            [
+              105.8,
+              15.7
+            ],
+            [
+              105.7,
+              17
+            ],
+            [
+              105.7,
+              18.68
+            ]
+          ],
+          "strength": 3
+        },
+        {
+          "side": "Armée du Dai Viet",
+          "from": "Thang Long",
+          "faction": "vietnamiens",
+          "path": [
+            [
+              105.85,
+              21.03
+            ],
+            [
+              105.8,
+              19.9
+            ],
+            [
+              105.7,
+              18.68
+            ]
+          ],
+          "strength": 2,
+          "winner": true
+        },
+        {
+          "side": "Contingent cham",
+          "from": "Vijaya",
+          "faction": "chams",
+          "path": [
+            [
+              109.05,
+              13.87
+            ],
+            [
+              108.5,
+              16
+            ],
+            [
+              106.9,
+              17.6
+            ],
+            [
+              105.7,
+              18.68
+            ]
+          ],
+          "strength": 1
+        }
+      ]
+    },
+    {
+      "id": "vijaya-1145",
+      "year": 1145,
+      "title": "Suryavarman II prend Vijaya, capitale du Champa",
+      "type": "bataille",
+      "location": [
+        109.05,
+        13.87
+      ],
+      "zoom": 5.5,
+      "summary": "En 1145, Suryavarman II envahit le Champa et prend Vijaya, sa capitale. Les Khmers y placent un roi à leur dévotion, mais le pays se libère dès 1149.",
+      "details": "Après l’échec contre le Dai Viet, **Suryavarman II** se retourne contre le **Champa**, royaume des **Chams**, peuple de langue austronésienne installé sur la côte du centre du Vietnam actuel. Son roi, **Jaya Indravarman III**, avait pourtant été son allié contre les Viêts en 1132 (selon les annales vietnamiennes).\n\nEn **1145**, selon les inscriptions chames et khmères, les Khmers entrent dans le Champa, prennent **Vijaya** (près de Quy Nhon, dans la province de Binh Dinh) et pillent ses temples. Le roi cham est vaincu. Suryavarman II installe sur le trône un prince cham favorable aux Khmers, qui gouverne à sa place. Le détail des événements varie d’une source à l’autre.\n\nLa domination est de courte durée. En **1149**, un autre prince cham, **Jaya Harivarman Ier**, chasse les Khmers et leur marionnette. Il réunifie le pays après plusieurs années de combats. Pendant ce temps, Suryavarman II tente en 1150 une dernière offensive contre le Dai Viet, qui échoue.\n\nLe Champa reste donc indépendant, mais il a connu pour la première fois l’occupation khmère. Le souvenir de 1145 pèsera sur les relations entre les deux royaumes jusqu’à la grande guerre de 1177.",
+      "consequences": [
+        "Vijaya, capitale du Champa, est pillée et tenue pendant quatre ans par les Khmers.",
+        "Le Champa du Nord est placé sous la tutelle d’un roi allié des Khmers jusqu’en 1149.",
+        "Jaya Harivarman Ier libère le pays et réunifie le Champa.",
+        "La rancune entre Chams et Khmers prépare l’attaque contre Angkor en 1177."
+      ],
+      "territory": "vijaya-1145",
+      "territoryNote": "En 1145-1149, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat, le bassin du Ménam central (Lopburi) et, par occupation provisoire, Vijaya et le nord du Champa (Binh Dinh) ; la péninsule malaise jusqu’à Grahi (Chaiya) est revendiquée, mais mal attestée. Voisins : Champa (royaume des Chams, sud tenu par des princes rivaux), Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, à l’ouest), Haripunjaya (Lamphun, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Champā",
+          "url": "https://fr.wikipedia.org/wiki/Champa"
+        },
+        {
+          "label": "Wikipédia — Suryavarman II",
+          "url": "https://fr.wikipedia.org/wiki/Suryavarman_II"
+        },
+        {
+          "label": "Wikipédia — Vijaya (Champā)",
+          "url": "https://fr.wikipedia.org/wiki/Vijaya_(Champa)"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Royaume d’Angkor de Suryavarman II",
+          "Champa de Jaya Indravarman III"
+        ],
+        "commanders": [
+          "Suryavarman II",
+          "Jaya Indravarman III"
+        ],
+        "outcome": "Victoire khmère : Vijaya prise en 1145, mais reprise par les Chams en 1149",
+        "forces": "Non connues ; les inscriptions ne donnent pas de chiffres fiables",
+        "losses": "Non connues ; temples et statues pillés à Vijaya"
+      },
+      "armies": [
+        {
+          "side": "Armée de Suryavarman II",
+          "from": "Angkor",
+          "faction": "khmers",
+          "path": [
+            [
+              103.86,
+              13.41
+            ],
+            [
+              105.7,
+              13.9
+            ],
+            [
+              107.4,
+              14.1
+            ],
+            [
+              108.4,
+              14
+            ],
+            [
+              109.05,
+              13.87
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée du Champa",
+          "from": "Panduranga",
+          "faction": "chams",
+          "path": [
+            [
+              108.98,
+              11.57
+            ],
+            [
+              109.1,
+              12.7
+            ],
+            [
+              109.05,
+              13.87
+            ]
+          ],
+          "strength": 2
+        }
+      ]
+    },
+    {
+      "id": "angkor-vat-1150",
+      "year": 1150,
+      "title": "Angkor Vat, la montagne de Vishnu",
+      "type": "fondation",
+      "location": [
+        103.867,
+        13.4125
+      ],
+      "zoom": 6,
+      "summary": "Vers 1150, le chantier ouvert par Suryavarman II s’achève : Angkor Vat, le plus grand temple de pierre du monde, dédié à Vishnu et peut-être tombeau du roi.",
+      "details": "**Angkor Vat** (« la ville-temple ») est bâti entre **1113 et 1150** environ. Il occupe un rectangle de **1,5 km sur 1,3 km**, entouré d’un fossé large de 190 mètres. Son sanctuaire central s’élève à **65 mètres**. Les cinq tours évoquent les cinq sommets du **mont Meru**, séjour des dieux de l’hindouisme, et tout l’édifice est un modèle de l’univers.\n\nContrairement à presque tous les autres temples khmers, il est tourné vers l’**ouest**, direction associée à la mort. C’est l’une des raisons pour laquelle beaucoup d’historiens pensent qu’il a servi de **tombeau** à Suryavarman II, appelé après sa mort **Paramavishnuloka**, « celui qui est allé au séjour suprême de Vishnu ». La question n’est pas tranchée.\n\nSes galeries portent des centaines de mètres de **bas-reliefs**. On y voit le *Mahabharata*, le Barattage de la mer de lait, l’enfer et le paradis. Un cortège historique montre le roi sur son éléphant, avec des soldats **syam**, souvent présentée comme la plus ancienne mention du mot « Siam ».\n\nÀ la différence de beaucoup d’autres, Angkor Vat ne fut jamais abandonné : devenu bouddhique, il resta entretenu par les moines. Il est inscrit à l’UNESCO depuis **1992**.",
+      "consequences": [
+        "Angkor Vat devient le symbole du Cambodge et le plus grand monument religieux du monde.",
+        "Les bas-reliefs racontent des épopées et des scènes d’histoire, avec des soldats « syam ».",
+        "La mort de Suryavarman II vers 1150 ouvre vingt-sept ans de troubles dynastiques.",
+        "Le temple, passé au bouddhisme, ne sera jamais abandonné."
+      ],
+      "territory": "angkor-vat-1150",
+      "territoryNote": "Vers 1150, après la perte de Vijaya (1149), le royaume couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat (Phimai) et le bassin du Ménam central (Lopburi) ; la péninsule malaise jusqu’à Grahi (Chaiya) est revendiquée, mais mal attestée. Voisins : Champa (Vijaya, côte de l’Annam, indépendant sous Jaya Harivarman Ier), Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, sous Alaungsithu, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord), Song du Sud (Chine, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Angkor Vat",
+          "url": "https://fr.wikipedia.org/wiki/Angkor_Vat"
+        },
+        {
+          "label": "Wikipédia — Suryavarman II",
+          "url": "https://fr.wikipedia.org/wiki/Suryavarman_II"
+        },
+        {
+          "label": "UNESCO — Angkor",
+          "url": "https://whc.unesco.org/fr/list/668"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Suryavarman II",
+          "role": "Roi bâtisseur d’Angkor Vat",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Celui qui est allé au séjour suprême de Vishnu (sens de Paramavishnuloka)",
+          "person": "suryavarman-ii"
+        }
+      ]
+    },
+    {
+      "id": "tonle-sap-1177",
+      "year": 1177,
+      "title": "Les Chams remontent le Mékong et saccagent Angkor",
+      "type": "bataille",
+      "location": [
+        103.86,
+        13.41
+      ],
+      "zoom": 5.5,
+      "summary": "En 1177, la flotte du roi cham Jaya Indravarman IV remonte le Mékong et le Tonlé Sap par surprise. Angkor est prise et pillée, et le roi khmer est tué.",
+      "details": "Après 1150, le royaume khmer s’enlise dans les querelles dynastiques. Le roi **Tribhuvanadityavarman** (règne vers 1165-1177), venu d’une lignée différente, est contesté. Au Champa, le roi **Jaya Indravarman IV** prépare sa revanche : les Khmers ont occupé Vijaya en 1145.\n\nEn **1177**, selon une chronique chinoise (le *Lingwai daida* de Zhou Qufei, écrit en 1178), la flotte chame traverse la mer de Chine, remonte le **Mékong**, puis la rivière du **Tonlé Sap** jusqu’au grand lac. Elle débarque près d’Angkor, dont la ville n’a alors pas de remparts : la cité tombe, le roi est tué et la ville est pillée. Les Chams y restent au moins quatre ans.\n\nUne bataille navale entre Chams et Khmers, sculptée au **Bayon**, est souvent associée à la reprise du pays. Les historiens débattent : certains pensent qu’elle date de 1177 (l’invasion), d’autres de la contre-attaque de **Jayavarman VII** vers 1181. Le relief montre des barques de combat chargées de soldats, des poissons et des scènes de vie.\n\nLa chute d’Angkor est un choc : à notre connaissance, la capitale n’avait jamais été prise par un voisin.",
+      "consequences": [
+        "Angkor est prise et pillée par une armée étrangère : c’est le plus grave choc de l’histoire du royaume.",
+        "Le roi Tribhuvanadityavarman est tué et le royaume est brisé ; les Chams occupent la région du Tonlé Sap.",
+        "Des rivaux se disputent le pouvoir dans un pays divisé.",
+        "La mémoire de la défaite, sculptée sur les murs du Bayon, nourrira la contre-attaque."
+      ],
+      "territory": "tonle-sap-1177",
+      "territoryNote": "Vers 1177, les Chams occupent Angkor et la région du Tonlé Sap ; le reste du royaume khmer (nord-est du Cambodge, plateau de Khorat, Laos du Sud autour de Wat Phou, bassin du Ménam central à Lopburi) n’est plus gouverné par un pouvoir unique. Le delta du Mékong et le sud passent sous contrôle chame ou local. Voisins : Champa (Vijaya, côte de l’Annam, agresseur, sous Jaya Indravarman IV), Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, à l’ouest, sous Narapatisithu), Haripunjaya (Lamphun, royaume môn, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Champā",
+          "url": "https://fr.wikipedia.org/wiki/Champa"
+        },
+        {
+          "label": "Wikipédia — Jayavarman VII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+        },
+        {
+          "label": "Wikipédia — Bayon",
+          "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Royaume d’Angkor de Tribhuvanadityavarman",
+          "Champa de Jaya Indravarman IV"
+        ],
+        "commanders": [
+          "Tribhuvanadityavarman",
+          "Jaya Indravarman IV"
+        ],
+        "outcome": "Victoire chame : Angkor est prise et pillée, le roi khmer est tué",
+        "forces": "Non connues ; l’attaque est une opération par surprise menée par une flotte",
+        "losses": "Non connues ; la ville est pillée et le roi tué"
+      },
+      "armies": [
+        {
+          "id": "chams-1177",
+          "side": "Flotte de Jaya Indravarman IV",
+          "from": "Vijaya",
+          "faction": "chams",
+          "path": [
+            [
+              109.05,
+              13.87
+            ],
+            [
+              109.4,
+              12
+            ],
+            [
+              106.7,
+              9.8
+            ],
+            [
+              104.9,
+              11.6
+            ],
+            [
+              104,
+              12.9
+            ],
+            [
+              103.86,
+              13.41
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Défenseurs khmers",
+          "from": "Tonlé Sap",
+          "faction": "khmers",
+          "path": [
+            [
+              104.3,
+              12.3
+            ],
+            [
+              104,
+              12.95
+            ],
+            [
+              103.86,
+              13.41
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jaya Indravarman IV",
+          "role": "Roi du Champa (vers 1167-1190)",
+          "faction": "chams",
+          "archetype": "roi",
+          "quote": "Une flotte sur le Tonlé Sap, par surprise (formule libre)",
+          "person": "jaya-indravarman-iv"
+        },
+        {
+          "name": "Tribhuvanadityavarman",
+          "role": "Roi khmer tué à Angkor (vers 1165-1177)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Un roi sans rempart devant l’ennemi (formule libre)",
+          "position": [
+            103.88,
+            13.43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jayavarman-vii-1181",
+      "year": 1181,
+      "title": "Jayavarman VII libère le pays et se fait couronner",
+      "type": "politique",
+      "location": [
+        103.86,
+        13.41
+      ],
+      "zoom": 5.5,
+      "summary": "En 1181, Jayavarman VII, prince absent au moment de l’invasion, chasse les Chams d’Angkor et se fait couronner. Il restera roi jusqu’en 1218 environ.",
+      "details": "**Jayavarman VII** est né vers 1125. Fils d’un roi, il guerroie loin d’Angkor quand les Chams attaquent en 1177, probablement au Champa. À son retour, il trouve un pays en ruine, des rivaux et des Chams installés à Angkor.\n\nSelon ses propres inscriptions (écrites bien après, avec le ton d’un panégyrique), il rassemble une armée, bat les occupants lors d’un combat sur le lac et sur terre, puis reprend la capitale. Il est couronné en **1181**. La date de 1181 est un repère : la reprise du pays dure plusieurs années, et le détail des opérations est mal connu.\n\nL’inscription de **Ta Prohm** (1186) dit que le roi « souffrait des maladies de ses sujets plus que des siennes ». C’est le portrait d’un souverain-bodhisattva, **bouddhiste mahayaniste**, qui diffère des rois shivaïtes ou vishnouites d’avant.\n\nSa première épouse, **Jayarajadevi**, avait pratiqué des austérités pendant son absence. Il épousera ensuite sa sœur aînée, **Indradevi**, bouddhiste savante qui enseignait. Son règne durera plus de trente-cinq ans et sera le plus grand de l’histoire khmère.",
+      "consequences": [
+        "Angkor est libérée de l’occupation chame, et le royaume est refondé par un roi bouddhiste.",
+        "Le bouddhisme mahayana devient la religion officielle de la cour, à la place de l’hindouisme.",
+        "Le pays se reconstruit en quelques années ; la reprise des provinces dure bien plus longtemps.",
+        "Jayavarman VII prépare la contre-attaque au Champa."
+      ],
+      "territory": "jayavarman-vii-1181",
+      "territoryNote": "Vers 1181, Jayavarman VII a repris Angkor et la région du Tonlé Sap ; le Cambodge central est réunifié, mais l’est du pays et le delta du Mékong restent à soumettre. Le plateau de Khorat, le Laos du Sud (Wat Phou) et le bassin du Ménam central (Lopburi) passent progressivement sous son autorité. Voisins : Champa (Vijaya, côte de l’Annam, indépendant, vaincu à Angkor), Dai Viet (Thang Long, sous les Ly), Pagan (Birmanie, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Jayavarman VII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+        },
+        {
+          "label": "Wikipédia — Ta Prohm",
+          "url": "https://fr.wikipedia.org/wiki/Ta_Prohm"
+        },
+        {
+          "label": "Wikipédia — Histoire du Cambodge",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_du_Cambodge"
+        }
+      ],
+      "armies": [
+        {
+          "id": "jayavarman-vii",
+          "side": "Armée de Jayavarman VII",
+          "from": "Preah Khan de Kompong Svay",
+          "faction": "khmers",
+          "path": [
+            [
+              104.86,
+              13.82
+            ],
+            [
+              104.4,
+              13.7
+            ],
+            [
+              103.86,
+              13.41
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jayavarman VII",
+          "role": "Roi d’Angkor (1181-vers 1218)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Il souffrait des maux de ses sujets plus que des siens (selon les stèles des hôpitaux, traduction libre)",
+          "person": "jayavarman-vii"
+        },
+        {
+          "name": "Jayarajadevi",
+          "role": "Première épouse de Jayavarman VII",
+          "faction": "khmers",
+          "archetype": "imperatrice",
+          "quote": "Une reine qui attend le retour du roi (formule libre)",
+          "position": [
+            103.88,
+            13.44
+          ],
+          "person": "jayarajadevi"
+        }
+      ]
+    },
+    {
+      "id": "vijaya-1190",
+      "year": 1190,
+      "title": "Jayavarman VII prend Vijaya et capture le roi cham",
+      "type": "bataille",
+      "location": [
+        109.05,
+        13.87
+      ],
+      "zoom": 5.5,
+      "summary": "En 1190, les Khmers attaquent le Champa et prennent Vijaya. Le roi cham Jaya Indravarman IV est emmené captif à Angkor.",
+      "details": "Après 1181, la guerre entre Khmers et Chams reprend de façon sporadique. Les sources (inscriptions khmères de Jayavarman VII et inscriptions chames) sont partielles et se contredisent sur le détail.\n\nEn **1190**, selon ces textes, le roi **Jaya Indravarman IV** passe à l’offensive. L’armée khmère, conduite par un général de Jayavarman VII (nommé **Sankara** d’après une inscription), le bat, prend **Vijaya** et le fait prisonnier. Le roi cham est emmené à Angkor.\n\nSelon les sources, les Khmers placent alors sur le trône de Vijaya un prince cham installé à Angkor et apparenté au roi par alliance, **In** (**Suryajayavarmadeva**). Au sud, à Panduranga (Phan Rang), un autre prince cham, **Rashupati**, refuse cette tutelle et fait la guerre. Le Champa est coupé en deux.\n\nLa guerre dure jusqu’en 1203. Le pays est occupé, ses temples pillés, mais certains princes chams collaborent avec les Khmers. L’événement est l’un des sujets favoris des bas-reliefs du **Bayon** et de **Banteay Chhmar**, où l’on voit des soldats chams reconnaissables à leur coiffure en fleur de lotus.",
+      "consequences": [
+        "Vijaya est prise : le Champa du nord passe sous tutelle khmère pendant une génération.",
+        "Le roi cham Jaya Indravarman IV est capturé et emmené à Angkor.",
+        "Le Champa se divise entre un prince allié des Khmers et des résistants au sud.",
+        "Les bas-reliefs du Bayon et de Banteay Chhmar célèbrent cette victoire."
+      ],
+      "territory": "vijaya-1190",
+      "territoryNote": "Vers 1190, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat, le bassin du Ménam central (Lopburi) et, par conquête, Vijaya et le nord du Champa (Binh Dinh). Le sud du Champa (Panduranga, Phan Rang) résiste. Voisins : Champa du sud (Panduranga, indépendant), Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, sous Narapatisithu, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Champā",
+          "url": "https://fr.wikipedia.org/wiki/Champa"
+        },
+        {
+          "label": "Wikipédia — Jayavarman VII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+        },
+        {
+          "label": "Wikipédia — Vijaya (Champā)",
+          "url": "https://fr.wikipedia.org/wiki/Vijaya_(Champa)"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Royaume d’Angkor de Jayavarman VII",
+          "Champa de Jaya Indravarman IV"
+        ],
+        "commanders": [
+          "Sankara (général de Jayavarman VII)",
+          "Jaya Indravarman IV"
+        ],
+        "outcome": "Victoire khmère : Vijaya est prise et le roi cham est capturé",
+        "forces": "Non connues ; les inscriptions ne donnent pas de chiffres fiables",
+        "losses": "Non connues ; Vijaya est pillée et le roi cham est emmené à Angkor"
+      },
+      "armies": [
+        {
+          "id": "jayavarman-vii",
+          "side": "Armée de Jayavarman VII",
+          "from": "Angkor",
+          "faction": "khmers",
+          "path": [
+            [
+              103.86,
+              13.41
+            ],
+            [
+              105.7,
+              13.9
+            ],
+            [
+              107.4,
+              14.1
+            ],
+            [
+              108.4,
+              14
+            ],
+            [
+              109.05,
+              13.87
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Armée du Champa",
+          "from": "Vijaya",
+          "faction": "chams",
+          "path": [
+            [
+              108.95,
+              14.6
+            ],
+            [
+              109.05,
+              13.87
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jaya Indravarman IV",
+          "role": "Roi du Champa, capturé en 1190",
+          "faction": "chams",
+          "archetype": "roi",
+          "quote": "Le vainqueur de 1177 devient prisonnier (formule libre)",
+          "person": "jaya-indravarman-iv"
+        }
+      ]
+    },
+    {
+      "id": "bayon-1200",
+      "year": 1200,
+      "title": "Angkor Thom, le Bayon, hôpitaux et gîtes d’étape",
+      "type": "fondation",
+      "location": [
+        103.859,
+        13.441
+      ],
+      "zoom": 6,
+      "summary": "Vers 1200, Jayavarman VII reconstruit Angkor : la ville fortifiée d’Angkor Thom, le Bayon aux visages de pierre, des hôpitaux, des gîtes d’étape sur les routes.",
+      "details": "Jayavarman VII bâtit plus que tous les rois précédents réunis. Sa capitale, **Angkor Thom** (« la Grande Cité »), est une ville carrée de 3 km de côté, fermée par une muraille de latérite et un fossé. Cinq portes, bordées de statues de dieux et de démons qui tirent un serpent, s’ouvrent sur la ville.\n\nAu centre, le **Bayon** dresse environ cinquante tours à l’origine, ornées de plus de 200 **visages géants et souriants**. On les rapproche tantôt du Bouddha ou du bodhisattva Avalokiteshvara, tantôt du roi lui-même : les historiens ne tranchent pas. Les bas-reliefs montrent aussi la vie quotidienne et la guerre contre les Chams.\n\nLe roi fonde aussi **Ta Prohm** (1186, pour sa mère), **Preah Khan** (1191, pour son père) et le temple de **Banteay Chhmar**. Il fait construire, selon les inscriptions, **102 hôpitaux** (*arogyashalas*) et **121 maisons du feu**, des gîtes d’étape le long des routes vers les provinces, notamment vers Phimai. Ces chiffres viennent de la propagande royale et sont à prendre avec prudence, mais des vestiges de ces établissements existent sur le terrain.\n\nLa stèle de Ta Prohm dit que près de **80 000 personnes** servaient ce seul temple. Un tel effort a un coût : les historiens y voient l’une des causes de l’usure du royaume.",
+      "consequences": [
+        "Angkor Thom devient la capitale, avec le Bayon en son centre, pour plus de deux siècles.",
+        "Un réseau d’hôpitaux et de gîtes d’étape quadrille le royaume.",
+        "Le bouddhisme mahayana s’exprime dans la pierre, avec les visages géants du Bayon.",
+        "Le coût des chantiers pèse lourd sur les paysans et sur les finances royales."
+      ],
+      "territory": "bayon-1200",
+      "territoryNote": "Vers 1200, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou, Champassak), le plateau de Khorat (Phimai), le bassin du Ménam (Lopburi, Sukhothaï, Si Satchanalai, Phetchaburi) et le nord du Champa (Vijaya) sous tutelle ; la péninsule malaise jusqu’à Grahi est revendiquée mais incertaine. Voisins : Champa du sud (Panduranga, indépendant), Dai Viet (Thang Long, sous les Ly), Pagan (Birmanie, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord), Lan Na pas encore fondé.",
+      "sources": [
+        {
+          "label": "Wikipédia — Angkor Thom",
+          "url": "https://fr.wikipedia.org/wiki/Angkor_Thom"
+        },
+        {
+          "label": "Wikipédia — Bayon",
+          "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)"
+        },
+        {
+          "label": "UNESCO — Angkor",
+          "url": "https://whc.unesco.org/fr/list/668"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jayavarman VII",
+          "role": "Roi bâtisseur (1181-vers 1218)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Des hôpitaux et des gîtes pour tout le royaume (formule libre)",
+          "person": "jayavarman-vii"
+        },
+        {
+          "name": "Indradevi",
+          "role": "Seconde épouse de Jayavarman VII, enseignante bouddhiste",
+          "faction": "khmers",
+          "archetype": "imperatrice",
+          "quote": "Elle enseigne la doctrine du Bouddha aux femmes (formule libre)",
+          "position": [
+            103.89,
+            13.44
+          ],
+          "person": "indradevi"
+        }
+      ]
+    },
+    {
+      "id": "champa-1203",
+      "year": 1203,
+      "title": "Le Champa sous tutelle khmère : apogée de l’empire",
+      "type": "politique",
+      "location": [
+        108.98,
+        11.57
+      ],
+      "zoom": 4.5,
+      "summary": "En 1203, les Khmers tiennent tout le Champa, de Vijaya à Panduranga, sous un prince allié. L’empire de Jayavarman VII atteint sa plus grande étendue.",
+      "details": "En **1203**, après treize ans de guerre, les Khmers l’emportent au **Champa**. La résistance du sud, menée par **Rashupati**, est brisée, et la région de Panduranga (aujourd’hui Phan Rang, au sud du Vietnam) est confiée à un prince cham allié. Les inscriptions chames et khmères se contredisent sur l’identité et sur le rôle exact de ces princes. Le détail est mal connu.\n\nÀ cette date, le royaume de **Jayavarman VII** atteint sa plus grande étendue. De la côte de l’Annam au bassin du **Ménam**, de la péninsule malaise (vers Grahi, mais sa maîtrise est discutée) au Laos du Sud, des inscriptions de sa main jalonnent les provinces. Des chroniques chinoises, plus tard, citent plusieurs dizaines de « dépendances » du Cambodge, mais la liste est parfois exagérée.\n\nLe contrôle du Champa est surtout militaire : les Khmers y laissent des garnisons et lèvent des tributs, sans administrer le pays. Les Chams se révoltent régulièrement.\n\nLe pays est à son sommet, mais l’effort est lourd : chantiers colossaux, guerres lointaines, impôts. Dès 1220, deux ans après la mort du roi, le Champa se libère.",
+      "consequences": [
+        "Le Champa tout entier passe sous tutelle khmère, de Vijaya à Panduranga, jusqu’en 1220.",
+        "L’empire atteint sa plus grande extension, de la côte de l’Annam au bassin du Ménam.",
+        "Des princes chams collaborent avec les Khmers, d’autres résistent.",
+        "L’effort de guerre et de construction fragilise les finances du royaume."
+      ],
+      "territory": "champa-1203",
+      "territoryNote": "Vers 1203 (apogée), l’empire couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou, Champassak), le plateau de Khorat (Phimai), le bassin du Ménam (Lopburi, Sukhothaï, Phetchaburi), la côte de l’Annam (tout le Champa, de Vijaya à Panduranga, sous tutelle) et, de façon discutée, la péninsule malaise vers Grahi. Vassaux ou tributaires : princes chams alliés. Voisins : Dai Viet (Thang Long, indépendant, sous les Ly), Pagan (Birmanie, sous Narapatisithu, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord), Srivijaya (Sumatra, en déclin).",
+      "sources": [
+        {
+          "label": "Wikipédia — Champā",
+          "url": "https://fr.wikipedia.org/wiki/Champa"
+        },
+        {
+          "label": "Wikipédia — Jayavarman VII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+        },
+        {
+          "label": "Wikipédia — Empire khmer",
+          "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jayavarman VII",
+          "role": "Roi au sommet de la puissance khmère",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Un empire de la mer de Chine à la Birmanie (formule libre)",
+          "position": [
+            103.86,
+            13.41
+          ],
+          "person": "jayavarman-vii"
+        }
+      ]
+    },
+    {
+      "id": "retrait-champa-1220",
+      "year": 1220,
+      "title": "Le retrait du Champa",
+      "type": "chute",
+      "location": [
+        109.05,
+        13.87
+      ],
+      "zoom": 5,
+      "summary": "Vers 1220, après la mort de Jayavarman VII, les Khmers évacuent le Champa. Le royaume des Chams redevient indépendant et l’empire se replie sur ses terres.",
+      "details": "Jayavarman VII meurt vers **1218** (la date est incertaine, certains historiens disent 1220). Son fils **Indravarman II** lui succède. Rapidement, les provinces conquises commencent à se détacher.\n\nAu **Champa**, les princes chams en lutte contre les Khmers reprennent le dessus. Vers **1220**, les garnisons khmères évacuent Vijaya et le reste de la côte. Selon les inscriptions chames, c’est le prince **Jaya Paramesvaravarman II** qui rétablit un pouvoir indépendant. Les sources ne permettent pas de reconstituer précisément les combats.\n\nLe retrait est moins une défaite qu’un reflux : l’occupation avait coûté cher, et le roi qui l’avait voulue n’est plus là. Les Khmers conservent le cœur de leur royaume : le Cambodge, le plateau de Khorat, le Laos du Sud et une grande partie du bassin du Ménam. Mais ils ne reprendront jamais le Champa.\n\nIndravarman II règne jusqu’en 1243. Les grands travaux s’arrêtent presque : la construction de temples nouveaux ralentit nettement. C’est le début d’une longue période de recul, que les historiens appellent parfois le « déclin d’Angkor », sans qu’il y ait de crise brutale.",
+      "consequences": [
+        "Les Khmers perdent définitivement le Champa et la côte de l’Annam.",
+        "L’empire se replie sur le Cambodge, le plateau de Khorat, le Laos du Sud et le bassin du Ménam.",
+        "Les grands chantiers s’arrêtent presque : les temples nouveaux se font rares.",
+        "Un reflux plus qu’un effondrement : le royaume reste puissant pour plus d’un siècle."
+      ],
+      "territory": "retrait-champa-1220",
+      "territoryNote": "Vers 1220, après le retrait du Champa, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat (Phimai) et le bassin du Ménam (Lopburi, Sukhothaï, Phetchaburi) ; la péninsule malaise est abandonnée ou lâchement tenue. Voisins : Champa (Vijaya, côte de l’Annam, redevenu indépendant), Dai Viet (Thang Long, sous les Ly puis les Tran dès 1225), Pagan (Birmanie, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Champā",
+          "url": "https://fr.wikipedia.org/wiki/Champa"
+        },
+        {
+          "label": "Wikipédia — Jayavarman VII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+        },
+        {
+          "label": "Wikipédia — Histoire du Cambodge",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_du_Cambodge"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Indravarman II",
+          "role": "Roi d’Angkor (vers 1218-1243)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Replier le royaume sur son cœur (formule libre)",
+          "position": [
+            103.86,
+            13.41
+          ]
+        },
+        {
+          "name": "Jaya Paramesvaravarman II",
+          "role": "Roi du Champa libéré (à partir de 1220)",
+          "faction": "chams",
+          "archetype": "roi",
+          "quote": "Le Champa est de nouveau libre (formule libre)"
+        }
+      ]
+    },
+    {
+      "id": "sukhothai-1238",
+      "year": 1238,
+      "title": "Sukhothaï devient indépendant",
+      "type": "chute",
+      "location": [
+        99.7,
+        17.02
+      ],
+      "zoom": 5,
+      "summary": "Vers 1238, deux chefs thaïs chassent le gouverneur khmer de Sukhothaï. Le premier royaume thaï est né : les Khmers perdent la haute vallée du Ménam.",
+      "details": "Au XIIIe siècle, les **Thaïs**, peuple de langue tai venu du sud de la Chine, descendent peu à peu vers le bassin du Ménam. Ils y côtoient des Mônes et des Khmers : ces derniers tiennent encore, vers 1200, des places comme Sukhothaï et Si Satchanalai grâce à des gouverneurs.\n\nSelon la tradition thaïe, vers **1238** (certains historiens proposent 1249), deux chefs, **Pho Khun Pha Mueang** et **Pho Khun Bang Klang Hao**, chassent le gouverneur khmer de Sukhothaï, un certain **Khlon Lamphong**. Bang Klang Hao devient roi sous le nom de **Si Inthrathit**.\n\nLa date et même le détail de l’épisode sont discutés : les sources thaïes sont tardives et mêlent légende et histoire. Ce qui est sûr, c’est que, dans la seconde moitié du siècle, un royaume thaï indépendant existe à Sukhothaï. Sous **Ramkhamhaeng** (vers 1279-1298), il s’étend largement. La stèle qu’on lui attribue (gravée en 1292) est un document célèbre, mais son authenticité est contestée par certains chercheurs.\n\nSukhothaï est le premier d’une série d’États thaïs qui prendront peu à peu la place des Khmers dans le bassin du Ménam.",
+      "consequences": [
+        "Les Khmers perdent la haute vallée du Ménam, avec Sukhothaï et Si Satchanalai.",
+        "Un royaume thaï indépendant apparaît et gagne en puissance après 1279.",
+        "Les routes commerciales de l’ouest du royaume passent aux mains des Thaïs.",
+        "L’influence khmère cède peu à peu devant celle des États thaïs."
+      ],
+      "territory": "sukhothai-1238",
+      "territoryNote": "Vers 1238-1250, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat (Phimai) et le bassin du Ménam central (Lopburi) ; Sukhothaï et Si Satchanalai sont perdus. Voisins : Sukhothaï (premier royaume thaï, indépendant, sous Si Inthrathit), Champa (Vijaya, indépendant), Dai Viet (Thang Long, sous les Tran), Pagan (Birmanie, à l’ouest), Haripunjaya (Lamphun, royaume môn, au nord).",
+      "sources": [
+        {
+          "label": "Wikipédia — Royaume de Sukhothaï",
+          "url": "https://fr.wikipedia.org/wiki/Royaume_de_Sukhotha%C3%AF"
+        },
+        {
+          "label": "Wikipédia — Ramkhamhaeng",
+          "url": "https://fr.wikipedia.org/wiki/Ramkhamhaeng"
+        },
+        {
+          "label": "Wikipédia — Empire khmer",
+          "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Si Inthrathit",
+          "role": "Premier roi de Sukhothaï (vers 1238-1270)",
+          "faction": "siamois",
+          "archetype": "roi",
+          "quote": "Le premier roi thaï du Ménam (formule libre)"
+        }
+      ]
+    },
+    {
+      "id": "jayavarman-viii-1243",
+      "year": 1243,
+      "title": "Jayavarman VIII et la réaction shivaïte",
+      "type": "politique",
+      "location": [
+        103.859,
+        13.441
+      ],
+      "zoom": 6,
+      "summary": "De 1243 à 1295, Jayavarman VIII revient à l’hindouisme shivaïte. Beaucoup d’images du Bouddha sont martelées, notamment au Bayon, et le roi achète la paix aux Mongols.",
+      "details": "**Jayavarman VIII** (vers 1243-1295) succède à **Indravarman II**. C’est un fervent de **Shiva**, dieu que l’hindouisme place parmi ses divinités principales, et son long règne marque une rupture avec celui de Jayavarman VII.\n\nOn lui attribue une **vague d’iconoclasme** : dans tous les grands temples bouddhiques bâtis par son prédécesseur, des images du Bouddha sont martelées, remplacées par des lingas ou par des ermites. Au **Bayon**, la grande statue du Bouddha du sanctuaire central est brisée et jetée dans un puits : on l’y retrouvera en 1933. Cette réaction est mal comprise : certains y voient une revanche des brahmanes, d’autres une purge menée sur plusieurs règnes. La date de 1243 est le début traditionnel de son règne.\n\nSous Jayavarman VIII, le royaume subit aussi la pression de ses voisins. À l’ouest, **Sukhothaï** s’étend. Au nord, les **Mongols** soumettent le royaume de Dali (1253), puis menacent le Champa et le Dai Viet. Le roi choisit la négociation et l’envoi de tribut. Il est renversé en **1295** par son gendre **Indravarman III**.\n\nIl bâtit peu : on lui attribue surtout des remaniements de temples existants.",
+      "consequences": [
+        "Le shivaïsme redevient la religion d’État, au prix de destructions d’images bouddhiques.",
+        "Le Bayon est transformé en sanctuaire shivaïte ; la grande statue de Bouddha est jetée dans un puits.",
+        "Le roi négocie avec les Mongols plutôt que de combattre.",
+        "Il est renversé en 1295 par son gendre, qui se tournera vers le bouddhisme theravada."
+      ],
+      "territory": "jayavarman-viii-1243",
+      "territoryNote": "Vers 1243-1283, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou), le plateau de Khorat et le bassin du Ménam central (Lopburi), de plus en plus lâchement tenu face à Sukhothaï. Voisins : Sukhothaï (royaume thaï indépendant, en expansion sous Ramkhamhaeng), Champa (Vijaya, indépendant), Dai Viet (Thang Long, sous les Tran), Pagan (Birmanie, à l’ouest, en déclin), Haripunjaya (Lamphun, royaume môn, au nord), Dali (Yunnan, annexé par les Mongols en 1253).",
+      "sources": [
+        {
+          "label": "Wikipédia — Jayavarman VIII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VIII"
+        },
+        {
+          "label": "Wikipédia — Bayon",
+          "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)"
+        },
+        {
+          "label": "Wikipédia — Histoire du Cambodge",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_du_Cambodge"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Jayavarman VIII",
+          "role": "Roi d’Angkor (vers 1243-1295)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Retour à Shiva, au prix du Bouddha (formule libre)"
+        }
+      ]
+    },
+    {
+      "id": "mongols-1283",
+      "year": 1283,
+      "title": "L’ambassade des Yuan et le tribut aux Mongols",
+      "type": "traité",
+      "location": [
+        103.86,
+        13.43
+      ],
+      "zoom": 5,
+      "summary": "Dès 1283, les envoyés de Kubilai Khan, qui règne en Chine (dynastie Yuan), arrivent au Cambodge. Face à une armée mongole venue par mer jusqu’au Champa, Angkor choisit de payer un tribut.",
+      "details": "**Kubilai Khan**, petit-fils de Gengis Khan, a fondé la dynastie des **Yuan** en Chine (1271). Il veut que les États du Sud-Est asiatique lui rendent hommage. En **1282**, il lance une expédition navale contre le **Champa** : le général **Sogetu** débarque en 1283 et occupe un temps la capitale chame, avant que la guérilla et la maladie ne l’obligent à se retirer ; le Champa accepte de payer tribut. Le **Dai Viet** repousse les Mongols en 1285, en 1287 et à la **Bach Dang** (1288).\n\nLe Cambodge évite la guerre. Selon les annales des Yuan (*Yuan shi*), des émissaires de Kubilai sont envoyés vers le Cambodge dès 1283 ; des ambassades khmères arrivent à la cour mongole à partir de **1285** et plusieurs fois ensuite. Le roi **Jayavarman VIII** accepte donc un statut de tributaire, qui l’engage peu : le roi garde son pouvoir et ses terres, et les envois sont symboliques.\n\nLes historiens ne s’accordent pas sur les détails. Ils soulignent que l’événement ne change pas la carte : aucune armée mongole n’a atteint Angkor, et la Chine des Yuan ne tire que du prestige de ces tributs. Il a cependant une conséquence concrète : des Chinois visitent le royaume, dont **Zhou Daguan**, en 1296.",
+      "consequences": [
+        "Le Cambodge devient tributaire de la Chine mongole sans perdre aucun territoire.",
+        "L’expédition mongole au Champa (1283-1285) affaiblit un rival des Khmers.",
+        "Les relations avec la Chine reprennent et mènent à l’ambassade de 1296.",
+        "Les Thaïs de Sukhothaï nouent eux aussi des contacts avec Kubilai, ce qui renforce leur rang."
+      ],
+      "territory": "mongols-1283",
+      "territoryNote": "Vers 1283-1290, le royaume khmer couvre le Cambodge entier, le delta du Mékong, le Laos du Sud (Wat Phou) et le plateau de Khorat ; le bassin du Ménam central (Lopburi) lui échappe peu à peu. Il est tributaire des Yuan sans être occupé. Voisins : Yuan (Chine mongole, tributaire), Champa (Vijaya, occupé en 1283-1285 par les Mongols), Dai Viet (Thang Long, sous les Tran, repousse les Mongols), Sukhothaï (royaume thaï, sous Ramkhamhaeng), Pagan (Birmanie, conquise par les Mongols en 1287), Lavo (Lopburi, devient indépendant).",
+      "sources": [
+        {
+          "label": "Wikipédia — Dynastie Yuan",
+          "url": "https://fr.wikipedia.org/wiki/Dynastie_Yuan"
+        },
+        {
+          "label": "Wikipédia — Kubilai Khan",
+          "url": "https://fr.wikipedia.org/wiki/Kubilai_Khan"
+        },
+        {
+          "label": "Wikipédia — Jayavarman VIII",
+          "url": "https://fr.wikipedia.org/wiki/Jayavarman_VIII"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Kubilai Khan",
+          "role": "Grand khan et empereur Yuan (1260-1294)",
+          "faction": "mongols",
+          "archetype": "khan",
+          "quote": "Que les rois du Sud viennent rendre hommage (formule libre)",
+          "position": [
+            113.26,
+            23.13
+          ]
+        },
+        {
+          "name": "Jayavarman VIII",
+          "role": "Roi d’Angkor, tributaire des Yuan",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Payer le tribut, garder le pays (formule libre)"
+        }
+      ]
+    },
+    {
+      "id": "zhou-daguan-1296",
+      "year": 1296,
+      "title": "Zhou Daguan décrit Angkor",
+      "type": "politique",
+      "location": [
+        103.859,
+        13.441
+      ],
+      "zoom": 6,
+      "summary": "En 1296-1297, le diplomate chinois Zhou Daguan séjourne à Angkor et en rapporte un témoignage unique, « Mémoire sur les coutumes du Cambodge ».",
+      "details": "En **1295**, l’empereur **Temür Khan** (dynastie Yuan) envoie une ambassade au Cambodge. Elle comprend un lettré de **Wenzhou**, **Zhou Daguan** (vers 1266-1346). Le groupe arrive à Angkor en **1296** et y reste près d’un an, sous le roi **Indravarman III**.\n\nAu retour, Zhou rédige (vers 1297-1312) le **Zhenla fengtu ji**, « Mémoire sur les coutumes du Cambodge » : c’est la seule description écrite d’Angkor à son apogée. Il parle du **Bayon** (« une tour d’or » au centre de la ville), d’**Angkor Vat** (qu’il croit être le tombeau d’un architecte légendaire, Lu Ban) et de la vie quotidienne : les marchés tenus par des femmes, les esclaves, la richesse du roi, les trois religions (brahmanes, moines bouddhistes, ascètes shivaïtes).\n\nSon témoignage est précieux mais d’un étranger, qui maîtrise mal la langue et décrit surtout la capitale. Il écrit aussi que l’on y fait trois ou quatre récoltes de riz par an, affirmation que l’on interprète de plusieurs façons.\n\nLe livre est traduit en français en 1819 par Abel Rémusat, bien avant la redécouverte des temples par les Européens.",
+      "consequences": [
+        "Un témoin direct décrit Angkor à son apogée tardif et fournit des repères uniques aux historiens.",
+        "L’ambassade confirme les liens diplomatiques entre le Cambodge et la Chine des Yuan.",
+        "Le texte aide à situer les monuments : le Bayon, les palais, les marchés.",
+        "Le Mémoire de Zhou Daguan devient une source de référence pour les archéologues."
+      ],
+      "territory": "zhou-daguan-1296",
+      "territoryNote": "Vers 1296, le royaume khmer couvre le Cambodge entier, le delta du Mékong et une partie du plateau de Khorat ; son emprise sur le Laos du Sud (Wat Phou) et le bassin du Ménam central est de plus en plus lâche. Lavo (Lopburi) est indépendant ou partiellement tributaire. Voisins : Yuan (Chine mongole, tributaire), Sukhothaï (royaume thaï, sous Ramkhamhaeng), Lan Na (Chiang Mai, fondé en 1296 par Mengrai), Champa (Vijaya, indépendant), Dai Viet (Thang Long, sous les Tran).",
+      "sources": [
+        {
+          "label": "Wikipédia — Zhou Daguan",
+          "url": "https://fr.wikipedia.org/wiki/Zhou_Daguan"
+        },
+        {
+          "label": "Wikipédia — Indravarman III",
+          "url": "https://fr.wikipedia.org/wiki/Indravarman_III"
+        },
+        {
+          "label": "Wikipédia — Dynastie Yuan",
+          "url": "https://fr.wikipedia.org/wiki/Dynastie_Yuan"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Zhou Daguan",
+          "role": "Diplomate chinois, auteur du Mémoire sur les coutumes du Cambodge",
+          "faction": "chinois",
+          "archetype": "diplomate",
+          "quote": "Un témoin chinois à Angkor (formule libre)",
+          "person": "zhou-daguan"
+        },
+        {
+          "name": "Indravarman III",
+          "role": "Roi d’Angkor (1295-1308)",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Le roi reçoit l’envoyé du Grand Khan (formule libre)",
+          "position": [
+            103.88,
+            13.44
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theravada-1308",
+      "year": 1308,
+      "title": "L’essor du bouddhisme theravada et la dernière inscription en sanskrit",
+      "type": "réforme",
+      "location": [
+        103.867,
+        13.4125
+      ],
+      "zoom": 5.5,
+      "summary": "Au début du XIVe siècle, le bouddhisme theravada, venu de l’ouest, gagne le Cambodge. Le pali remplace le sanskrit, dont la dernière inscription date de 1327.",
+      "details": "Le **bouddhisme theravada** (« doctrine des anciens ») est la forme du bouddhisme venue de Ceylan, enseignée en **pali**, langue des textes sacrés. Il s’est d’abord répandu chez les Mônes, puis chez les Thaïs de Sukhothaï et de Lan Na. Il touche le royaume khmer à la fin du XIIIe siècle.\n\n**Indravarman III**, qui a pris le trône en 1295, s’y convertit, d’après la tradition. Il meurt en **1308** ; la date de sa conversion est discutée. Le rôle de moines venus du Siam est probable, mais mal connu.\n\nLe theravada est une religion d’un genre nouveau pour les Khmers : elle n’a pas besoin d’un roi-dieu ni de temples-montagnes, et ses moines vivent près des villages. Elle remplace peu à peu les cultes brahmaniques et le bouddhisme mahayana. Les grandes constructions s’arrêtent presque partout. La dernière inscription en sanskrit connue, du roi **Jayavarman Parameshvara**, est datée de **1327**. Angkor Vat, devenu un sanctuaire bouddhique, reste entretenu par les moines.\n\nCe changement religieux modifie l’idéologie du pouvoir : les rois ne sont plus des dieux, mais des protecteurs de la religion.",
+      "consequences": [
+        "Le bouddhisme theravada devient la religion dominante du pays, comme il l’est encore aujourd’hui.",
+        "Le pali remplace peu à peu le sanskrit dans les textes religieux.",
+        "Les grands chantiers de temples-montagnes cessent presque partout.",
+        "Le roi perd son statut de dieu-roi : la monarchie change de fondement."
+      ],
+      "territory": "theravada-1308",
+      "territoryNote": "Vers 1308-1327, le royaume khmer couvre le Cambodge entier et le delta du Mékong ; son emprise sur le plateau de Khorat, sur le Laos du Sud (Wat Phou) et sur le bassin du Ménam est faible et mal connue. Lavo (Lopburi) est indépendant. Voisins : Sukhothaï (royaume thaï, au nord-ouest), Lan Na (royaume thaï de Chiang Mai, au nord), Champa (Vijaya, indépendant), Dai Viet (Thang Long, sous les Tran), Yuan (Chine mongole).",
+      "sources": [
+        {
+          "label": "Wikipédia — Bouddhisme theravada",
+          "url": "https://fr.wikipedia.org/wiki/Bouddhisme_theravada"
+        },
+        {
+          "label": "Wikipédia — Indravarman III",
+          "url": "https://fr.wikipedia.org/wiki/Indravarman_III"
+        },
+        {
+          "label": "Wikipédia — Histoire du Cambodge",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_du_Cambodge"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Moine theravada",
+          "role": "Moine pali venu de l’ouest (anonyme)",
+          "faction": "khmers",
+          "archetype": "moine-bouddhiste",
+          "quote": "Une religion sans roi-dieu (formule libre)"
+        },
+        {
+          "name": "Jayavarman Parameshvara",
+          "role": "Roi (vers 1327), auteur de la dernière inscription en sanskrit",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "La dernière inscription en sanskrit (1327)",
+          "position": [
+            103.88,
+            13.43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayutthaya-1351",
+      "year": 1351,
+      "title": "Ayutthaya naît dans le bassin du Ménam",
+      "type": "fondation",
+      "location": [
+        100.56,
+        14.36
+      ],
+      "zoom": 5,
+      "summary": "En 1351, Ramathibodi Ier fonde Ayutthaya, qui deviendra le grand royaume thaï. Les Khmers y trouvent un rival direct, qui les attaquera dès 1353.",
+      "details": "Le bassin du **Ménam** (le Chao Phraya) est alors partagé entre des États thaïs, des Mônes et des vestiges de l’influence khmère. En **1351**, un prince nommé **U Thong**, qui devient le roi **Ramathibodi Ier**, fonde **Ayutthaya** sur une île du fleuve, à 80 km au nord de l’actuelle Bangkok. La ville devient capitale d’un royaume que l’on appelle aussi **Siam**.\n\nRamathibodi Ier étend son influence vers le nord-ouest et l’ouest, absorbe peu à peu la région de **Lopburi**, ancien bastion khmer, et attaque les Khmers. Selon les **chroniques thaïes**, son fils **Ramesuan** prend **Angkor** vers 1353 avant d’être repoussé. Ces récits datent de plusieurs siècles plus tard et sont peu fiables dans le détail.\n\nLa même année (1353), un prince laotien élevé à Angkor, **Fa Ngum**, fonde le royaume de **Lan Xang** (« million d’éléphants »), avec l’aide de troupes khmères, dans l’actuel Laos. Le roi khmer y voit un tampon face aux Thaïs, mais Lan Xang échappe vite à sa tutelle.\n\nLe roi khmer ne peut plus compter sur les alliances dans l’ouest. Les attaques d’Ayutthaya reprennent régulièrement tout au long du XIVe siècle.",
+      "consequences": [
+        "Ayutthaya devient le rival le plus dangereux du royaume khmer, pour un siècle.",
+        "Lopburi et le bassin du Ménam central glissent vers l’orbite thaïe.",
+        "La naissance de Lan Xang crée un voisin au nord, d’abord allié.",
+        "La pression sur Angkor devient continue, et s’ajoute aux problèmes intérieurs."
+      ],
+      "territory": "ayutthaya-1351",
+      "territoryNote": "Vers 1351-1360, le royaume khmer couvre le Cambodge entier, le delta du Mékong et une partie du plateau de Khorat ; le bassin du Ménam central (Lopburi) passe sous Ayutthaya et le Laos du Sud (Wat Phou) échappe de plus en plus à son contrôle. Voisins : Ayutthaya (royaume thaï, fondé en 1351 sur le Ménam, agresseur), Lan Xang (royaume lao fondé en 1353 par Fa Ngum, d’abord allié), Sukhothaï (royaume thaï, en déclin), Lan Na (Chiang Mai, royaume thaï du nord), Champa (Vijaya, indépendant), Dai Viet (Thang Long, sous les Tran).",
+      "sources": [
+        {
+          "label": "Wikipédia — Royaume d’Ayutthaya",
+          "url": "https://fr.wikipedia.org/wiki/Royaume_d'Ayutthaya"
+        },
+        {
+          "label": "Wikipédia — Ramathibodi Ier",
+          "url": "https://fr.wikipedia.org/wiki/Ramathibodi_Ier"
+        },
+        {
+          "label": "Wikipédia — Lan Xang",
+          "url": "https://fr.wikipedia.org/wiki/Lan_Xang"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ramathibodi Ier",
+          "role": "Premier roi d’Ayutthaya (1351-1369)",
+          "faction": "siamois",
+          "archetype": "roi",
+          "quote": "Une capitale sur une île du Ménam (formule libre)",
+          "person": "ramathibodi-i"
+        }
+      ]
+    },
+    {
+      "id": "phnom-penh-1431",
+      "year": 1431,
+      "title": "La prise d’Angkor par Ayutthaya et le départ vers Phnom Penh",
+      "type": "chute",
+      "location": [
+        103.86,
+        13.41
+      ],
+      "zoom": 5.5,
+      "summary": "En 1431, selon les chroniques thaïes, Ayutthaya prend Angkor après un siège. Le roi Ponhea Yat abandonne la ville et s’installe plus au sud, à Phnom Penh. La date est traditionnelle.",
+      "details": "Au début du XVe siècle, Angkor est une grande ville affaiblie. Des **sécheresses** puis des moussons violentes, lues dans les cernes d’arbres du Vietnam, ont secoué la région au XIVe et au début du XVe siècle ; le grand réseau d’eau a dû souffrir. Le commerce maritime attire de plus en plus de monde vers le Mékong, et les Thaïs d’Ayutthaya sont toujours plus agressifs.\n\nSelon les **chroniques thaïes**, le roi **Borommarachathirat II** (Ayutthaya) assiège Angkor en **1431** et la prend après environ sept mois. Le récit est tardif. Les Thaïs emportent, dit-on, statues, lettrés et danseurs vers Ayutthaya. La vie de cour thaïe s’en trouve influencée, notamment dans la danse et le rituel.\n\nLes **chroniques khmères**, écrites bien plus tard, racontent que le roi **Ponhea Yat** quitte alors Angkor et installe sa capitale à **Phnom Penh**, au confluent du Mékong et du Tonlé Sap, vers **1432-1434**. Plusieurs facteurs ont pu jouer : la guerre, l’eau, le commerce, la religion.\n\nAngkor n’est **jamais totalement abandonnée** : Angkor Vat reste un lieu de pèlerinage. Mais elle cesse d’être la capitale d’un grand royaume.",
+      "consequences": [
+        "Angkor cesse d’être la capitale : le centre du pouvoir khmer glisse vers Phnom Penh, au sud.",
+        "Le royaume perd le plateau de Khorat et ses dernières marges ouest au profit d’Ayutthaya.",
+        "Le commerce maritime du Mékong devient la nouvelle ressource.",
+        "Angkor Vat reste un lieu de pèlerinage bouddhique, jamais complètement abandonné."
+      ],
+      "territory": "phnom-penh-1431",
+      "territoryNote": "Vers 1431-1434, le royaume khmer se réduit au Cambodge central et sud (Phnom Penh, rives du Mékong et du Tonlé Sap) et au delta du Mékong ; Angkor, le nord du Cambodge et le plateau de Khorat passent à Ayutthaya ou sont disputés, et le Laos du Sud est sous Lan Xang. Voisins : Ayutthaya (royaume thaï, vainqueur, sous Borommarachathirat II), Lan Xang (royaume lao, au nord-est), Lan Na (Chiang Mai, royaume thaï du nord), Champa (Vijaya, indépendant, en déclin), Dai Viet (Thang Long, sous les Le).",
+      "sources": [
+        {
+          "label": "Wikipédia — Phnom Penh",
+          "url": "https://fr.wikipedia.org/wiki/Phnom_Penh"
+        },
+        {
+          "label": "Wikipédia — Royaume d’Ayutthaya",
+          "url": "https://fr.wikipedia.org/wiki/Royaume_d'Ayutthaya"
+        },
+        {
+          "label": "Wikipédia — Empire khmer",
+          "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+        }
+      ],
+      "battle": {
+        "belligerents": [
+          "Royaume khmer de Ponhea Yat",
+          "Royaume d’Ayutthaya"
+        ],
+        "commanders": [
+          "Ponhea Yat",
+          "Borommarachathirat II"
+        ],
+        "outcome": "Angkor prise par Ayutthaya selon les chroniques thaïes ; le roi khmer se retire vers Phnom Penh",
+        "forces": "Non connues ; les chroniques thaïes parlent d’un siège d’environ sept mois (récit tardif)",
+        "losses": "Non connues ; statues, lettrés et danseurs emmenés à Ayutthaya selon la tradition"
+      },
+      "armies": [
+        {
+          "side": "Armée d’Ayutthaya",
+          "from": "Ayutthaya",
+          "faction": "siamois",
+          "path": [
+            [
+              100.56,
+              14.36
+            ],
+            [
+              101.4,
+              14.1
+            ],
+            [
+              102.4,
+              13.8
+            ],
+            [
+              103.2,
+              13.6
+            ],
+            [
+              103.86,
+              13.41
+            ]
+          ],
+          "strength": 3,
+          "winner": true
+        },
+        {
+          "side": "Défenseurs d’Angkor",
+          "from": "Banteay Chhmar",
+          "faction": "khmers",
+          "path": [
+            [
+              103.09,
+              14.02
+            ],
+            [
+              103.5,
+              13.7
+            ],
+            [
+              103.86,
+              13.41
+            ]
+          ],
+          "strength": 2
+        }
+      ],
+      "figures": [
+        {
+          "name": "Ponhea Yat",
+          "role": "Roi khmer qui quitte Angkor pour Phnom Penh",
+          "faction": "khmers",
+          "archetype": "roi-khmer",
+          "quote": "Quitter la ville de pierre pour le fleuve (formule libre)",
+          "position": [
+            104.4,
+            12.4
+          ]
+        }
+      ]
+    }
+  ]
+}

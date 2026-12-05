@@ -108,4 +108,7 @@ export const FACTION_COLORS = {
   'peuples-de-la-mer': '#7a6a4a',
   assyriens: '#9a3b2a',
   ourartiens: '#3b6b6a',
+  khmers: '#a8402a',
+  chams: '#2f4a7a',
+  siamois: '#8a2a2a',
 } satisfies Record<Faction, string>;

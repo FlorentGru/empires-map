@@ -1823,6 +1823,40 @@ export const SOLDIER_SPECS = {
       circ(8.5, 23, 0.9, '#7a5a2a'),
     weapon: spear(),
   },
+  khmers: {
+    skin: '#b8683f',
+    tunic: '#a8402a',
+    legs: 'bare',
+    boots: '#b8683f',
+    deco:
+      path('M10.6 15.4Q16 14 21.4 15.4L21.4 25L10.6 25Z', '#a8402a') +
+      stroke('M13 17.8L15.6 25M19 17.8L16.4 25', '#c9a24a', 0.7) +
+      rect(10.2, 23.6, 11.6, 1.6, '#c9a24a', 0, 'stroke="none"'),
+    head: circ(16, 1.8, 2.6, '#c9a24a') + stroke('M12.2 7.6Q16 5.4 19.8 7.6', '#c9a24a', 0.9),
+    shield: roundShield('#b08a4a', '#7a5a2a', '#7a5a2a'),
+    weapon: spear(37),
+  },
+  chams: {
+    skin: '#a86a3e',
+    tunic: '#a86a3e',
+    legs: 'bare',
+    boots: '#a86a3e',
+    deco: rect(10.4, 22.4, 11.2, 4.6, '#2f4a7a', 0, 'stroke="none"'),
+    head: path('M12.6 8L10.4 2.4Q16 -1.2 21.6 2.4L19.4 8Z', '#c9a24a'),
+    shield: roundShield('#7a5a2a', '#4a3620', '#c9a24a'),
+    weapon: spear(35),
+  },
+  siamois: {
+    skin: '#c8905e',
+    tunic: '#8a2a2a',
+    legs: 'pants',
+    legColor: '#3a2a1a',
+    boots: '#3a2a1a',
+    deco: ndeco('#d4a017'),
+    head: path('M16 -1.6L20.4 4.2Q21 8 20.6 8.6L11.4 8.6Q11 8 11.6 4.2Z', '#d4a017'),
+    shield: roundShield('#8a6a3a', '#5a4220'),
+    weapon: saber(),
+  },
   daces: {
     tunic: '#e8dcc0',
     legs: 'pants',

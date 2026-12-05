@@ -130,6 +130,9 @@ const PEOPLE: Record<Faction, string> = {
   'peuples-de-la-mer': 'Peuples de la Mer',
   assyriens: 'Assyriens',
   ourartiens: 'Ourartéens',
+  khmers: 'Khmers',
+  chams: 'Chams',
+  siamois: 'Siamois',
 };
 const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (v: string) =>

@@ -84,6 +84,21 @@ export const FACTION_INFO: Record<Faction, FigureInfo> = {
     era: 'IXe – VIe s. av. J.-C.',
     text: "Royaume des montagnes autour du lac de Van, avec pour capitale Tushpa. Ses forteresses et ses canaux jalonnent le plateau, et ses bronziers sont réputés. Grand rival de l'Assyrie au nord, il est ravagé par Sargon II en 714 av. J.-C.",
   },
+  khmers: {
+    label: 'Khmers',
+    era: 'IXe – XVe s.',
+    text: "Armée des rois d'Angkor, avec des fantassins armés de lances et de boucliers. Les éléphants de guerre portent le roi et les chefs, et des flottes de pirogues sillonnent le Tonlé Sap. Les bas-reliefs d'Angkor Vat et du Bayon les montrent en marche.",
+  },
+  chams: {
+    label: 'Chams',
+    era: 'IIe – XVe s.',
+    text: 'Peuple du Champa, sur la côte du centre du Vietnam actuel, marins et commerçants hindouisés. Rivaux des Khmers, ils remontent le Mékong et pillent Angkor en 1177, puis sont soumis par Jayavarman VII.',
+  },
+  siamois: {
+    label: 'Siamois',
+    era: 'XIIIe – XVe s.',
+    text: "Thaïs venus du nord, qui fondent Sukhothaï puis Ayutthaya (1351), et Mônes du bassin du Ménam, à Lopburi. D'abord vassaux d'Angkor, ils finissent par prendre la ville vers 1431.",
+  },
   daces: {
     label: 'Daces',
     era: 'Ier s. av. J.-C. – IIe s. apr. J.-C.',
@@ -781,6 +796,11 @@ export const ARCHETYPE_INFO: Record<Archetype, FigureInfo> = {
     label: 'Roi d’Assyrie',
     era: 'IXe – VIIe s. av. J.-C.',
     text: "Il se dit « roi de l'univers, roi d'Assyrie ». Chef de guerre et grand prêtre du dieu Assur, il chasse le lion pour prouver son courage et fait bâtir des palais ornés de bas-reliefs, à Kalkhu, Khorsabad et Ninive.",
+  },
+  'roi-khmer': {
+    label: 'Roi d’Angkor',
+    era: 'IXe – XVe s.',
+    text: 'Souverain « universel » (chakravartin), il tient son pouvoir du culte du dieu-roi (devaraja) qui unit le roi au divin. Bâtisseur de temples-montagnes et de grands réservoirs (barays), il fait élever Angkor Vat et le Bayon.',
   },
   prelat: {
     label: 'Évêque ou abbé',

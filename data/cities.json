@@ -2438,7 +2438,8 @@
     "rank": 2,
     "empires": [
       "china",
-      "mongols"
+      "mongols",
+      "khmer"
     ]
   },
   {
@@ -9733,6 +9734,257 @@
     "rank": 3,
     "empires": [
       "assyrie"
+    ]
+  },
+  {
+    "id": "angkor",
+    "modern": "Angkor (Siem Reap), Cambodge",
+    "names": [
+      {
+        "name": "Yashodharapura",
+        "from": 889,
+        "to": 1180
+      },
+      {
+        "name": "Angkor Thom",
+        "from": 1181
+      }
+    ],
+    "coords": [
+      103.86,
+      13.43
+    ],
+    "founded": 889,
+    "rank": 1,
+    "capitalOf": [
+      {
+        "empire": "khmer",
+        "from": 889,
+        "to": 928
+      },
+      {
+        "empire": "khmer",
+        "from": 944,
+        "to": 1431
+      }
+    ]
+  },
+  {
+    "id": "hariharalaya",
+    "modern": "Roluos (Hariharalaya), Cambodge",
+    "names": [
+      {
+        "name": "Hariharalaya"
+      }
+    ],
+    "coords": [
+      103.97,
+      13.34
+    ],
+    "founded": 802,
+    "rank": 2,
+    "capitalOf": [
+      {
+        "empire": "khmer",
+        "from": 802,
+        "to": 889
+      }
+    ]
+  },
+  {
+    "id": "mahendraparvata",
+    "modern": "Phnom Kulen, Cambodge",
+    "names": [
+      {
+        "name": "Mahendraparvata"
+      }
+    ],
+    "coords": [
+      104.19,
+      13.58
+    ],
+    "founded": 802,
+    "rank": 3
+  },
+  {
+    "id": "koh-ker",
+    "modern": "Koh Ker, Cambodge",
+    "names": [
+      {
+        "name": "Chok Gargyar"
+      }
+    ],
+    "coords": [
+      104.54,
+      13.78
+    ],
+    "founded": 928,
+    "rank": 2,
+    "capitalOf": [
+      {
+        "empire": "khmer",
+        "from": 928,
+        "to": 944
+      }
+    ]
+  },
+  {
+    "id": "lopburi",
+    "modern": "Lopburi, Thaïlande",
+    "names": [
+      {
+        "name": "Lavo",
+        "to": 1350
+      },
+      {
+        "name": "Lopburi",
+        "from": 1351
+      }
+    ],
+    "coords": [
+      100.91,
+      14.8
+    ],
+    "founded": 600,
+    "rank": 2
+  },
+  {
+    "id": "phimai",
+    "modern": "Phimai, Thaïlande",
+    "names": [
+      {
+        "name": "Vimayapura"
+      }
+    ],
+    "coords": [
+      102.49,
+      15.22
+    ],
+    "founded": 1000,
+    "rank": 3
+  },
+  {
+    "id": "wat-phou",
+    "modern": "Wat Phou (Champassak), Laos",
+    "names": [
+      {
+        "name": "Lingapura"
+      }
+    ],
+    "coords": [
+      105.83,
+      14.85
+    ],
+    "founded": 500,
+    "rank": 3
+  },
+  {
+    "id": "preah-khan-kompong-svay",
+    "modern": "Preah Khan de Kompong Svay, Cambodge",
+    "names": [
+      {
+        "name": "Nagarajayashri"
+      }
+    ],
+    "coords": [
+      104.86,
+      13.82
+    ],
+    "founded": 1191,
+    "rank": 3
+  },
+  {
+    "id": "banteay-chhmar",
+    "modern": "Banteay Chhmar, Cambodge",
+    "names": [
+      {
+        "name": "Banteay Chhmar"
+      }
+    ],
+    "coords": [
+      103.09,
+      14.02
+    ],
+    "founded": 1200,
+    "rank": 3
+  },
+  {
+    "id": "vijaya",
+    "modern": "Vijaya (Cha Ban, Binh Dinh), Vietnam",
+    "names": [
+      {
+        "name": "Vijaya"
+      }
+    ],
+    "coords": [
+      109.05,
+      13.87
+    ],
+    "founded": 1000,
+    "destroyed": 1471,
+    "rank": 2
+  },
+  {
+    "id": "sukhothai",
+    "modern": "Sukhothaï (Vieux Sukhothaï), Thaïlande",
+    "names": [
+      {
+        "name": "Sukhothaï"
+      }
+    ],
+    "coords": [
+      99.7,
+      17.02
+    ],
+    "founded": 1238,
+    "rank": 2
+  },
+  {
+    "id": "ayutthaya",
+    "modern": "Ayutthaya, Thaïlande",
+    "names": [
+      {
+        "name": "Ayutthaya"
+      }
+    ],
+    "coords": [
+      100.56,
+      14.36
+    ],
+    "founded": 1351,
+    "rank": 2
+  },
+  {
+    "id": "phnom-penh",
+    "modern": "Phnom Penh, Cambodge",
+    "names": [
+      {
+        "name": "Phnom Penh"
+      }
+    ],
+    "coords": [
+      104.92,
+      11.56
+    ],
+    "founded": 1372,
+    "rank": 2
+  },
+  {
+    "id": "nghe-an",
+    "modern": "Nghe An (Vinh), Vietnam",
+    "names": [
+      {
+        "name": "Nghe An"
+      }
+    ],
+    "coords": [
+      105.7,
+      18.68
+    ],
+    "founded": 1000,
+    "rank": 3,
+    "empires": [
+      "khmer"
     ]
   }
 ]

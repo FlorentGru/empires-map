@@ -1,0 +1,326 @@
+[
+  {
+    "id": "jayavarman-ii",
+    "name": "Jayavarman II",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "died": 835,
+    "title": "Fondateur du royaume d’Angkor (vers 802-835)",
+    "bio": "Jayavarman II est le fondateur traditionnel du royaume d’Angkor. Tout ce que l’on sait de lui vient d’une inscription gravée en 1052, à Sdok Kak Thom, plus de deux siècles après sa mort : la prudence s’impose. Selon ce texte, il revient d’un séjour « à Java », mot dont le sens est discuté (îles de la Sonde, ou Champa). Il unit les principautés khmères et se fait consacrer vers 802 sur le Phnom Kulen, par un brahmane nommé Hiranyadama. Le rite fait de lui un souverain universel (chakravartin) et déclare le pays indépendant de Java. Il crée aussi le culte du devaraja, le « dieu-roi », dont on discute encore la nature exacte : une statue, un linga, un titre royal. Il change plusieurs fois de résidence, de Hariharalaya à Mahendraparvata, et meurt en 835 à Hariharalaya. Les fouilles récentes ont montré qu’une vraie ville a existé sur le Phnom Kulen. Les rois khmers suivants se réclameront tous de son héritage.",
+    "keyFacts": [
+      "Vers 802 : consacré souverain universel sur le Phnom Kulen",
+      "Fonde Mahendraparvata, ville de la montagne sacrée",
+      "Crée le culte du devaraja, selon l’inscription de Sdok Kak Thom (1052)",
+      "835 : meurt à Hariharalaya, selon la même inscription"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman II",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_II"
+      },
+      {
+        "label": "Wikipédia — Phnom Kulen",
+        "url": "https://fr.wikipedia.org/wiki/Phnom_Kulen"
+      }
+    ]
+  },
+  {
+    "id": "indravarman-i",
+    "name": "Indravarman Ier",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "died": 889,
+    "title": "Bâtisseur du Bakong et du premier grand baray (877-889)",
+    "bio": "Indravarman Ier monte sur le trône en 877. Son lien de parenté avec Jayavarman II n’est pas clair : peut-être par sa mère. Il s’installe à Hariharalaya, l’actuelle Roluos, et en fait une vraie capitale. Son premier ouvrage est l’Indratataka, un réservoir de 3,8 km sur 0,8 km, alimenté par la rivière de Roluos. Une inscription du roi se vante d’avoir fait creuser et bâtir plus que tout autre roi. En 879, il consacre Preah Ko, six tours de brique dédiées à ses ancêtres. En 881, il consacre le Bakong, pyramide de grès à cinq niveaux, qui représente le mont Meru, séjour des dieux. Ce temple-montagne devient le modèle des grands sanctuaires d’Angkor. Indravarman Ier meurt vers 889, laissant le trône à son fils Yashovarman Ier. Son règne est court mais fixe pour des siècles la forme du pouvoir khmer : un roi, un temple-montagne et un grand réservoir d’eau.",
+    "keyFacts": [
+      "877 : monte sur le trône et s’installe à Hariharalaya (Roluos)",
+      "Creuse l’Indratataka, réservoir de 3,8 km de long",
+      "879 : consacre Preah Ko ; 881 : consacre le Bakong",
+      "Vers 889 : meurt ; son fils Yashovarman Ier lui succède"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Indravarman Ier",
+        "url": "https://fr.wikipedia.org/wiki/Indravarman_Ier"
+      },
+      {
+        "label": "Wikipédia — Roluos",
+        "url": "https://fr.wikipedia.org/wiki/Roluos"
+      }
+    ]
+  },
+  {
+    "id": "yashovarman-i",
+    "name": "Yashovarman Ier",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "died": 910,
+    "title": "Fondateur de Yashodharapura, première Angkor (889-vers 910)",
+    "bio": "Yashovarman Ier succède à son père Indravarman Ier en 889. Il quitte Hariharalaya et fonde Yashodharapura, « la ville qui porte la gloire » : c’est la première cité d’Angkor, au nord de Roluos. Au centre, il fait élever le Phnom Bakheng, un temple-montagne de cinq gradins couronné de tours, sur une colline naturelle. À l’est, il creuse le Yashodharatataka, un baray de 7,5 km sur 1,8 km, bien plus grand que celui de son père. Selon ses inscriptions, il fonde aussi une centaine d’ashrams, des ermitages, dans le royaume. Ses stèles sont gravées en sanskrit et en khmer et portent une écriture indienne soignée. Sa mort est datée de 910 environ, mais la date est approximative. Ses fils lui succèdent brièvement, avant que le pouvoir ne passe à Jayavarman IV. Yashovarman Ier a surtout laissé son nom à la ville qui deviendra, pour cinq siècles, la capitale des Khmers.",
+    "keyFacts": [
+      "889 : monte sur le trône et fonde Yashodharapura",
+      "Vers 900 : achève le Phnom Bakheng",
+      "Creuse le Yashodharatataka, baray de 7,5 km de long",
+      "Vers 910 : mort (date approximative)"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Yasovarman Ier",
+        "url": "https://fr.wikipedia.org/wiki/Yasovarman_Ier"
+      },
+      {
+        "label": "Wikipédia — Phnom Bakheng",
+        "url": "https://fr.wikipedia.org/wiki/Phnom_Bakheng"
+      }
+    ]
+  },
+  {
+    "id": "rajendravarman-ii",
+    "name": "Rajendravarman II",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "died": 968,
+    "title": "Roi qui ramène la capitale à Angkor (944-968)",
+    "bio": "Rajendravarman II prend le pouvoir en 944, à la mort de Harshavarman II. Il appartient à la lignée royale, mais les détails de sa parenté sont discutés. Il ramène la capitale de Koh Ker à Yashodharapura, et la ville ne sera plus quittée. On lui doit deux grands temples : l’Est Mébon (952), bâti sur une île du grand baray oriental, et le Pre Rup (961), une pyramide de grès et de latérite. Il mène aussi la guerre : vers 950, une armée khmère pille le sanctuaire chame de Po Nagar, près de Nha Trang, et emporte une statue d’or de la déesse. Les Chams la remplaceront par une statue de pierre en 965. Cette expédition est un raid, sans occupation. Rajendravarman II règne jusqu’en 968 et laisse un royaume calme à son fils Jayavarman V. C’est sous son règne que le brahmane Yajnavaraha bâtit Banteay Srei, consacré en 967.",
+    "keyFacts": [
+      "944 : monte sur le trône et ramène la capitale à Yashodharapura",
+      "952 : consacre l’Est Mébon ; 961 : le Pre Rup",
+      "Vers 950 : raid contre le Champa, statue d’or de Po Nagar emportée",
+      "968 : meurt ; son fils Jayavarman V lui succède"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Rajendravarman II",
+        "url": "https://fr.wikipedia.org/wiki/Rajendravarman_II"
+      },
+      {
+        "label": "Wikipédia — Pre Rup",
+        "url": "https://fr.wikipedia.org/wiki/Pre_Rup"
+      }
+    ]
+  },
+  {
+    "id": "yajnavaraha",
+    "name": "Yajnavaraha",
+    "archetype": "sage",
+    "faction": "khmers",
+    "title": "Brahmane, fondateur de Banteay Srei",
+    "bio": "Yajnavaraha est un brahmane du Xe siècle, petit-fils du roi Harshavarman Ier. Il est le précepteur du futur roi Jayavarman V et un proche conseiller de Rajendravarman II. Les inscriptions du temple de Banteay Srei, qu’il fait élever à Isvarapura vers 960-967, nous renseignent sur lui : elles vantent sa science, sa piété et sa générosité, dans un style très travaillé. Le temple est consacré en 967. Fait rare, ce n’est pas un temple royal : il est bâti par un dignitaire, avec l’accord du roi. Il est de petite taille, en grès rose finement sculpté, et dédié à Shiva. Ses dates de naissance et de mort ne sont pas connues. Banteay Srei montre que, au Xe siècle, les brahmanes forment un groupe puissant à la cour. Le temple, redécouvert par les Français en 1914, est aujourd’hui l’un des plus admirés d’Angkor.",
+    "keyFacts": [
+      "Petit-fils de Harshavarman Ier ; précepteur de Jayavarman V",
+      "Fait bâtir Isvarapura, aujourd’hui Banteay Srei",
+      "967 : consacre le temple, en grès rose",
+      "Fait rare : un temple bâti par un dignitaire, non par un roi"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Banteay Srei",
+        "url": "https://fr.wikipedia.org/wiki/Banteay_Srei"
+      },
+      {
+        "label": "Wikipédia — Jayavarman V",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_V"
+      }
+    ]
+  },
+  {
+    "id": "suryavarman-i",
+    "name": "Suryavarman Ier",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "died": 1050,
+    "title": "Roi conquérant du Ménam (1002-1050)",
+    "bio": "Suryavarman Ier se proclame roi en 1002, alors que deux rois se disputent le trône d’Angkor. Son origine est discutée : un prince venu de la péninsule malaise, selon certains, ou un Khmer d’une branche éloignée. Il ne l’emporte qu’en 1010, après huit ans de guerre civile contre Jayaviravarman. Une fois maître du pays, il exige un serment de fidélité des dignitaires et réorganise le royaume. Il agrandit le territoire vers l’ouest : plateau de Khorat, bassin du Ménam, Lopburi. Il fait bâtir ou agrandir des sanctuaires comme Phimai, et lance sans doute le baray occidental. Il est lui-même d’inspiration bouddhique (son nom posthume contient « Nirvana »), mais il protège aussi les cultes hindous. Une inscription chola mentionne un char qu’il envoie au roi de l’Inde du Sud, Rajendra Ier : la date en est incertaine. Il meurt en 1050 et laisse un royaume élargi et mieux tenu.",
+    "keyFacts": [
+      "1002 : se proclame roi ; 1010 : l’emporte sur son rival",
+      "Impose un serment de fidélité aux dignitaires",
+      "Étend le royaume au plateau de Khorat et à Lopburi",
+      "1050 : meurt ; son fils Udayadityavarman II lui succède"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Suryavarman Ier",
+        "url": "https://fr.wikipedia.org/wiki/Suryavarman_Ier"
+      },
+      {
+        "label": "Wikipédia — Lopburi",
+        "url": "https://fr.wikipedia.org/wiki/Lopburi"
+      }
+    ]
+  },
+  {
+    "id": "suryavarman-ii",
+    "name": "Suryavarman II",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "died": 1150,
+    "title": "Bâtisseur d’Angkor Vat (1113-vers 1150)",
+    "bio": "Suryavarman II prend le trône en 1113. Selon les inscriptions, il bat en combat un autre prétendant en sautant sur son éléphant, comme Garuda sur un serpent : le récit est un panégyrique. C’est un fervent de Vishnu et il lance Angkor Vat, le plus grand temple de pierre du monde, bâti entre 1113 et 1150 environ. Sa politique extérieure est active. Il envoie des ambassades à la Chine des Song (1116, 1120, 1129), attaque le Dai Viet à Nghe An (1128, 1132, 1138) et prend Vijaya, capitale du Champa, en 1145. Ces conquêtes ne durent pas : les Chams chassent les Khmers en 1149, et une dernière offensive contre le Dai Viet échoue vers 1150. On ne connaît pas avec certitude les circonstances de sa mort. Son nom posthume est Paramavishnuloka, « celui qui est allé au séjour suprême de Vishnu ». Angkor Vat est peut-être son tombeau, ce que les historiens discutent.",
+    "keyFacts": [
+      "1113 : monte sur le trône ; début d’Angkor Vat",
+      "1116 : ambassade à la cour des Song de Chine",
+      "1145 : prise de Vijaya, capitale du Champa",
+      "Vers 1150 : mort ; nom posthume Paramavishnuloka"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Suryavarman II",
+        "url": "https://fr.wikipedia.org/wiki/Suryavarman_II"
+      },
+      {
+        "label": "Wikipédia — Angkor Vat",
+        "url": "https://fr.wikipedia.org/wiki/Angkor_Vat"
+      }
+    ]
+  },
+  {
+    "id": "jaya-indravarman-iv",
+    "name": "Jaya Indravarman IV",
+    "archetype": "roi",
+    "faction": "chams",
+    "title": "Roi du Champa, vainqueur d’Angkor en 1177",
+    "bio": "Jaya Indravarman IV est un roi du Champa, le royaume des Chams, qui tenait la côte du centre du Vietnam actuel. Il règne à partir de 1167 environ. Il a connu l’occupation de sa capitale Vijaya par les Khmers de Suryavarman II en 1145 et il prépare sa revanche. En 1177, selon une chronique chinoise, il lance une flotte qui remonte le Mékong, puis le Tonlé Sap, et saccage Angkor. Le roi khmer est tué. Les Chams occupent la région pendant au moins quatre ans. Cette victoire est la plus grande de leur histoire, mais elle provoque la réaction de Jayavarman VII. En 1190, selon les sources khmères et chames, l’armée de ce dernier prend Vijaya et capture Jaya Indravarman IV, qui est emmené à Angkor. Son sort ensuite n’est pas connu.",
+    "keyFacts": [
+      "Vers 1167 : monte sur le trône du Champa",
+      "1177 : sa flotte saccage Angkor ; le roi khmer est tué",
+      "Occupe la région d’Angkor pendant au moins quatre ans",
+      "1190 : capturé à Vijaya par les Khmers de Jayavarman VII"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Champā",
+        "url": "https://fr.wikipedia.org/wiki/Champa"
+      },
+      {
+        "label": "Wikipédia — Jayavarman VII",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+      }
+    ]
+  },
+  {
+    "id": "jayavarman-vii",
+    "name": "Jayavarman VII",
+    "archetype": "roi-khmer",
+    "faction": "khmers",
+    "born": 1125,
+    "died": 1218,
+    "title": "Roi libérateur et bâtisseur d’Angkor Thom (1181-vers 1218)",
+    "bio": "Jayavarman VII naît vers 1125. Il guerroie loin d’Angkor quand les Chams saccagent la ville en 1177. À son retour, il rassemble une armée, chasse les occupants et se fait couronner en 1181. Son règne, long d’une trentaine d’années, est le plus grand de l’histoire khmère. Il est bouddhiste mahayaniste, et se présente dans les inscriptions comme un roi qui souffre des maux de son peuple. Il fait construire Angkor Thom et le Bayon aux visages géants, Ta Prohm (1186), Preah Khan (1191), Banteay Chhmar et de nombreux autres sanctuaires. Selon la stèle de Ta Prohm, il fonde 102 hôpitaux, chiffre à prendre avec prudence. Il fait aussi bâtir des gîtes d’étape sur les routes. Il envahit le Champa, prend Vijaya en 1190 et tient le pays sous tutelle jusqu’en 1220. Il meurt vers 1218, après avoir porté le royaume à sa plus grande extension.",
+    "keyFacts": [
+      "1177 : Angkor saccagée par les Chams, alors qu’il est loin",
+      "1181 : chasse les Chams et se fait couronner",
+      "1190-1203 : conquête du Champa",
+      "Vers 1218 : mort ; le royaume est à son sommet"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman VII",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+      },
+      {
+        "label": "Wikipédia — Bayon",
+        "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)"
+      }
+    ]
+  },
+  {
+    "id": "jayarajadevi",
+    "name": "Jayarajadevi",
+    "archetype": "imperatrice",
+    "faction": "khmers",
+    "title": "Première épouse de Jayavarman VII",
+    "bio": "Jayarajadevi est la première épouse de Jayavarman VII. Nous la connaissons surtout par une stèle gravée en sanskrit, trouvée près du Phimeanakas, à Angkor, et composée par sa sœur aînée, Indradevi. Le texte raconte que, pendant que son mari était loin d’Angkor (au Champa), elle jeûna et fit pénitence, dans l’espoir de le voir revenir. Sa sœur Indradevi lui enseigna alors la doctrine du Bouddha, ce qui la consola. On sait qu’elle meurt avant que le roi ne se remarie, mais la date de son décès n’est pas connue. Après sa mort, Jayavarman VII épouse sa sœur aînée Indradevi. Ce portrait est celui d’une reine pieuse et lettrée, mais il vient d’un texte favorable à la famille royale. Aucune autre source ne la mentionne, ce qui limite ce que l’on peut affirmer avec certitude.",
+    "keyFacts": [
+      "Première épouse de Jayavarman VII",
+      "Pratique des austérités pendant son absence, selon la stèle du Phimeanakas",
+      "Instruite au bouddhisme par sa sœur Indradevi",
+      "Sa mort n’est pas datée ; le roi épouse ensuite Indradevi"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman VII",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+      },
+      {
+        "label": "Wikipédia — Phimeanakas",
+        "url": "https://fr.wikipedia.org/wiki/Phimeanakas"
+      }
+    ]
+  },
+  {
+    "id": "indradevi",
+    "name": "Indradevi",
+    "archetype": "imperatrice",
+    "faction": "khmers",
+    "title": "Épouse de Jayavarman VII et enseignante bouddhiste",
+    "bio": "Indradevi est la sœur aînée de Jayarajadevi. Elle épouse Jayavarman VII après la mort de sa sœur. Elle est connue par une stèle sanskrite, gravée au Phimeanakas, qu’elle aurait rédigée en l’honneur de sa sœur. Ce texte, d’une grande culture, est l’un des rares où l’on lit la voix d’une femme khmère. Selon la stèle, elle est la première à enseigner le bouddhisme à sa sœur, et elle devient ensuite professeur dans les temples royaux. Selon la stèle, elle devient ensuite professeur dans des établissements bouddhiques et y forme de jeunes femmes, avec le soutien du roi. Les dates de sa naissance et de sa mort ne sont pas connues, mais elle a vécu au tournant du XIIIe siècle. Elle est un exemple du rôle élevé que pouvaient tenir certaines femmes à la cour d’Angkor.",
+    "keyFacts": [
+      "Sœur aînée de la reine Jayarajadevi",
+      "Épouse Jayavarman VII après la mort de sa sœur",
+      "Auteur présumé de la stèle sanskrite du Phimeanakas",
+      "Enseigne le bouddhisme et forme de jeunes femmes, selon la stèle"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman VII",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+      },
+      {
+        "label": "Wikipédia — Phimeanakas",
+        "url": "https://fr.wikipedia.org/wiki/Phimeanakas"
+      }
+    ]
+  },
+  {
+    "id": "zhou-daguan",
+    "name": "Zhou Daguan",
+    "archetype": "diplomate",
+    "faction": "chinois",
+    "born": 1266,
+    "died": 1346,
+    "title": "Diplomate chinois, témoin d’Angkor en 1296-1297",
+    "bio": "Zhou Daguan est un lettré de Wenzhou, né vers 1266. En 1295, il rejoint une ambassade envoyée au Cambodge par l’empereur mongol Temür Khan, de la dynastie Yuan. Il arrive à Angkor en 1296 et y reste près d’un an. À son retour, il écrit le Zhenla fengtu ji, « Mémoire sur les coutumes du Cambodge », seul récit détaillé d’Angkor à son apogée. Il décrit les palais, le Bayon (qu’il appelle une tour d’or), les marchés tenus par des femmes, les esclaves, les cérémonies royales et les trois religions du pays. Il raconte aussi que le riz y donne plusieurs récoltes par an, ce qui est discuté. Son livre est traduit en français par Abel Rémusat en 1819, bien avant la redécouverte des temples par les Européens. Zhou Daguan est un étranger qui maîtrise mal la langue locale, et son témoignage doit être lu avec prudence. Il meurt vers 1346.",
+    "keyFacts": [
+      "1295 : part en ambassade vers le Cambodge",
+      "1296-1297 : séjourne à Angkor sous Indravarman III",
+      "Écrit le Mémoire sur les coutumes du Cambodge",
+      "1819 : première traduction française par Abel Rémusat"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Zhou Daguan",
+        "url": "https://fr.wikipedia.org/wiki/Zhou_Daguan"
+      },
+      {
+        "label": "Wikipédia — Dynastie Yuan",
+        "url": "https://fr.wikipedia.org/wiki/Dynastie_Yuan"
+      }
+    ]
+  },
+  {
+    "id": "ramathibodi-i",
+    "name": "Ramathibodi Ier",
+    "archetype": "roi",
+    "faction": "siamois",
+    "born": 1314,
+    "died": 1369,
+    "title": "Fondateur d’Ayutthaya (1351-1369)",
+    "bio": "Ramathibodi Ier, né U Thong vers 1314, est le fondateur du royaume d’Ayutthaya. Son origine est discutée : les sources le font venir de Lopburi, de Phetchaburi ou du nord. En 1351, il fonde Ayutthaya sur une île du Ménam, à environ 80 km au nord de l’actuelle Bangkok. Il prend le nom de Ramathibodi et se fait couronner. Il étend son influence sur la région de Lopburi, ancien bastion khmer, et sur une partie du bassin du Ménam. On lui attribue des lois et une administration. Selon les chroniques thaïes, son fils Ramesuan prend Angkor vers 1353, mais ces récits sont tardifs et peu fiables. Il meurt en 1369. Son royaume deviendra pendant quatre siècles l’une des grandes puissances du Sud-Est asiatique, et c’est lui qui prendra la place de l’empire khmer dans la région.",
+    "keyFacts": [
+      "Vers 1314 : naissance d’U Thong",
+      "1351 : fonde Ayutthaya et prend le nom de Ramathibodi",
+      "Étend son pouvoir sur Lopburi et le bassin du Ménam",
+      "1369 : mort ; le royaume subsistera jusqu’en 1767"
+    ],
+    "sources": [
+      {
+        "label": "Wikipédia — Ramathibodi Ier",
+        "url": "https://fr.wikipedia.org/wiki/Ramathibodi_Ier"
+      },
+      {
+        "label": "Wikipédia — Royaume d’Ayutthaya",
+        "url": "https://fr.wikipedia.org/wiki/Royaume_d'Ayutthaya"
+      }
+    ]
+  }
+]

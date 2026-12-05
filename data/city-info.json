@@ -831,5 +831,38 @@
     ],
     "population": "peut-être 100 000 à 150 000 habitants vers 650 av. J.-C. (estimation incertaine)",
     "wikipedia": "https://fr.wikipedia.org/wiki/Ninive"
+  },
+  {
+    "id": "angkor",
+    "summary": "Angkor, près de Siem Reap, est la capitale des rois khmers de 889 à 1431, sous le nom de Yashodharapura puis d’Angkor Thom. Autour de ses temples-montagnes (Bakheng, Baphuon, Angkor Vat, Bayon), de ses grands réservoirs et de ses canaux, elle forme l’une des plus vastes agglomérations préindustrielles du monde. Abandonnée comme capitale vers 1431, elle reste un lieu de pèlerinage bouddhique.",
+    "facts": [
+      "889 : Yashovarman Ier fonde Yashodharapura, première Angkor",
+      "1150 : Angkor Vat s’achève sous Suryavarman II",
+      "1177 : saccagée par les Chams",
+      "1181 : Jayavarman VII la libère et bâtit Angkor Thom"
+    ],
+    "population": "jusqu’à 750 000 habitants dans l’agglomération vers 1150 (estimation incertaine)",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Angkor"
+  },
+  {
+    "id": "hariharalaya",
+    "summary": "Hariharalaya, aujourd’hui Roluos, à quinze kilomètres au sud-est de Siem Reap, est la capitale des premiers rois d’Angkor, de Jayavarman II à Indravarman Ier. On y trouve le baray Indratataka, aujourd’hui presque comblé, et les temples de Preah Ko (879) et du Bakong (881), premier grand temple-montagne en grès. Le site est abandonné en 889 au profit de Yashodharapura.",
+    "facts": [
+      "802 : Jayavarman II y installe le royaume, d’après la tradition",
+      "877 : Indravarman Ier en fait sa capitale",
+      "881 : consécration du Bakong",
+      "889 : la capitale est transférée à Yashodharapura"
+    ],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Roluos"
+  },
+  {
+    "id": "koh-ker",
+    "summary": "Koh Ker, à une centaine de kilomètres au nord-est d’Angkor, est la capitale du roi Jayavarman IV entre 928 et 944. On y a retrouvé des dizaines de temples, dont la pyramide de sept gradins de Prasat Thom (environ 36 mètres), un grand réservoir et de nombreuses statues. Son abandon rapide laisse un ensemble de monuments préservé dans la forêt.",
+    "facts": [
+      "928 : Jayavarman IV s’y installe avec sa cour",
+      "930 : construction de Prasat Thom, pyramide à sept gradins",
+      "944 : la capitale revient à Yashodharapura sous Rajendravarman II"
+    ],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Koh_Ker"
   }
 ]

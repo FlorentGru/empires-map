@@ -1,0 +1,222 @@
+[
+  {
+    "id": "devaraja",
+    "name": "Le culte du devaraja",
+    "year": 802,
+    "approx": true,
+    "place": "Phnom Kulen",
+    "at": [
+      104.19,
+      13.58
+    ],
+    "inventor": "Jayavarman II",
+    "category": "administration",
+    "description": "Selon l’inscription de Sdok Kak Thom, Jayavarman II fait célébrer au Phnom Kulen un rite qui lie le roi au dieu Shiva : le culte du devaraja, le « dieu-roi ». Les historiens ne savent pas si c’était une statue, un linga ou un titre. L’idée de roi divin existait déjà en Inde ; les Khmers en font la base de leur monarchie.",
+    "impact": "Le roi n’est plus un simple chef de guerre : il est relié aux dieux, ce qui donne à la monarchie khmère une légitimité durable pendant plusieurs siècles.",
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman II",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_II"
+      },
+      {
+        "label": "Wikipédia — Empire khmer",
+        "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+      }
+    ]
+  },
+  {
+    "id": "barays",
+    "name": "Les barays, réservoirs géants",
+    "year": 877,
+    "approx": true,
+    "place": "Hariharalaya (Roluos)",
+    "at": [
+      103.97,
+      13.34
+    ],
+    "inventor": "Indravarman Ier",
+    "category": "technique",
+    "description": "Indravarman Ier fait creuser l’Indratataka, un bassin de 3,8 km sur 0,8 km, alimenté par une rivière. D’autres barays suivent, dont le baray occidental de 8 km. Servaient-ils à irriguer les rizières, à réguler les crues ou à symboliser les océans autour du mont Meru ? Les historiens débattent. Il ne s’agit pas d’une première mondiale, mais ces bassins sont d’une échelle exceptionnelle.",
+    "impact": "Un réseau de réservoirs, de digues et de canaux permet de stocker l’eau pour la saison sèche et marque l’autorité du roi sur le paysage.",
+    "sources": [
+      {
+        "label": "Wikipédia — Baray",
+        "url": "https://fr.wikipedia.org/wiki/Baray"
+      },
+      {
+        "label": "Wikipédia — Roluos",
+        "url": "https://fr.wikipedia.org/wiki/Roluos"
+      }
+    ]
+  },
+  {
+    "id": "temple-montagne",
+    "name": "Le temple-montagne en grès",
+    "year": 881,
+    "place": "Bakong (Hariharalaya)",
+    "at": [
+      103.97,
+      13.33
+    ],
+    "inventor": "Indravarman Ier",
+    "category": "architecture",
+    "description": "Le Bakong, consacré en 881, est la première grande pyramide en grès des Khmers : cinq gradins, huit tours satellites, éléphants de pierre aux angles. L’idée du temple-montagne, qui représente le mont Meru des dieux, vient de l’Inde et de Java ; les Khmers la reprennent à grande échelle et en font le modèle d’Angkor.",
+    "impact": "Le temple-montagne devient le centre de chaque capitale : le roi y place son linga et relie la ville au cosmos des dieux.",
+    "sources": [
+      {
+        "label": "Wikipédia — Bakong",
+        "url": "https://fr.wikipedia.org/wiki/Bakong"
+      },
+      {
+        "label": "Wikipédia — Angkor",
+        "url": "https://fr.wikipedia.org/wiki/Angkor"
+      }
+    ]
+  },
+  {
+    "id": "gres-laterite",
+    "name": "Le grès et la latérite, sans mortier",
+    "year": 900,
+    "approx": true,
+    "place": "Phnom Bakheng",
+    "at": [
+      103.86,
+      13.433
+    ],
+    "category": "architecture",
+    "description": "Les temples d’Angkor sont faits de blocs de grès extraits des carrières du Phnom Kulen et acheminés par les canaux, et de latérite, une roche rouge et poreuse, pour les fondations et les murs. Les pierres sont taillées pour s’emboîter, sans mortier. Les briques précèdent ce choix ; le Phnom Bakheng (vers 900) est l’un des premiers grands exemples de ce mélange.",
+    "impact": "La pierre taillée à sec permet des édifices immenses et durables : ils tiennent encore mille ans plus tard, malgré la forêt et les séismes.",
+    "sources": [
+      {
+        "label": "Wikipédia — Phnom Bakheng",
+        "url": "https://fr.wikipedia.org/wiki/Phnom_Bakheng"
+      },
+      {
+        "label": "Wikipédia — Angkor",
+        "url": "https://fr.wikipedia.org/wiki/Angkor"
+      }
+    ]
+  },
+  {
+    "id": "vieux-khmer",
+    "name": "Le vieux khmer, langue des inscriptions",
+    "year": 889,
+    "approx": true,
+    "place": "Yashodharapura (Angkor)",
+    "at": [
+      103.86,
+      13.43
+    ],
+    "category": "ecriture",
+    "description": "Les rois d’Angkor font graver sur des stèles de pierre des textes en sanskrit (pour l’éloge des dieux et du roi) et en vieux khmer (pour les listes de terres, de serviteurs et de dons). Cette écriture, dérivée d’un alphabet indien, existait déjà au VIIe siècle ; c’est son emploi administratif à grande échelle qui est nouveau. Elle est notre principale source d’histoire.",
+    "impact": "Ces inscriptions permettent de reconstituer la chronologie des règnes, l’économie des temples et la vie des villages à l’époque d’Angkor.",
+    "sources": [
+      {
+        "label": "Wikipédia — Alphasyllabaire khmer",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89criture_khm%C3%A8re"
+      },
+      {
+        "label": "Wikipédia — Empire khmer",
+        "url": "https://fr.wikipedia.org/wiki/Empire_khmer"
+      }
+    ]
+  },
+  {
+    "id": "bas-reliefs",
+    "name": "Les bas-reliefs narratifs d’Angkor Vat",
+    "year": 1150,
+    "approx": true,
+    "place": "Angkor Vat",
+    "at": [
+      103.867,
+      13.4125
+    ],
+    "inventor": "Suryavarman II",
+    "category": "architecture",
+    "description": "Les galeries d’Angkor Vat sont couvertes sur des centaines de mètres de bas-reliefs qui racontent des épopées indiennes (Mahabharata, Ramayana), l’enfer et le paradis, mais aussi un cortège historique de Suryavarman II avec ses soldats, dont des « Syam ». Les Khmers n’inventent pas les reliefs, mais ils en font un livre de pierre continu.",
+    "impact": "Ces murs sculptés sont une source historique : ils montrent des armées, des vêtements, des navires et des scènes quotidiennes du Moyen Âge asiatique.",
+    "sources": [
+      {
+        "label": "Wikipédia — Angkor Vat",
+        "url": "https://fr.wikipedia.org/wiki/Angkor_Vat"
+      },
+      {
+        "label": "Wikipédia — Suryavarman II",
+        "url": "https://fr.wikipedia.org/wiki/Suryavarman_II"
+      }
+    ]
+  },
+  {
+    "id": "hopitaux",
+    "name": "Les hôpitaux de Jayavarman VII",
+    "year": 1186,
+    "place": "Ta Prohm (Angkor)",
+    "at": [
+      103.89,
+      13.435
+    ],
+    "inventor": "Jayavarman VII",
+    "category": "medecine",
+    "description": "La stèle de Ta Prohm (1186) mentionne 102 hôpitaux (arogyashala) fondés par Jayavarman VII dans tout le royaume. Chaque établissement a un personnel, des médicaments et des rations fixés par écrit. Le chiffre est peut-être exagéré, mais des stèles et des vestiges d’hôpitaux ont été retrouvés. Des soins gratuits existaient ailleurs (Inde, Ceylan) : l’originalité est l’ampleur du réseau.",
+    "impact": "Un réseau d’établissements de soins financé par le roi, avec du personnel et des vivres fixés par écrit, est rare au Moyen Âge.",
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman VII",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+      },
+      {
+        "label": "Wikipédia — Ta Prohm",
+        "url": "https://fr.wikipedia.org/wiki/Ta_Prohm"
+      }
+    ]
+  },
+  {
+    "id": "gites-etape",
+    "name": "Les routes royales et les gîtes d’étape",
+    "year": 1200,
+    "approx": true,
+    "place": "Angkor et routes du royaume",
+    "at": [
+      103.86,
+      13.44
+    ],
+    "inventor": "Jayavarman VII",
+    "category": "administration",
+    "description": "Jayavarman VII fait aménager des routes depuis Angkor vers les provinces, notamment vers Phimai. Les inscriptions mentionnent 121 « maisons du feu », des gîtes d’étape où les voyageurs trouvent abri et feu. Des vestiges de ces haltes et de ponts de pierre ont été retrouvés. Le chiffre vient de la propagande royale et reste approximatif.",
+    "impact": "Un réseau de routes et de haltes relie la capitale aux provinces : il accélère les armées, le commerce, les messages et les pèlerins.",
+    "sources": [
+      {
+        "label": "Wikipédia — Jayavarman VII",
+        "url": "https://fr.wikipedia.org/wiki/Jayavarman_VII"
+      },
+      {
+        "label": "Wikipédia — Phimai",
+        "url": "https://fr.wikipedia.org/wiki/Prasat_Hin_Phimai"
+      }
+    ]
+  },
+  {
+    "id": "riz-recoltes",
+    "name": "Le riz à plusieurs récoltes par an",
+    "year": 1296,
+    "approx": true,
+    "place": "Plaine du Tonlé Sap",
+    "at": [
+      103.95,
+      13.2
+    ],
+    "category": "agriculture",
+    "description": "Zhou Daguan écrit en 1296-1297 que l’on récolte le riz trois ou quatre fois par an au Cambodge. L’affirmation est discutée : certains y voient des champs plantés à des dates décalées, d’autres une riziculture irriguée et à cycle court. Les barays et les crues du Tonlé Sap ont sans doute permis plusieurs cultures dans certaines zones.",
+    "impact": "Si l’on cultive le riz à plusieurs récoltes, le royaume peut nourrir une population très nombreuse, ce qui fait la force d’Angkor.",
+    "sources": [
+      {
+        "label": "Wikipédia — Zhou Daguan",
+        "url": "https://fr.wikipedia.org/wiki/Zhou_Daguan"
+      },
+      {
+        "label": "Wikipédia — Angkor",
+        "url": "https://fr.wikipedia.org/wiki/Angkor"
+      }
+    ]
+  }
+]
