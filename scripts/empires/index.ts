@@ -26,6 +26,7 @@ import { russie } from './russie.ts';
 import { fatimides } from './fatimides.ts';
 import { japon } from './japon.ts';
 import { egypte } from './egypte.ts';
+import { assyrie } from './assyrie.ts';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -52,6 +53,7 @@ export const EMPIRES: EmpireConfig[] = [
   fatimides,
   japon,
   egypte,
+  assyrie,
 ];
 
 export function getEmpire(id: string): EmpireConfig {

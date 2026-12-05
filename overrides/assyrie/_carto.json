@@ -1,0 +1,2405 @@
+{
+ "empire": "assyrie",
+ "basemapNote": "Empire composé (fromCarto) : pays Natural Earth 1:50m (Irak, Syrie, Turquie, Iran, Liban, Israël, Palestine, Jordanie, Chypre, Égypte, Koweït) découpés par des régions nommées (_regions.geojson) qui suivent le Tigre, le Zab, l’Euphrate et la côte levantine. Les instantanés historical-basemaps ne sont pas utilisés. Frontières approximatives.",
+ "steps": [
+  {
+   "id": "adad-nirari-911",
+   "year": -911,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "assurnasirpal-879",
+   "year": -879,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Bit-Adini",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume de Karkemish",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Bit-Agusi (Arpad)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qarqar-853",
+   "year": -853,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume de Karkemish",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "obelisque-841",
+   "year": -841,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume de Karkemish",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cilicie (Que)",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume d’Israël",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gouverneurs-763",
+   "year": -763,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "teglath-phalasar-745",
+   "year": -745,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume de Damas",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume d’Israël",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "damas-732",
+   "year": -732,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume d’Israël",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités philistines",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Babylonie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "samarie-722",
+   "year": -722,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités philistines",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ourartou-714",
+   "year": -714,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités philistines",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dur-sharrukin-706",
+   "year": -706,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lakish-701",
+   "year": -701,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Babylonie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ninive-690",
+   "year": -690,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Babylonie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "babylone-689",
+   "year": -689,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "assarhaddon-671",
+   "year": -671,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Égypte vassale",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Egypt)$",
+        "region": "Delta"
+       },
+       {
+        "country": "^(Egypt)$",
+        "region": "Basse vallée et Fayoum"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "thebes-663",
+   "year": -663,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Babylonie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Égypte vassale",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Egypt)$",
+        "region": "Delta"
+       },
+       {
+        "country": "^(Egypt)$",
+        "region": "Basse vallée et Fayoum"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "shamash-shum-ukin-652",
+   "year": -652,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "suse-647",
+   "year": -647,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Babylonie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bibliotheque-640",
+   "year": -640,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Israel|Palestine|Lebanon|Syria|Jordan)$",
+        "region": "Galilée"
+       },
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Samarie"
+       },
+       {
+        "country": "^(Lebanon|Syria)$",
+        "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Israel|Palestine|Egypt)$",
+        "region": "Philistie et Wadi d’Égypte"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Cilicie (Que)"
+       },
+       {
+        "country": "^(Turkey)$",
+        "region": "Tabal"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Babylonie",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Babylonie centrale"
+       },
+       {
+        "country": "^(Iraq|Kuwait)$",
+        "region": "Pays de la Mer"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Chypre",
+     "status": "vassal",
+     "source": {
+      "country": "^(Cyprus|N\\. Cyprus)$"
+     }
+    },
+    {
+     "name": "Royaume de Juda",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Israel|Palestine|Jordan)$",
+        "region": "Juda"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cités phéniciennes",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Lebanon|Syria|Israel|Palestine)$",
+        "region": "Phénicie du Sud (Tyr et Sidon)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ammon, Moab et Édom",
+     "status": "vassal",
+     "source": {
+      "union": [
+       {
+        "country": "^(Jordan|Israel|Palestine)$",
+        "region": "Transjordanie (Ammon, Moab, Édom)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "nabopolassar-626",
+   "year": -626,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Iraq)$",
+        "region": "Assyrie propre"
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Iraq)$",
+        "region": "Moyen Euphrate (Suhu)"
+       },
+       {
+        "country": "^(Iraq|Iran)$",
+        "region": "Zagros occidental"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Syrie du Nord (Arpad)"
+       },
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Karkemish"
+       },
+       {
+        "country": "^(Syria|Lebanon)$",
+        "region": "Syrie centrale (Hamath)"
+       },
+       {
+        "country": "^(Syria|Lebanon|Jordan|Israel|Palestine)$",
+        "region": "Damas"
+       },
+       {
+        "country": "^(Syria|Iraq|Jordan)$",
+        "region": "Steppe syrienne (Palmyre)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "assur-614",
+   "year": -614,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "diff": [
+         {
+          "country": "^(Iraq)$",
+          "region": "Assyrie propre"
+         },
+         {
+          "country": "^(Iraq)$",
+          "region": "Assur (Tigre moyen)"
+         }
+        ]
+       },
+       {
+        "country": "^(Turkey|Iraq|Syria)$",
+        "region": "Haut Tigre et Tur Abdin"
+       },
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ninive-612",
+   "year": -612,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "union": [
+       {
+        "country": "^(Syria|Iraq|Turkey)$",
+        "region": "Djézireh et Khabour"
+       },
+       {
+        "country": "^(Syria|Turkey)$",
+        "region": "Bit-Adini (Til Barsip)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "harran-609",
+   "year": -609,
+   "mode": "compose",
+   "entities": [
+    {
+     "name": "Empire assyrien",
+     "status": "core",
+     "source": {
+      "inter": [
+       {
+        "country": "^(Turkey|Syria)$",
+        "region": "Harran et Balikh"
+       },
+       {
+        "union": [
+         {
+          "country": "^(Syria|Iraq|Turkey)$",
+          "region": "Djézireh et Khabour"
+         },
+         {
+          "country": "^(Syria|Turkey)$",
+          "region": "Bit-Adini (Til Barsip)"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "name": "Assur",
+   "pt": [
+    43.26,
+    35.46
+   ],
+   "where": "core",
+   "from": "adad-nirari-911",
+   "to": "nabopolassar-626"
+  },
+  {
+   "name": "Ninive",
+   "pt": [
+    43.15,
+    36.36
+   ],
+   "where": "core",
+   "from": "adad-nirari-911",
+   "to": "assur-614"
+  },
+  {
+   "name": "Kalkhu (Nimrud)",
+   "pt": [
+    43.33,
+    36.1
+   ],
+   "where": "core",
+   "from": "adad-nirari-911",
+   "to": "assur-614"
+  },
+  {
+   "name": "Arbèles",
+   "pt": [
+    44.01,
+    36.19
+   ],
+   "where": "core",
+   "from": "adad-nirari-911",
+   "to": "assur-614"
+  },
+  {
+   "name": "Harran",
+   "pt": [
+    39.03,
+    36.86
+   ],
+   "where": "core",
+   "from": "assurnasirpal-879",
+   "to": "harran-609"
+  },
+  {
+   "name": "Til Barsip",
+   "pt": [
+    38.13,
+    36.67
+   ],
+   "where": "core",
+   "from": "obelisque-841",
+   "to": "assur-614"
+  },
+  {
+   "name": "Arpad",
+   "pt": [
+    37.1,
+    36.48
+   ],
+   "where": "core",
+   "from": "teglath-phalasar-745",
+   "to": "nabopolassar-626"
+  },
+  {
+   "name": "Karkemish",
+   "pt": [
+    38.01,
+    36.83
+   ],
+   "where": "core",
+   "from": "teglath-phalasar-745",
+   "to": "nabopolassar-626"
+  },
+  {
+   "name": "Damas",
+   "pt": [
+    36.3,
+    33.51
+   ],
+   "where": "not-core",
+   "from": "adad-nirari-911",
+   "to": "obelisque-841"
+  },
+  {
+   "name": "Damas",
+   "pt": [
+    36.3,
+    33.51
+   ],
+   "where": "core",
+   "from": "damas-732",
+   "to": "bibliotheque-640"
+  },
+  {
+   "name": "Samarie",
+   "pt": [
+    35.19,
+    32.28
+   ],
+   "where": "core",
+   "from": "samarie-722",
+   "to": "bibliotheque-640"
+  },
+  {
+   "name": "Jérusalem",
+   "pt": [
+    35.23,
+    31.78
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Tyr",
+   "pt": [
+    35.25,
+    33.27
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Babylone",
+   "pt": [
+    44.42,
+    32.54
+   ],
+   "where": "core",
+   "from": "babylone-689",
+   "to": "babylone-689"
+  },
+  {
+   "name": "Babylone",
+   "pt": [
+    44.42,
+    32.54
+   ],
+   "where": "not-core",
+   "from": "nabopolassar-626"
+  },
+  {
+   "name": "Suse",
+   "pt": [
+    48.25,
+    32.19
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Memphis",
+   "pt": [
+    31.25,
+    29.85
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Tushpa (Van)",
+   "pt": [
+    43.33,
+    38.5
+   ],
+   "where": "not-core"
+  },
+  {
+   "name": "Arrapha (Kirkouk)",
+   "pt": [
+    44.39,
+    35.47
+   ],
+   "where": "core",
+   "from": "adad-nirari-911",
+   "to": "nabopolassar-626"
+  },
+  {
+   "name": "Hamath",
+   "pt": [
+    36.75,
+    35.13
+   ],
+   "where": "core",
+   "from": "teglath-phalasar-745",
+   "to": "nabopolassar-626"
+  }
+ ]
+}
