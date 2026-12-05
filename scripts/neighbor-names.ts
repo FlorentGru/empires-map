@@ -391,6 +391,8 @@ export const NEIGHBOR_NAMES: Record<string, string> = {
   Rajastan: 'Rajasthan',
   'Rajput kingdoms': 'Royaumes rajputs',
   'Rajput Clans and Small States': 'Clans rajputs et petits États',
+  'Lopburi Kingdom': 'Royaume de Lavo (Lopburi)',
+  Luva: 'Lavo (Lopburi)',
   Rajputana: 'Rajputana',
   Rajputs: 'Rajputs',
   Rashtrakuta: 'Rashtrakutas',

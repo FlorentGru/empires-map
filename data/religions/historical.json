@@ -6115,5 +6115,71 @@
       "from": -1000,
       "religion": "polytheisme"
     }
+  ],
+  "Mon state": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    }
+  ],
+  "Mon States": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    }
+  ],
+  "Lopburi Kingdom": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    }
+  ],
+  "Luva": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    }
+  ],
+  "Arakan": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    }
+  ],
+  "Malay": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    },
+    {
+      "from": 1400,
+      "religion": "islam-sunnite"
+    }
+  ],
+  "Malays": [
+    {
+      "from": 0,
+      "religion": "bouddhisme"
+    },
+    {
+      "from": 1400,
+      "religion": "islam-sunnite"
+    }
+  ],
+  "Aceh": [
+    {
+      "from": 0,
+      "religion": "hindouisme"
+    },
+    {
+      "from": 1250,
+      "religion": "islam-sunnite"
+    }
+  ],
+  "Hainan": [
+    {
+      "from": 0,
+      "religion": "religions-chinoises"
+    }
   ]
 }

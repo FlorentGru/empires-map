@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Empire khmer",
+    "summary": "Le cœur de l’empire khmer est le Cambodge, qui tourne autour d’Angkor et du Tonlé Sap. Vers 802, Jayavarman II se fait consacrer « roi universel » sur le Phnom Kulen, puis le royaume s’étend jusqu’au delta du Mékong. En 1431, selon les chroniques thaïes, Ayutthaya prend Angkor et le roi s’installe à Phnom Penh.",
+    "years": [
+      802,
+      1431
+    ]
+  },
+  {
+    "name": "Laos du Sud (tutelle)",
+    "summary": "Le sud du Laos, autour du temple de Wat Phou, est tenu par les rois khmers en simple tutelle, sans doute dès 877 sous Indravarman Ier. Son emprise s’affaiblit ensuite : vers 1296, elle est de plus en plus lâche, et en 1351 la région échappe de plus en plus au contrôle d’Angkor.",
+    "years": [
+      877,
+      1351
+    ]
+  },
+  {
+    "name": "Khorat (tutelle)",
+    "summary": "Le plateau de Khorat, dans le nord-est de la Thaïlande, est une zone de tutelle khmère. Sa présence est possible dès 889, mais incertaine ; elle est attestée autour de Phimai, Buriram et Surin sous Suryavarman Ier. En 1308, son emprise est faible et mal connue.",
+    "years": [
+      889,
+      1308
+    ]
+  },
+  {
+    "name": "Champa vassal",
+    "summary": "Le Champa, royaume cham de la côte de l’Annam, passe sous contrôle khmer par à-coups. En 1145, Suryavarman II prend Vijaya et y place un roi à sa dévotion, mais le pays se libère dès 1149. En 1190, les Khmers reprennent Vijaya et emmènent captif le roi cham Jaya Indravarman IV ; en 1203, tout le Champa, de Vijaya à Panduranga, est sous tutelle khmère.",
+    "years": [
+      1145,
+      1203
+    ]
+  },
+  {
+    "name": "Isthme malais (Grahi)",
+    "summary": "La péninsule malaise, jusqu’à Grahi (Chaiya), est revendiquée par les rois khmers dès 1145, mais mal attestée : la domination y reste discutée. Vers 1220, elle est abandonnée ou lâchement tenue, au moment où les Khmers quittent le Champa.",
+    "years": [
+      1145,
+      1220
+    ]
+  },
+  {
+    "name": "Champa (occupation d’Angkor)",
+    "summary": "En 1177, la flotte du roi cham Jaya Indravarman IV remonte le Mékong et le Tonlé Sap par surprise. Angkor est prise et pillée, et le roi khmer est tué. Les Chams occupent la ville jusqu’à ce que Jayavarman VII les en chasse en 1181.",
+    "years": [
+      1177,
+      1177
+    ]
+  },
+  {
+    "name": "Marges orientales",
+    "summary": "Les provinces de l’est du Cambodge, le long du Mékong vers Kratié, sortent divisées de l’invasion chame. En 1181, quand Jayavarman VII reprend Angkor et se fait couronner, elles ne reconnaissent encore son autorité que de loin : il doit les soumettre une à une avant de les réintégrer au royaume.",
+    "years": [
+      1181,
+      1181
+    ]
+  },
+  {
+    "name": "Principautés du Ménam",
+    "summary": "Les principautés mônes et thaïes du bassin du Ménam, autour de Lopburi (l’ancien Lavo), ont été conquises par Suryavarman Ier. Vers 1283-1296, elles échappent peu à peu à Angkor et ne versent plus qu’un tribut irrégulier, alors que le roi khmer paie lui-même tribut aux Mongols des Yuan.",
+    "years": [
+      1283,
+      1296
+    ]
+  }
+]

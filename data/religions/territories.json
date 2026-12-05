@@ -3589,5 +3589,100 @@
         "note": "Dieux égyptiens (Amon, Ptah, Osiris)."
       }
     ]
+  },
+  "khmer": {
+    "Empire khmer": [
+      {
+        "from": 802,
+        "religion": "hindouisme",
+        "minorities": [
+          "bouddhisme"
+        ],
+        "note": "Culte royal de Shiva (le linga du « dieu-roi ») et de Vishnou, mêlé aux génies locaux ; bouddhisme mahayana minoritaire. Jayavarman VII (1181-1218 env.) fait du bouddhisme mahayana la religion d’État, puis Jayavarman VIII revient au shivaïsme."
+      },
+      {
+        "from": 1308,
+        "religion": "bouddhisme",
+        "minorities": [
+          "hindouisme"
+        ],
+        "note": "Le bouddhisme theravada, venu des Mônes et de Ceylan, devient la religion du peuple ; le pali remplace le sanskrit, dont la dernière inscription date de 1327."
+      }
+    ],
+    "Laos du Sud (tutelle)": [
+      {
+        "from": 877,
+        "religion": "hindouisme",
+        "minorities": [
+          "bouddhisme"
+        ],
+        "note": "Wat Phou, sanctuaire de Shiva au pied de la montagne-linga."
+      },
+      {
+        "from": 1308,
+        "religion": "bouddhisme",
+        "minorities": [
+          "hindouisme"
+        ]
+      }
+    ],
+    "Khorat (tutelle)": [
+      {
+        "from": 889,
+        "religion": "bouddhisme",
+        "minorities": [
+          "hindouisme"
+        ],
+        "note": "Mônes et Khmers du plateau : bouddhisme et cultes brahmaniques mêlés ; Phimai est un grand temple bouddhique mahayana."
+      }
+    ],
+    "Champa vassal": [
+      {
+        "from": 1145,
+        "religion": "hindouisme",
+        "minorities": [
+          "bouddhisme"
+        ],
+        "note": "Les Chams honorent surtout Shiva (sanctuaires de Mỹ Sơn), avec une minorité bouddhiste."
+      }
+    ],
+    "Isthme malais (Grahi)": [
+      {
+        "from": 1145,
+        "religion": "bouddhisme",
+        "minorities": [
+          "hindouisme"
+        ],
+        "note": "Héritage bouddhique mahayana du royaume de Srivijaya."
+      }
+    ],
+    "Champa (occupation d’Angkor)": [
+      {
+        "from": 1177,
+        "religion": "hindouisme",
+        "minorities": [
+          "bouddhisme"
+        ]
+      }
+    ],
+    "Marges orientales": [
+      {
+        "from": 1181,
+        "religion": "hindouisme",
+        "minorities": [
+          "bouddhisme"
+        ]
+      }
+    ],
+    "Principautés du Ménam": [
+      {
+        "from": 1283,
+        "religion": "bouddhisme",
+        "minorities": [
+          "hindouisme"
+        ],
+        "note": "Mônes et Thaïs bouddhistes theravada."
+      }
+    ]
   }
 }
