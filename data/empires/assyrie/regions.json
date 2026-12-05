@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Empire assyrien",
+    "summary": "Le cœur de l’empire néo-assyrien tient le Tigre, le Khabour et le Moyen-Euphrate, autour d’Assur, de Ninive et de Kalkhu. Né vers 911 av. J.-C. avec Adad-nirari II, il atteint le Delta égyptien sous Assarhaddon, en 671 av. J.-C. Il s’effondre après la prise de Ninive en 612 av. J.-C., puis celle de Harran en 609 av. J.-C.",
+    "years": [-911, -609]
+  },
+  {
+    "name": "Bit-Adini",
+    "summary": "Principauté araméenne de la Syrie du Nord, sur l’Euphrate. Tributaire vers 879 av. J.-C., elle est conquise par Salmanazar III vers 856 av. J.-C. et passe sous administration directe, sous le nom de Til Barsip.",
+    "years": [-879, -879]
+  },
+  {
+    "name": "Royaume de Karkemish",
+    "summary": "Royaume de Syrie du Nord, sur l’Euphrate. Tributaire dès 879 av. J.-C., il figure encore parmi les tributaires de Salmanazar III vers 853 av. J.-C. Sargon II l’annexe en 717 av. J.-C.",
+    "years": [-879, -841]
+  },
+  {
+    "name": "Bit-Agusi (Arpad)",
+    "summary": "Principauté araméenne de la Syrie du Nord, dont le centre est la cité d’Arpad. Tributaire dès 879 av. J.-C., elle se range avec l’Ourartou vers 763 av. J.-C., avant d’être annexée par Teglath-Phalasar III vers 745 av. J.-C.",
+    "years": [-879, -879]
+  },
+  {
+    "name": "Cités phéniciennes",
+    "summary": "Tyr, Sidon, Byblos et Arwad, villes marchandes de la côte levantine. Dès 879 av. J.-C., Assurnasirpal II reçoit leur tribut, et vers 841 av. J.-C. Salmanazar III perçoit encore celui de Tyr et de Sidon. Tyr reste vassale jusqu’à la fin de l’empire.",
+    "years": [-879, -640]
+  },
+  {
+    "name": "Cilicie (Que)",
+    "summary": "Région côtière du sud de l’Anatolie, que les textes assyriens nomment Que. Tributaire vers 841 av. J.-C., elle fait partie de l’empire vers 706 av. J.-C.",
+    "years": [-841, -841]
+  },
+  {
+    "name": "Royaume d’Israël",
+    "summary": "Royaume du nord de la Palestine, dont Samarie est la capitale. Vers 841 av. J.-C., Jéhu paie tribut à Salmanazar III, scène peut-être figurée sur l’obélisque noir de Kalkhu. Toujours tributaire, il est amputé de la Galilée par Teglath-Phalasar III en 732 av. J.-C., avant la chute de Samarie.",
+    "years": [-841, -745]
+  },
+  {
+    "name": "Royaume de Damas",
+    "summary": "Royaume araméen de Damas, meneur de la coalition qui tient tête à Salmanazar III à Qarqar, en 853 av. J.-C. En 841 av. J.-C., l’Assyrien l’assiège sans la prendre. Quand Teglath-Phalasar III prend la ville, en 732 av. J.-C., son roi Rezin est exécuté.",
+    "years": [-745, -745]
+  },
+  {
+    "name": "Royaume de Juda",
+    "summary": "Royaume de Juda, dont Jérusalem est la capitale. Vassal dès 732 av. J.-C., ses rois Achaz puis Ézéchias paient tribut à l’Assyrie. En 701 av. J.-C., Sennachérib ravage le pays et assiège Jérusalem sans la prendre.",
+    "years": [-732, -640]
+  },
+  {
+    "name": "Cités philistines",
+    "summary": "Cités de la côte sud du Levant, dont Gaza, Ashdod et Ashkelon. Gaza paie tribut dès 732 av. J.-C., et les trois villes sont tributaires vers 722 av. J.-C. En 711 av. J.-C., Ashdod révoltée devient une province de l’empire.",
+    "years": [-732, -714]
+  },
+  {
+    "name": "Ammon, Moab et Édom",
+    "summary": "Trois royaumes voisins de la Palestine, au sud et à l’est du Jourdain. Tributaires dès 732 av. J.-C., ils le restent après la chute de Samarie, en 722 av. J.-C.",
+    "years": [-732, -640]
+  },
+  {
+    "name": "Babylonie",
+    "summary": "Babylone, cité sainte de Marduk, au cœur de la Babylonie. Teglath-Phalasar III s’en proclame roi en 729 av. J.-C., mais elle échappe souvent au contrôle assyrien. En 689 av. J.-C., Sennachérib la prend, la pille et la rase, un sacrilège pour tout l’Orient.",
+    "years": [-732, -640]
+  },
+  {
+    "name": "Chypre",
+    "summary": "Île de la Méditerranée orientale, divisée en cités-royaumes. Tributaire dès 714 av. J.-C., elle l’est encore vers 671 av. J.-C., quand dix de ses rois versent tribut à Assarhaddon.",
+    "years": [-714, -640]
+  },
+  {
+    "name": "Égypte vassale",
+    "summary": "L’Égypte du Nord, avec le Delta et Memphis, est confiée à des princes vassaux, dont Néchao de Saïs. En 671 av. J.-C., Assarhaddon bat le pharaon kouchite Taharqa et prend Memphis. En 663 av. J.-C., Assurbanipal pille Thèbes, mais l’Égypte est perdue dès 656 av. J.-C., sous Psammétique Iᵉʳ.",
+    "years": [-671, -663]
+  }
+]

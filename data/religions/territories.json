@@ -3488,5 +3488,106 @@
         "religion": "polytheisme"
       }
     ]
+  },
+  "assyrie": {
+    "Empire assyrien": [
+      {
+        "from": -911,
+        "religion": "polytheisme",
+        "note": "Dieux mésopotamiens : Assur, dieu de l’empire dont le roi est le grand prêtre, Ishtar, Nabû, Shamash, Adad. Les peuples déportés gardent leurs cultes ; à l’ouest, l’araméen devient la langue commune."
+      }
+    ],
+    "Bit-Adini": [
+      {
+        "from": -879,
+        "religion": "polytheisme"
+      }
+    ],
+    "Royaume de Karkemish": [
+      {
+        "from": -879,
+        "religion": "polytheisme"
+      }
+    ],
+    "Bit-Agusi (Arpad)": [
+      {
+        "from": -879,
+        "religion": "polytheisme"
+      }
+    ],
+    "Cités phéniciennes": [
+      {
+        "from": -879,
+        "religion": "polytheisme",
+        "note": "Melqart à Tyr, Eshmoun et Astarté à Sidon, Baal."
+      }
+    ],
+    "Cilicie (Que)": [
+      {
+        "from": -841,
+        "religion": "polytheisme"
+      }
+    ],
+    "Royaume d’Israël": [
+      {
+        "from": -841,
+        "religion": "judaisme",
+        "minorities": [
+          "polytheisme"
+        ],
+        "note": "Culte de Yahvé, dieu national, encore pratiqué à côté d’autres dieux (Baal, Ashéra) : on parle de yahvisme ; le judaïsme proprement dit se forme pendant et après l’exil à Babylone (VIe s. av. J.-C.)."
+      }
+    ],
+    "Royaume de Damas": [
+      {
+        "from": -745,
+        "religion": "polytheisme",
+        "note": "Hadad, dieu de l’orage des Araméens."
+      }
+    ],
+    "Royaume de Juda": [
+      {
+        "from": -732,
+        "religion": "judaisme",
+        "minorities": [
+          "polytheisme"
+        ],
+        "note": "Culte de Yahvé, dieu national, encore pratiqué à côté d’autres dieux (Baal, Ashéra) : on parle de yahvisme ; le judaïsme proprement dit se forme pendant et après l’exil à Babylone (VIe s. av. J.-C.)."
+      }
+    ],
+    "Cités philistines": [
+      {
+        "from": -732,
+        "religion": "polytheisme",
+        "note": "Dagon, Baal-Zebub à Eqron."
+      }
+    ],
+    "Ammon, Moab et Édom": [
+      {
+        "from": -732,
+        "religion": "polytheisme",
+        "note": "Milkom en Ammon, Kemosh en Moab, Qaus en Édom."
+      }
+    ],
+    "Babylonie": [
+      {
+        "from": -732,
+        "religion": "polytheisme",
+        "note": "Marduk, dieu de Babylone, et Nabû de Borsippa ; les rois d’Assyrie honorent les mêmes dieux."
+      }
+    ],
+    "Chypre": [
+      {
+        "from": -714,
+        "religion": "polytheisme"
+      }
+    ],
+    "Égypte vassale": [
+      {
+        "from": -671,
+        "religion": "polytheisme",
+        "note": "Dieux égyptiens (Amon, Ptah, Osiris)."
+      }
+    ]
   }
 }

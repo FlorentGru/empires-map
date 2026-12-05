@@ -346,6 +346,10 @@
        {
         "country": "^(Syria|Iraq|Jordan)$",
         "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -461,6 +465,10 @@
        {
         "country": "^(Lebanon|Syria)$",
         "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -608,6 +616,10 @@
        {
         "country": "^(Lebanon|Syria)$",
         "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -727,6 +739,10 @@
        {
         "country": "^(Lebanon|Syria)$",
         "region": "Phénicie du Nord"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -873,6 +889,10 @@
        {
         "country": "^(Iraq|Kuwait)$",
         "region": "Pays de la Mer"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -999,6 +1019,10 @@
        {
         "country": "^(Turkey)$",
         "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1141,6 +1165,10 @@
        {
         "country": "^(Turkey)$",
         "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1291,6 +1319,10 @@
        {
         "country": "^(Iraq|Kuwait)$",
         "region": "Pays de la Mer"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1425,6 +1457,10 @@
        {
         "country": "^(Iraq|Kuwait)$",
         "region": "Pays de la Mer"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1567,6 +1603,10 @@
        {
         "country": "^(Turkey)$",
         "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1725,6 +1765,10 @@
        {
         "country": "^(Turkey)$",
         "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1851,6 +1895,10 @@
        {
         "country": "^(Turkey)$",
         "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -1993,6 +2041,10 @@
        {
         "country": "^(Turkey)$",
         "region": "Tabal"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
@@ -2111,6 +2163,10 @@
        {
         "country": "^(Syria|Iraq|Jordan)$",
         "region": "Steppe syrienne (Palmyre)"
+       },
+       {
+        "country": "^(Iraq)$",
+        "region": "Tigre moyen (Samarra, Diyala)"
        }
       ]
      }
